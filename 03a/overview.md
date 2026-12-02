@@ -2,7 +2,7 @@
 
 This is the second of a two-part series introducing statistics in Python. 
 
-In this notebook we will use the distributions we learned about in notebook 2b to gnerate mock data and we'll go further and fit an analytical solution to that data. 
+In this notebook we will use the distributions we learned about in notebook 2b to generate mock data and we'll go further and fit an analytical solution to that data. 
 
 Additionally we'll introduce Monte Carlo methods and use them to calculate the value of $\pi$.
 
@@ -31,7 +31,7 @@ Today we will be using random-ness to solve problems.
 3. Fit a model to this random data
 4. Use multiple random draws to estimate the value of $\pi$.
     * using multiple draws in this way is called 'monte-carlo' - it is a very useful technique in many situations including fitting data and finding uncertainties on results - we WILL come back to this later in term so become familiar with it now!
-5. Understanding what 'noise' is
+5. Understanding what 'noise' is, and why averaging more data reduces it (like $1/\sqrt{N}$)
 
 ## Weekly tasks
 
