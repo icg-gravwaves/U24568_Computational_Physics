@@ -166,7 +166,9 @@ chapters:
     - file: 08a/CompPhys_Lect08a_02_BetterHighPassFilter
     - file: 08a/CompPhys_Lect08a_02_BetterHighPassFilter_SOLUTION
     - file: 08a/CompPhys_Lect08a_03_LongConvolutionExample
+    - file: 08a/CompPhys_Lect08a_03_LongConvolutionExample_SOLUTION
     - file: 08a/CompPhys_Lect08a_04_Scipy
+    - file: 08a/CompPhys_Lect08a_04_Scipy_SOLUTION
     - file: 08a/CompPhys_Lect08a_05_Exercises
     - file: 08a/CompPhys_Lect08a_05_Exercises_SOLUTION
 - file: 08b/overview
