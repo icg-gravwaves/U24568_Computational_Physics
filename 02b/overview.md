@@ -9,7 +9,7 @@ Python has several packages which are optimised for statistics. In particular he
 
 In this lab we'll learn how to use these packages to plot statistical distributions by generating random variables in Python, and we'll try to calculate summary statistics such as the mean and variance of the distributions.
 
-Additionally we'll see practical examples of the central limit therom showing that a Poisson process becomes Gaussian in the large number limit.
+Additionally we'll see practical examples of the central limit theorem showing that a Poisson process becomes Gaussian in the large number limit.
 
 ## The packages we will use:
 
