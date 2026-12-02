@@ -144,6 +144,8 @@ chapters:
     - file: 06b/CompPhys_Lect06b_04_BlackHoleMergers
     - file: 06b/CompPhys_Lect06b_05_Challenges
 - file: 07a/overview
+  sections:
+    - file: 07a/CompPhys_Lect07a_01_LaTeX_quickstart
 - file: 07b/overview
   sections:
     - file: 07b/CompPhys_Lect07b_01_DFT_overview

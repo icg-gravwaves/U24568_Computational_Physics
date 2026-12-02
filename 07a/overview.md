@@ -4,5 +4,10 @@ In this lecture we will learn how to use LaTeX to write documents. LaTeX is a ty
 
 Coursework 2 will **require** you to write a report using LaTeX.
 
-Content for this lecture is on Moodle. Please go to Moodle and look at the LaTeX session. We will explain all of this at the start of today's session.
+The main content for this lecture is on Moodle: please go to Moodle and look at the LaTeX session. We will explain all of this at the start of today's session.
+
+The LaTeX quick-start page below is a reference to keep coming back to: it has a template for a short report, the commands you'll use most often (equations, figures, tables and references), the most common errors and how to fix them, and an exercise.
+
+```{tableofcontents}
+```
 
