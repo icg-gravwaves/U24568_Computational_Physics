@@ -1,12 +1,23 @@
-# Lecture 10b: Significance
+# Lecture 10b: Markov Chain Monte Carlo
 
-In 10a we looked at using repeated draws of a probability distibruion to find the value of something and to quantify uncertainty. 
+So we can now do MC simulations. We understand this really just means simulate many times. So what is MCMC and how is it different?
 
-Here we will use those same techniques to find the significance of a signal when it is burried in noisy data.
+## Markov Chains
 
-Previously, we've cross-correlated data with a known signal shape. We observe spikes in the cross-correlation function, which seem to indicate the presence of a signal in the noisy data. But how can we be sure that this wasn't just some particularly unlucky noise? In reality, we never can be. We can only ask: how unlikely would it have been to see something like this in noise alone.
+A Markov chain is a sequence of random variables where the probability of each variable depends only on the state of the previous variable. This is called the Markov property.
 
-So let's try to quantify that.
+A Markov chain is defined by a set of states and a transition matrix. The transition matrix gives the probability of moving from one state to another. The probability of moving from state $i$ to state $j$ is given by the element $P_{ij}$ of the transition matrix.
+
+The transition matrix is a square matrix with rows that sum to 1. The matrix is usually denoted by $P$.
+
+## Markov Chain Monte Carlo
+
+MCMC is a method for sampling from a probability distribution. The idea is to construct a Markov chain that has the desired distribution as its stationary distribution. This means that if we run the chain for long enough, the distribution of the states will converge to the desired distribution.
+
+The Metropolis-Hastings algorithm is a popular MCMC algorithm. It works by proposing a new state and then accepting or rejecting the new state based on the ratio of the probabilities of the new state and the current state.
+
+Let's explore this through examples in the notebooks below.
+
 
 ```{tableofcontents}
 ```

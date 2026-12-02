@@ -58,49 +58,49 @@ chapters:
     - file: 03a/CompPhys_Lect03a_03_WhatIsNoise_SOLUTIONS
 - file: 03b/overview
   sections:
-   - file: 03b/CompPhys_Lect03b_01_Introduction
-   - file: 03b/CompPhys_Lect03b_02_Initializing_a_class
-   - file: 03b/CompPhys_Lect03b_03_Initializing_a_class_exercise
-   - file: 03b/CompPhys_Lect03b_03_Initializing_a_class_exercise_SOLUTIONS
-   - file: 03b/CompPhys_Lect03b_04_Optional_arguments
-   - file: 03b/CompPhys_Lect03b_05_Class_defining_practice
-   - file: 03b/CompPhys_Lect03b_05_Class_defining_practice_SOLUTIONS
-   - file: 03b/CompPhys_Lect03b_06_Attributes_and_inheritance
-   - file: 03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise
-   - file: 03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise_SOLUTIONS
-   - file: 03b/CompPhys_Lect03b_08_Recap
-   - file: 03b/CompPhys_Lect03b_09_Summary_exercises
-   - file: 03b/CompPhys_Lect03b_09_Summary_exercises_SOLUTIONS
-   - file: 03b/CompPhys_Lect03b_10_Acknowledgements
+    - file: 03b/CompPhys_Lect03b_01_Introduction
+    - file: 03b/CompPhys_Lect03b_02_Initializing_a_class
+    - file: 03b/CompPhys_Lect03b_03_Initializing_a_class_exercise
+    - file: 03b/CompPhys_Lect03b_03_Initializing_a_class_exercise_SOLUTIONS
+    - file: 03b/CompPhys_Lect03b_04_Optional_arguments
+    - file: 03b/CompPhys_Lect03b_05_Class_defining_practice
+    - file: 03b/CompPhys_Lect03b_05_Class_defining_practice_SOLUTIONS
+    - file: 03b/CompPhys_Lect03b_06_Attributes_and_inheritance
+    - file: 03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise
+    - file: 03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise_SOLUTIONS
+    - file: 03b/CompPhys_Lect03b_08_Recap
+    - file: 03b/CompPhys_Lect03b_09_Summary_exercises
+    - file: 03b/CompPhys_Lect03b_09_Summary_exercises_SOLUTIONS
+    - file: 03b/CompPhys_Lect03b_10_Acknowledgements
 - file: 04a/overview
   sections:
-   - file: 04a/CompPhys_Lect04a_01_Introduction
-   - file: 04a/CompPhys_Lect04a_02_List_comprehensions_overview
-   - file: 04a/CompPhys_Lect04a_03_List_comprehensions_exercises1
-   - file: 04a/CompPhys_Lect04a_03_List_comprehensions_exercises1_SOLUTION
-   - file: 04a/CompPhys_Lect04a_04_List_comprehensions_conditionals
-   - file: 04a/CompPhys_Lect04a_05_List_comprehensions_exercises2
-   - file: 04a/CompPhys_Lect04a_05_List_comprehensions_exercises2_SOLUTION
-   - file: 04a/CompPhys_Lect04a_06_Set_dictionary_comprehensions
-   - file: 04a/CompPhys_Lect04a_07_Generators_overview
-   - file: 04a/CompPhys_Lect04a_08_Generators_exercises1
-   - file: 04a/CompPhys_Lect04a_08_Generators_exercises1_SOLUTION
-   - file: 04a/CompPhys_Lect04a_09_Generators_more_detail
-   - file: 04a/CompPhys_Lect04a_10_Generators_exercises2
-   - file: 04a/CompPhys_Lect04a_10_Generators_exercises2_SOLUTION
-   - file: 04a/CompPhys_Lect04a_11_Recursion_overview
-   - file: 04a/CompPhys_Lect04a_12_Recursion_exercises
-   - file: 04a/CompPhys_Lect04a_12_Recursion_exercises_SOLUTION
-   - file: 04a/CompPhys_Lect04a_13_Lambda_overview
-   - file: 04a/CompPhys_Lect04a_14_Lambda_exercises
-   - file: 04a/CompPhys_Lect04a_14_Lambda_exercises_SOLUTION
-   - file: 04a/CompPhys_Lect04a_15_Summary_exercises
-   - file: 04a/CompPhys_Lect04a_15_Summary_exercises_SOLUTION
+    - file: 04a/CompPhys_Lect04a_01_Introduction
+    - file: 04a/CompPhys_Lect04a_02_List_comprehensions_overview
+    - file: 04a/CompPhys_Lect04a_03_List_comprehensions_exercises1
+    - file: 04a/CompPhys_Lect04a_03_List_comprehensions_exercises1_SOLUTION
+    - file: 04a/CompPhys_Lect04a_04_List_comprehensions_conditionals
+    - file: 04a/CompPhys_Lect04a_05_List_comprehensions_exercises2
+    - file: 04a/CompPhys_Lect04a_05_List_comprehensions_exercises2_SOLUTION
+    - file: 04a/CompPhys_Lect04a_06_Set_dictionary_comprehensions
+    - file: 04a/CompPhys_Lect04a_07_Generators_overview
+    - file: 04a/CompPhys_Lect04a_08_Generators_exercises1
+    - file: 04a/CompPhys_Lect04a_08_Generators_exercises1_SOLUTION
+    - file: 04a/CompPhys_Lect04a_09_Generators_more_detail
+    - file: 04a/CompPhys_Lect04a_10_Generators_exercises2
+    - file: 04a/CompPhys_Lect04a_10_Generators_exercises2_SOLUTION
+    - file: 04a/CompPhys_Lect04a_11_Recursion_overview
+    - file: 04a/CompPhys_Lect04a_12_Recursion_exercises
+    - file: 04a/CompPhys_Lect04a_12_Recursion_exercises_SOLUTION
+    - file: 04a/CompPhys_Lect04a_13_Lambda_overview
+    - file: 04a/CompPhys_Lect04a_14_Lambda_exercises
+    - file: 04a/CompPhys_Lect04a_14_Lambda_exercises_SOLUTION
+    - file: 04a/CompPhys_Lect04a_15_Summary_exercises
+    - file: 04a/CompPhys_Lect04a_15_Summary_exercises_SOLUTION
 - file: 04b/overview
   sections:
     - file: 04b/CompPhys_Lect04b_01_ModelFitting_Part1
     - file: 04b/CompPhys_Lect04b_01_ModelFitting_Part1_SOLUTIONS
-    - file: 04b/CompPhys_Lect04b_02_ModelFitting_Part2  
+    - file: 04b/CompPhys_Lect04b_02_ModelFitting_Part2
     - file: 04b/CompPhys_Lect04b_02_ModelFitting_Part2_SOLUTIONS
 - file: 05a/overview
   sections:
@@ -114,17 +114,21 @@ chapters:
     - file: 05a/CompPhys_Lect05a_04_CoupledEquations_SOLUTIONS
     - file: 05a/CompPhys_Lect05a_05_NonlinearEquation
     - file: 05a/CompPhys_Lect05a_05_NonlinearEquation_SOLUTIONS
-- file: 05b/overview    
+- file: 05b/overview
   sections:
-    - file: 05b/CompPhys_Lect05b_01_Gravity
-    - file: 05b/CompPhys_Lect05b_01_Gravity_SOLUTION
-    - file: 05b/CompPhys_Lect05b_02_Earth
-    - file: 05b/CompPhys_Lect05b_02_Earth_SOLUTION
-    - file: 05b/CompPhys_Lect05b_03_MarsMission
-    - file: 05b/CompPhys_Lect05b_03_MarsMission_SOLUTION
-    - file: 05b/CompPhys_Lect05b_04_BlackHoleMergers
-    - file: 05b/CompPhys_Lect05b_05_Challenges
-- file: 06a/overview    
+    - file: 05b/CompPhys_Lect05b_01_Review
+    - file: 05b/CompPhys_Lect05b_01_Review_SOLUTIONS
+    - file: 05b/CompPhys_Lect05b_02_Review
+    - file: 05b/CompPhys_Lect05b_02_Review_SOLUTIONS
+    - file: 05b/CompPhys_Lect05b_03_Review
+    - file: 05b/CompPhys_Lect05b_03_Review_SOLUTIONS
+    - file: 05b/CompPhys_Lect05b_04_Review
+    - file: 05b/CompPhys_Lect05b_04_Review_SOLUTIONS
+    - file: 05b/CompPhys_Lect05b_05_Review
+    - file: 05b/CompPhys_Lect05b_05_Review_SOLUTIONS
+    - file: 05b/CompPhys_Lect05b_06_Review
+    - file: 05b/CompPhys_Lect05b_06_Review_SOLUTIONS
+- file: 06a/overview
   sections:
     - file: 06a/CompPhys_Lect06a_01_Review
     - file: 06a/CompPhys_Lect06a_01_Review_SOLUTIONS
@@ -136,94 +140,80 @@ chapters:
     - file: 06a/CompPhys_Lect06a_04_Subplots_SOLUTIONS
 - file: 06b/overview
   sections:
-    - file: 06b/CompPhys_Lect06b_01_Review
-    - file: 06b/CompPhys_Lect06b_01_Review_SOLUTIONS
-    - file: 06b/CompPhys_Lect06b_02_Review
-    - file: 06b/CompPhys_Lect06b_02_Review_SOLUTIONS
-    - file: 06b/CompPhys_Lect06b_03_Review
-    - file: 06b/CompPhys_Lect06b_03_Review_SOLUTIONS
-    - file: 06b/CompPhys_Lect06b_04_Review
-    - file: 06b/CompPhys_Lect06b_04_Review_SOLUTIONS
-    - file: 06b/CompPhys_Lect06b_05_Review
-    - file: 06b/CompPhys_Lect06b_05_Review_SOLUTIONS
-    - file: 06b/CompPhys_Lect06b_06_Review
-    - file: 06b/CompPhys_Lect06b_06_Review_SOLUTIONS
+    - file: 06b/CompPhys_Lect06b_01_Gravity
+    - file: 06b/CompPhys_Lect06b_01_Gravity_SOLUTION
+    - file: 06b/CompPhys_Lect06b_02_Earth
+    - file: 06b/CompPhys_Lect06b_02_Earth_SOLUTION
+    - file: 06b/CompPhys_Lect06b_03_MarsMission
+    - file: 06b/CompPhys_Lect06b_03_MarsMission_SOLUTION
+    - file: 06b/CompPhys_Lect06b_04_BlackHoleMergers
+    - file: 06b/CompPhys_Lect06b_05_Challenges
 - file: 07a/overview
-  sections:
-    - file: 07a/CompPhys_Lect07a_01_NBody
-    - file: 07a/CompPhys_Lect07a_01_NBody_SOLUTIONS
 - file: 07b/overview
+  sections:
+    - file: 07b/CompPhys_Lect07b_01_DFT_overview
+    - file: 07b/CompPhys_Lect07b_02_DFT_coding_help
+    - file: 07b/CompPhys_Lect07b_03_DFT_coding_hard
+    - file: 07b/CompPhys_Lect07b_03_DFT_coding_hard_SOLUTION
+    - file: 07b/CompPhys_Lect07b_04_DFT_coding_easy
+    - file: 07b/CompPhys_Lect07b_04_DFT_coding_easy_SOLUTION
+    - file: 07b/CompPhys_Lect07b_05_DFT_more_exercises
+    - file: 07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION
+    - file: 07b/CompPhys_Lect07b_06_DFT_summary
+    - file: 07b/CompPhys_Lect07b_07_Aliasing_introduction
+    - file: 07b/CompPhys_Lect07b_08_Aliasing_exercises
+    - file: 07b/CompPhys_Lect07b_08_Aliasing_exercises_SOLUTION
+    - file: 07b/CompPhys_Lect07b_09_Aliasing_summary
 - file: 08a/overview
   sections:
-    - file: 08a/CompPhys_Lect08a_01_DFT_overview
-    - file: 08a/CompPhys_Lect08a_02_DFT_coding_help
-    - file: 08a/CompPhys_Lect08a_03_DFT_coding_hard
-    - file: 08a/CompPhys_Lect08a_03_DFT_coding_hard_SOLUTION
-    - file: 08a/CompPhys_Lect08a_04_DFT_coding_easy
-    - file: 08a/CompPhys_Lect08a_04_DFT_coding_easy_SOLUTION
-    - file: 08a/CompPhys_Lect08a_05_DFT_more_exercises
-    - file: 08a/CompPhys_Lect08a_05_DFT_more_exercises_SOLUTION
-    - file: 08a/CompPhys_Lect08a_06_DFT_summary
-    - file: 08a/CompPhys_Lect08a_07_Aliasing_introduction
-    - file: 08a/CompPhys_Lect08a_08_Aliasing_exercises
-    - file: 08a/CompPhys_Lect08a_08_Aliasing_exercises_SOLUTION
-    - file: 08a/CompPhys_Lect08a_09_Aliasing_summary
+    - file: 08a/CompPhys_Lect08a_01_NaiveHighPassFilter
+    - file: 08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION
+    - file: 08a/CompPhys_Lect08a_02_BetterHighPassFilter
+    - file: 08a/CompPhys_Lect08a_02_BetterHighPassFilter_SOLUTION
+    - file: 08a/CompPhys_Lect08a_03_LongConvolutionExample
+    - file: 08a/CompPhys_Lect08a_04_Scipy
+    - file: 08a/CompPhys_Lect08a_05_Exercises
+    - file: 08a/CompPhys_Lect08a_05_Exercises_SOLUTION
 - file: 08b/overview
   sections:
-    - file: 08b/CompPhys_Lect08b_01_NaiveHighPassFilter
-    - file: 08b/CompPhys_Lect08b_01_NaiveHighPassFilter_SOLUTION
-    - file: 08b/CompPhys_Lect08b_02_BetterHighPassFilter
-    - file: 08b/CompPhys_Lect08b_02_BetterHighPassFilter_SOLUTION
-    - file: 08b/CompPhys_Lect08b_03_LongConvolutionExample
-    - file: 08b/CompPhys_Lect08b_04_Scipy
-    - file: 08b/CompPhys_Lect08b_05_Exercises
-    - file: 08b/CompPhys_Lect08b_05_Exercises_SOLUTION
+    - file: 08b/CompPhys_Lect08b_01_Introduction
+    - file: 08b/CompPhys_Lect08b_02_InstallingProfilers
+    - file: 08b/CompPhys_Lect08b_03_OptimizationExample
+    - file: 08b/CompPhys_Lect08b_04_OptimizationExercises
+    - file: 08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS
+    - file: 08b/CompPhys_Lect08b_05_SquareDigitsOpt
+    - file: 08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS
+    - file: 08b/CompPhys_Lect08b_06_UsingTheRightTool
+    - file: 08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS
+    - file: 08b/CompPhys_Lect08b_07_SortFunction
+    - file: 08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS
+    - file: 08b/CompPhys_Lect08b_08_ExampleSortFunctions
+    - file: 08b/CompPhys_Lect08b_08_ExampleSortFunctions_SOLUTIONS
+    - file: 08b/CompPhys_Lect08b_09_Acknowledgements
 - file: 09a/overview
   sections:
-    - file: 09a/CompPhys_Lect09a_01_Introduction
-    - file: 09a/CompPhys_Lect09a_02_InstallingProfilers
-    - file: 09a/CompPhys_Lect09a_03_OptimizationExample
-    - file: 09a/CompPhys_Lect09a_04_OptimizationExercises
-    - file: 09a/CompPhys_Lect09a_04_OptimizationExercises_SOLUTIONS
-    - file: 09a/CompPhys_Lect09a_05_SquareDigitsOpt
-    - file: 09a/CompPhys_Lect09a_05_SquareDigitsOpt_SOLUTIONS
-    - file: 09a/CompPhys_Lect09a_06_UsingTheRightTool
-    - file: 09a/CompPhys_Lect09a_06_UsingTheRightTool_SOLUTIONS
-    - file: 09a/CompPhys_Lect09a_07_SortFunction
-    - file: 09a/CompPhys_Lect09a_07_SortFunction_SOLUTIONS
-    - file: 09a/CompPhys_Lect09a_08_ExampleSortFunctions
-    - file: 09a/CompPhys_Lect09a_08_ExampleSortFunctions_SOLUTIONS
-    - file: 09a/CompPhys_Lect09a_09_Acknowledgements
+    - file: 09a/CompPhys_Lect09a_01_CrossCorrelation1
+    - file: 09a/CompPhys_Lect09a_02_CrossCorrelationExercises
+    - file: 09a/CompPhys_Lect09a_03_FreqDomainCrossCorrelation
+    - file: 09a/CompPhys_Lect09a_04_SignalExercises
 - file: 09b/overview
   sections:
-    - file: 09b/CompPhys_Lect09b_01_CrossCorrelation1
-    - file: 09b/CompPhys_Lect09b_02_CrossCorrelationExercises
-    - file: 09b/CompPhys_Lect09b_03_FreqDomainCrossCorrelation
-    - file: 09b/CompPhys_Lect09b_04_SignalExercises
-- file: 10a/overview    
+    - file: 09b/CompPhys_Lect09b_01_CalculatingG
+    - file: 09b/CompPhys_Lect09b_01_CalculatingG_SOLUTIONS
+    - file: 09b/CompPhys_Lect09b_02_BeatTheCasino
+    - file: 09b/CompPhys_Lect09b_02_BeatTheCasino_SOLUTIONS
+    - file: 09b/CompPhys_Lect09b_03_ParameterUncertainties
+    - file: 09b/CompPhys_Lect09b_03_ParameterUncertainties_SOLUTIONS
+- file: 10a/overview
   sections:
-    - file: 10a/CompPhys_Lect10a_01_CalculatingG
-    - file: 10a/CompPhys_Lect10a_01_CalculatingG_SOLUTIONS
-    - file: 10a/CompPhys_Lect10a_02_BeatTheCasino
-    - file: 10a/CompPhys_Lect10a_02_BeatTheCasino_SOLUTIONS
-    - file: 10a/CompPhys_Lect10a_03_ParameterUncertainties
-    - file: 10a/CompPhys_Lect10a_03_ParameterUncertainties_SOLUTIONS
+    - file: 10a/CompPhys_Lect10a_01_Introduction
+    - file: 10a/CompPhys_Lect10a_02_Demonstration_of_FAR
+    - file: 10a/CompPhys_Lect10a_03_differing_signals
+    - file: 10a/CompPhys_Lect10a_04_extrapolating
 - file: 10b/overview
   sections:
-    - file: 10b/CompPhys_Lect10b_01_Introduction
-    - file: 10b/CompPhys_Lect10b_02_Demonstration_of_FAR
-    - file: 10b/CompPhys_Lect10b_03_differing_signals
-    - file: 10b/CompPhys_Lect10b_04_extrapolating
-- file: 11a/overview
-  sections:
-    - file: 11a/CompPhys_Lect11a_01_TheGoldfishBowlDescription
-    - file: 11a/CompPhys_Lect11a_02_TheGoldfishBowlDemonstration
-    - file: 11a/CompPhys_Lect11a_03_BayesTheorem
-    - file: 11a/CompPhys_Lect11a_04_NoisyDataFittingRevisited
-    - file: 11a/CompPhys_Lect11a_05_FittingSignals
-- file: 11b/overview
-  sections:
-    - file: 11b/CompPhys_Lect11b_1_CythonDemonstration
-    - file: 11b/CompPhys_Lect11b_2_CythonDemonstration2
-    - file: 11b/CompPhys_Lect11b_3_Examples1
-    - file: 11b/CompPhys_Lect11b_4_Examples2
+    - file: 10b/CompPhys_Lect10b_01_TheGoldfishBowlDescription
+    - file: 10b/CompPhys_Lect10b_02_TheGoldfishBowlDemonstration
+    - file: 10b/CompPhys_Lect10b_03_BayesTheorem
+    - file: 10b/CompPhys_Lect10b_04_NoisyDataFittingRevisited
+    - file: 10b/CompPhys_Lect10b_05_FittingSignals

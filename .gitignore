@@ -1,0 +1,14 @@
+# Build output and editor/runtime droppings
+_build/
+.ipynb_checkpoints/
+__pycache__/
+
+# Files written when the notebooks are executed
+02a/*.dat
+02a/*.npz
+02a/*.hdf
+02a/*.csv
+lprof0
+prun0
+08b/mprun_demo.py
+04a/stm.txt
