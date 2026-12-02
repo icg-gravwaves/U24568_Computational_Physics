@@ -142,6 +142,10 @@ chapters:
     - file: 06a/CompPhys_Lect06a_03_Heatmaps_SOLUTIONS
     - file: 06a/CompPhys_Lect06a_04_Subplots
     - file: 06a/CompPhys_Lect06a_04_Subplots_SOLUTIONS
+    - file: 06a/CompPhys_Lect06a_05_InteractivePlots
+    - file: 06a/CompPhys_Lect06a_05_InteractivePlots_SOLUTIONS
+    - file: 06a/CompPhys_Lect06a_06_PackagesAndEnvironments
+    - file: 06a/CompPhys_Lect06a_06_PackagesAndEnvironments_SOLUTIONS
 - file: 06b/overview
   sections:
     - file: 06b/CompPhys_Lect06b_01_Gravity
