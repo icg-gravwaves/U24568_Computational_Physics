@@ -11,6 +11,8 @@ only_build_toc_files: True
 execute:
   execute_notebooks: force
   allow_errors: True
+  # Some cells (e.g. %timeit of bubble sort in 8b) take longer than the 30 s default
+  timeout: 300
 
 # Define the name of the latex output file for PDF builds
 latex:
@@ -36,3 +38,10 @@ launch_buttons:
   notebook_interface: "jupyterlab"
   colab_url: "https://colab.research.google.com"
   thebe: true
+
+# .claude/ holds local, gitignored working notes and must never be built into
+# the site (it would otherwise get deployed to the live gh-pages site).
+# archive/ holds lectures dropped from the current run; TMP/ is local scratch.
+sphinx:
+  config:
+    exclude_patterns: [".claude", ".claude/**", "archive", "archive/**", "TMP", "TMP/**"]
