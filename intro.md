@@ -24,3 +24,5 @@ Follow the links below, or the links on the side, to access individual lectures'
 * [Lecture 09b: Monte-Carlo Processes](09b/overview.md)
 * [Lecture 10a: Significance estimation](10a/overview.md)
 * [Lecture 10b: Markov-Chain Monte-Carlo](10b/overview.md)
+
+Sessions 11a and 11b are drop-in sessions for help with Coursework 2. There is no new material for them: bring your questions and your code.
