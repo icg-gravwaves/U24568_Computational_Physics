@@ -6,7 +6,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
 
-    <title>Writing functions - SOLUTIONS &#8212; Computational Physics U24568</title>
+    <title>SOLUTIONS: Writing functions &#8212; Computational Physics U24568</title>
     
   <!-- Loaded before other Sphinx assets -->
   <link href="../_static/styles/theme.css?digest=1999514e3f237ded88cf" rel="stylesheet">
@@ -50,11 +50,13 @@ const thebe_selector_input = "pre"
 const thebe_selector_output = ".output, .cell_output"
 </script>
     <script async="async" src="../_static/sphinx-thebe.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://unpkg.com/@jupyter-widgets/html-manager@^0.20.1/dist/embed-amd.js"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Numpy" href="CompPhys_Lect01a_05_Numpy.html" />
+    <link rel="next" title="NumPy arrays (recap)" href="CompPhys_Lect01a_05_Numpy.html" />
     <link rel="prev" title="Writing functions" href="CompPhys_Lect01a_04_Functions.html" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="docsearch:language" content="None">
@@ -138,12 +140,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01a_03_Loops_Conditionals.html">
-     Loops, Lists and Conditionals
+     Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01a_03_Loops_Conditionals_SOLUTIONS.html">
-     Loops, Lists and Conditionals - SOLUTIONS
+     SOLUTIONS: Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
@@ -153,27 +155,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2 current active">
     <a class="current reference internal" href="#">
-     Writing functions - SOLUTIONS
+     SOLUTIONS: Writing functions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01a_05_Numpy.html">
-     Numpy
+     NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01a_05_Numpy_SOLUTIONS.html">
-     Numpy - SOLUTIONS
+     SOLUTIONS: NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01a_06_Plotting.html">
-     Plotting
+     Plotting (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01a_06_Plotting_SOLUTIONS.html">
-     Plotting - SOLUTIONS
+     SOLUTIONS: Plotting (recap)
     </a>
    </li>
   </ul>
@@ -200,32 +202,32 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B.html">
-     Problem B
+     Problem B: the median
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B_SOLUTIONS.html">
-     Problem B - Solutions
+     SOLUTIONS: Problem B: the median
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C.html">
-     Problem C
+     Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C_SOLUTIONS.html">
-     Problem C - Solutions
+     SOLUTIONS: Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D.html">
-     Problem D - Challenging
+     Problem D: the largest product in a grid
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D_SOLUTIONS.html">
-     Problem D - SOLUTIONS
+     SOLUTIONS: Problem D: the largest product in a grid
     </a>
    </li>
   </ul>
@@ -242,12 +244,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review.html">
-     Review
+     Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review_SOLUTION.html">
-     Review - SOLVED
+     SOLUTIONS: Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
@@ -257,47 +259,47 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_02_BooleanIndexing_SOLUTION.html">
-     Boolean indexing - SOLVED
+     SOLUTIONS: Boolean indexing
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods.html">
-     Methods of numpy arrays.
+     Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods_SOLUTION.html">
-     Methods of numpy arrays - SOLVED
+     SOLUTIONS: Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices.html">
-     Matrices in numpy
+     Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices_SOLUTION.html">
-     Matrices in numpy - SOLVED
+     SOLUTIONS: Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO.html">
-     Saving data in numpy/pandas - a recap
+     Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO_SOLUTION.html">
-     Saving data in numpy/pandas - a recap - SOLVED
+     SOLUTIONS: Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary.html">
-     Final exercise and summary
+     Final exercise: heating a box of gas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary_SOLUTION.html">
-     Final exercise and summary - SOLVED
+     SOLUTIONS: Final exercise: heating a box of gas
     </a>
    </li>
   </ul>
@@ -314,32 +316,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions.html">
-     Statistical distributions and python
+     Statistical distributions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions_SOLUTIONS.html">
-     Statistical distributions and python - SOLVED
+     SOLUTIONS: Statistical distributions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics.html">
-     Acronyms and more exploration
+     More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics_SOLUTIONS.html">
-     Acronyms and more exploration - SOLVED
+     SOLUTIONS: More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge.html">
-     Data challenge…
+     Data challenge: which distribution?
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge_SOLUTIONS.html">
-     Data challenge - SOLVED
+     SOLUTIONS: Data challenge: which distribution?
     </a>
    </li>
   </ul>
@@ -361,7 +363,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_01_GeneratingData_SOLUTIONS.html">
-     SOLUTIONS - Generating mock data by drawing from distributions
+     SOLUTIONS: Generating mock data by drawing from distributions
     </a>
    </li>
    <li class="toctree-l2">
@@ -375,7 +377,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_02_ComputingPi_SOLUTIONS.html">
-     SOLUTIONS - Calculating
+     SOLUTIONS: Calculating
      <span class="math notranslate nohighlight">
       \(\pi\)
      </span>
@@ -389,7 +391,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_03_WhatIsNoise_SOLUTIONS.html">
-     SOLUTIONS - What is noise?
+     SOLUTIONS: What is noise?
     </a>
    </li>
   </ul>
@@ -416,12 +418,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise.html">
-     EXERCISE - Initializing a class
+     Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE - Initializing a class
+     SOLUTIONS: Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
@@ -431,27 +433,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice.html">
-     EXERCISES - Practicing defining classes
+     Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice_SOLUTIONS.html">
-     SOLUTIONS: EXERCISES - Practicing defining classes
+     SOLUTIONS: Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_06_Attributes_and_inheritance.html">
-     Class attributes and inheritence
+     Class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise.html">
-     EXERCISE: Class attributes and inheritence
+     Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE: Class attributes and inheritence
+     SOLUTIONS: Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
@@ -488,119 +490,54 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../04a/CompPhys_Lect04a_01_Introduction.html">
-     Introduction
+     Introduction: more Python techniques
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_List_comprehensions_overview.html">
-     List comprehensions - Overview
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions.html">
+     Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1.html">
-     List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions_SOLUTIONS.html">
+     SOLUTIONS: Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1_SOLUTION.html">
-     SOLUTIONS: List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators.html">
+     Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_List_comprehensions_conditionals.html">
-     List Comprehensions - Including conditionals
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators_SOLUTIONS.html">
+     SOLUTIONS: Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2.html">
-     List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion.html">
+     Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2_SOLUTION.html">
-     SOLUTIONS: List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion_SOLUTIONS.html">
+     SOLUTIONS: Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_06_Set_dictionary_comprehensions.html">
-     Set and Dictionary Comprehensions
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects.html">
+     Functions as objects, and lambda
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_07_Generators_overview.html">
-     Generators - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1.html">
-     Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_09_Generators_more_detail.html">
-     Generators - A bit more complexity
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2.html">
-     Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_11_Recursion_overview.html">
-     Recursion - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises.html">
-     Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises_SOLUTION.html">
-     SOLUTIONS: Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_13_Lambda_overview.html">
-     Function as a value and the lambda operator - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises.html">
-     Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises_SOLUTION.html">
-     SOLUTIONS: Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises.html">
-     Summary Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises_SOLUTION.html">
-     Summary Exercises - SOLUTIONS
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects_SOLUTIONS.html">
+     SOLUTIONS: Functions as objects, and lambda
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../04b/overview.html">
-   Lecture 4b: Data Cleaning
+   Lecture 4b: Model Fitting
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" type="checkbox"/>
   <label for="toctree-checkbox-8">
@@ -620,12 +557,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2.html">
-     Data from a Periodic Star
+     Data from a periodic star
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2_SOLUTIONS.html">
-     SOLUTIONS: Data from a Periodic Star
+     SOLUTIONS: Data from a periodic star
     </a>
    </li>
   </ul>
@@ -642,12 +579,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod.html">
-     The Euler Method
+     The Euler method
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod_SOLUTIONS.html">
-     SOLUTIONS: The Euler Method
+     SOLUTIONS: The Euler method
     </a>
    </li>
    <li class="toctree-l2">
@@ -662,39 +599,39 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid.html">
-     The Sinusoid
+     The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid_SOLUTIONS.html">
-     SOLUTIONS: The Sinusoid
+     SOLUTIONS: The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations.html">
-     Coupled Equations
+     Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations_SOLUTIONS.html">
-     SOLUTIONS: Coupled Equations
+     SOLUTIONS: Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation.html">
-     Nonlinear Equation
+     A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation_SOLUTIONS.html">
-     SOLUTIONS: Nonlinear Equation
+     SOLUTIONS: A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../05b/overview.html">
-   Lecture 5b: Ordinary differential equations II
+   Lecture 5b: Midpoint Review
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" type="checkbox"/>
   <label for="toctree-checkbox-10">
@@ -703,43 +640,83 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity.html">
-     Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review.html">
+     Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity_SOLUTION.html">
-     SOLUTIONS: Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth.html">
-     Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review.html">
+     Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth_SOLUTION.html">
-     SOLUTIONS: Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission.html">
-     Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review.html">
+     Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission_SOLUTION.html">
-     SOLUTIONS: Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_BlackHoleMergers.html">
-     Merging black holes
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review.html">
+     Question 4: binomial coefficients
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Challenges.html">
-     Challenges
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 4: binomial coefficients
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review.html">
+     Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review.html">
+     Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review.html">
+     Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review.html">
+     Question 8
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 8
     </a>
    </li>
   </ul>
@@ -756,32 +733,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review.html">
-     Plotting: Review
+     Plotting: review
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Plotting: Review
+     SOLUTIONS: Plotting: review
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter.html">
-     Advanced Plotting: Scatter plots
+     Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter_SOLUTIONS.html">
-     SOLUTIONS - Advanced Plotting: Scatter plots
+     SOLUTIONS: Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps.html">
-     Advanced Plotting: Heatmaps
+     Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps_SOLUTIONS.html">
-     SOLUTIONS- Advanced Plotting: Heatmaps
+     SOLUTIONS: Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
@@ -791,14 +768,34 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_04_Subplots_SOLUTIONS.html">
-     SOLUTIONS- Advanced plotting: subplots
+     SOLUTIONS: Advanced plotting: subplots
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots.html">
+     Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots_SOLUTIONS.html">
+     SOLUTIONS: Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments.html">
+     Installing packages and using environments
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments_SOLUTIONS.html">
+     SOLUTIONS: Installing packages and using environments
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../06b/overview.html">
-   Lecture 6b: Midpoint Review
+   Lecture 6b: Ordinary differential equations II
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" type="checkbox"/>
   <label for="toctree-checkbox-12">
@@ -807,70 +804,50 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review.html">
-     Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity.html">
+     Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity_SOLUTION.html">
+     SOLUTIONS: Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review.html">
-     Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth.html">
+     Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth_SOLUTION.html">
+     SOLUTIONS: Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review.html">
-     Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission.html">
+     Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission_SOLUTION.html">
+     SOLUTIONS: Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review.html">
-     Question 4
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_BlackHoleMergers.html">
+     Merging black holes
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 4
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review.html">
-     Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review.html">
-     Question 6
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 6
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Challenges.html">
+     Challenges
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../07a/overview.html">
-   Lecture 7a: Ordinary differential equations III - N-body simulations and more
+   Lecture 7a: LaTeX
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" type="checkbox"/>
   <label for="toctree-checkbox-13">
@@ -879,25 +856,15 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody.html">
-     N-body Simulations and More
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody_SOLUTIONS.html">
-     N-body Simulations and More - SOLUTIONS
+    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_LaTeX_quickstart.html">
+     LaTeX quick-start
     </a>
    </li>
   </ul>
  </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="../07b/overview.html">
-   Lecture 7b: LaTeX
-  </a>
- </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08a/overview.html">
-   Lecture 8a: Signal processing 1, Discrete Fourier Transforms
+  <a class="reference internal" href="../07b/overview.html">
+   Lecture 7b: Signal processing 1, Discrete Fourier Transforms
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" type="checkbox"/>
   <label for="toctree-checkbox-14">
@@ -906,75 +873,75 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_DFT_overview.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_01_DFT_overview.html">
      Discrete Fourier Transforms - What is a Fourier transform?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_DFT_coding_help.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_02_DFT_coding_help.html">
      Discrete Fourier Transforms - What we need to remember for coding
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard.html">
      Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard_SOLUTION.html">
-     Coding up a Fourier transform - HARD VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy.html">
      Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy_SOLUTION.html">
-     Coding up a Fourier transform - EASY(IER) VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises.html">
+     Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises_SOLUTION.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.html">
+     SOLUTIONS: Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_06_DFT_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_06_DFT_summary.html">
      Discrete Fourier Transforms - SUMMARY
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_07_Aliasing_introduction.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_07_Aliasing_introduction.html">
      Aliasing
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises.html">
      Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises_SOLUTION.html">
-     Aliasing exercises - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises_SOLUTION.html">
+     SOLUTIONS: Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_09_Aliasing_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_09_Aliasing_summary.html">
      Aliasing Summary
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08b/overview.html">
-   Lecture 8b: Signal processing 2, Manipulating data in the frequency domain
+  <a class="reference internal" href="../08a/overview.html">
+   Lecture 8a: Signal processing 2, Manipulating data in the frequency domain
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" type="checkbox"/>
   <label for="toctree-checkbox-15">
@@ -983,50 +950,60 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter.html">
      A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter_SOLUTION.html">
-     A naive implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.html">
+     SOLUTIONS: A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter.html">
      An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter_SOLUTION.html">
-     An improved implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter_SOLUTION.html">
+     SOLUTIONS: An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_LongConvolutionExample.html">
-     A long example of applying a high-pass filter through convolution
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample.html">
+     A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_Scipy.html">
-     High pass filtering with scipy
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample_SOLUTION.html">
+     SOLUTIONS: A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy.html">
+     High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy_SOLUTION.html">
+     SOLUTIONS: High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises.html">
      Exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises_SOLUTION.html">
-     Exercises - SOLUTIONS
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises_SOLUTION.html">
+     SOLUTIONS: Exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09a/overview.html">
-   Lecture 9a: Code Optimization in Python (I)
+  <a class="reference internal" href="../08b/overview.html">
+   Lecture 8b: Code Optimization in Python
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" type="checkbox"/>
   <label for="toctree-checkbox-16">
@@ -1035,80 +1012,80 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_Introduction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_Introduction.html">
      Introduction to optimization
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_InstallingProfilers.html">
-     Importing needed profilers
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_InstallingProfilers.html">
+     Installing the profilers
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_OptimizationExample.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_OptimizationExample.html">
      A long(ish) example showing how to optimize a numerical integration code
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises.html">
-     Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises.html">
+     Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises_SOLUTIONS.html">
-     SOLUTIONS: Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.html">
+     SOLUTIONS: Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt.html">
-     Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt.html">
+     Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt_SOLUTIONS.html">
-     SOLUTIONS: Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.html">
+     SOLUTIONS: Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool.html">
-     Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool.html">
+     Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool_SOLUTIONS.html">
-     SOLUTIONS: Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.html">
+     SOLUTIONS: Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction.html">
      Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.html">
      SOLUTIONS: Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions.html">
      Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions_SOLUTIONS.html">
      SOLUTIONS: Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_09_Acknowledgements.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_09_Acknowledgements.html">
      Acknowledgements
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09b/overview.html">
-   Lecture 9b: Signal processing 3, Cross-correlation, convolution and matched-filtering
+  <a class="reference internal" href="../09a/overview.html">
+   Lecture 9a: Signal processing 3, Cross-correlation, convolution and matched-filtering
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" type="checkbox"/>
   <label for="toctree-checkbox-17">
@@ -1117,30 +1094,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CrossCorrelation1.html">
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_CrossCorrelation1.html">
      Cross-correlation to find a known signal in noise
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_CrossCorrelationExercises.html">
-     Cross correlation exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_CrossCorrelationExercises.html">
+     Cross-correlation exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_FreqDomainCrossCorrelation.html">
-     Using Fourier transforms to do cross-correlation quicker (convolution)
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_FreqDomainCrossCorrelation.html">
+     Using Fourier transforms to do cross-correlation quicker
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_04_SignalExercises.html">
-     Exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_SignalExercises.html">
+     Signal-finding exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10a/overview.html">
-   Lecture 10a: Monte Carlo Techniques
+  <a class="reference internal" href="../09b/overview.html">
+   Lecture 9b: Monte Carlo Techniques
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" type="checkbox"/>
   <label for="toctree-checkbox-18">
@@ -1149,40 +1126,40 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG.html">
      Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG_SOLUTIONS.html">
      SOLUTIONS: Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino.html">
      Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino_SOLUTIONS.html">
      SOLUTIONS: Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties.html">
-     Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties.html">
+     Parameter uncertainties with Monte Carlo
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties_SOLUTIONS.html">
-     SOLUTIONS: Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties_SOLUTIONS.html">
+     SOLUTIONS: Parameter uncertainties with Monte Carlo
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10b/overview.html">
-   Lecture 10b: Significance
+  <a class="reference internal" href="../10a/overview.html">
+   Lecture 10a: Significance
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" type="checkbox"/>
   <label for="toctree-checkbox-19">
@@ -1191,30 +1168,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_Introduction.html">
-     Significance - why does it matter?
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_Introduction.html">
+     Significance: why does it matter?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_Demonstration_of_FAR.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_Demonstration_of_FAR.html">
      Computing the significance of a weak signal
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_differing_signals.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_differing_signals.html">
      Computing significance for different signals
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_extrapolating.html">
-     Assessing significance of very loud signals
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_04_extrapolating.html">
+     Assessing the significance of very loud signals
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11a/overview.html">
-   Lecture 11a: Markov Chain Monte Carlo
+  <a class="reference internal" href="../10b/overview.html">
+   Lecture 10b: Markov Chain Monte Carlo
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" type="checkbox"/>
   <label for="toctree-checkbox-20">
@@ -1223,60 +1200,28 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_01_TheGoldfishBowlDescription.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_TheGoldfishBowlDescription.html">
      The Goldfish Bowl - Description
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_02_TheGoldfishBowlDemonstration.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_TheGoldfishBowlDemonstration.html">
      The Goldfish Bowl - Interactive Demonstration
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_03_BayesTheorem.html">
-     Bayes Theorem
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_BayesTheorem.html">
+     Bayes’ theorem
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_04_NoisyDataFittingRevisited.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_NoisyDataFittingRevisited.html">
      Fitting noisy data revisited
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_05_FittingSignals.html">
-     Finding parameters of signals in noise - CHALLENGING
-    </a>
-   </li>
-  </ul>
- </li>
- <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11b/overview.html">
-   Lecture 11b: Using Cython to get the speed of C in Python
-  </a>
-  <input class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" type="checkbox"/>
-  <label for="toctree-checkbox-21">
-   <i class="fas fa-chevron-down">
-   </i>
-  </label>
-  <ul>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_1_CythonDemonstration.html">
-     Cython demonstrated
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_2_CythonDemonstration2.html">
-     A longer Cython example
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_3_Examples1.html">
-     Exercise Set 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_4_Examples2.html">
-     Exercise Set 2
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_05_FittingSignals.html">
+     Finding the parameters of signals in noise (Challenge)
     </a>
    </li>
   </ul>
@@ -1524,8 +1469,28 @@ title="Print to PDF"
     <nav id="bd-toc-nav" aria-label="Page">
         <ul class="visible nav section-nav flex-column">
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#importing-a-function">
-   Importing a function
+  <a class="reference internal nav-link" href="#reading-and-writing-functions-core">
+   1. Reading and writing functions (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#importing-functions-core">
+   2. Importing functions (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#functions-for-physics-core">
+   3. Functions for physics (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#prime-numbers-further">
+   4. Prime numbers (Further)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#newton-s-method-for-square-roots-challenge">
+   5. Newton’s method for square roots (Challenge)
   </a>
  </li>
 </ul>
@@ -1537,7 +1502,7 @@ title="Print to PDF"
         <div class="col pl-md-3 pl-lg-5 content-container">
             <!-- Table of contents that is only displayed when printing the page -->
             <div id="jb-print-docs-body" class="onlyprint">
-                <h1>Writing functions - SOLUTIONS</h1>
+                <h1>SOLUTIONS: Writing functions</h1>
                 <!-- Table of contents -->
                 <div id="print-main-content">
                     <div id="jb-print-toc">
@@ -1548,8 +1513,28 @@ title="Print to PDF"
                         <nav aria-label="Page">
                             <ul class="visible nav section-nav flex-column">
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#importing-a-function">
-   Importing a function
+  <a class="reference internal nav-link" href="#reading-and-writing-functions-core">
+   1. Reading and writing functions (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#importing-functions-core">
+   2. Importing functions (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#functions-for-physics-core">
+   3. Functions for physics (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#prime-numbers-further">
+   4. Prime numbers (Further)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#newton-s-method-for-square-roots-challenge">
+   5. Newton’s method for square roots (Challenge)
   </a>
  </li>
 </ul>
@@ -1562,35 +1547,39 @@ title="Print to PDF"
                 
               <div>
                 
-  <section class="tex2jax_ignore mathjax_ignore" id="writing-functions-solutions">
-<h1>Writing functions - SOLUTIONS<a class="headerlink" href="#writing-functions-solutions" title="Permalink to this headline">#</a></h1>
-<p>We need to remember how to write our own functions. We have to define the function name, and its arguments. Just under the <code class="docutils literal notranslate"><span class="pre">def</span></code> statement, we can put a string which documents the function.</p>
-<p>Then the body of the function does all the calculations, using the values in the argument variables. At the end, we have a <code class="docutils literal notranslate"><span class="pre">return</span></code> statement, which determines what the function outputs. Here’s a simple example.</p>
+  <section class="tex2jax_ignore mathjax_ignore" id="solutions-writing-functions">
+<h1>SOLUTIONS: Writing functions<a class="headerlink" href="#solutions-writing-functions" title="Permalink to this headline">#</a></h1>
+<p>Functions let you write a calculation once and use it many times, and they’re how we’ll organise almost all the code in this module. Let’s remember how to write them. We define the function’s name and its arguments with <code class="docutils literal notranslate"><span class="pre">def</span></code>. Just under the <code class="docutils literal notranslate"><span class="pre">def</span></code> line, we can put a string (a <em>docstring</em>) that documents the function. The body of the function does the calculation, using the values of the arguments, and the <code class="docutils literal notranslate"><span class="pre">return</span></code> statement says what the function gives back. Here’s a simple example:</p>
+<blockquote>
+<div><p><strong>How this notebook is organised</strong></p>
+<ul class="simple">
+<li><p><strong>Core</strong> sections are the important part. If you finish the Core sections, you have done what you need to.</p></li>
+<li><p><strong>Further</strong> sections give more practice and more physics. Try them if you have time.</p></li>
+<li><p><strong>Challenge</strong> sections are open-ended and harder. Nobody is expected to finish them.</p></li>
+</ul>
+<p>Cells marked <strong>Check</strong> test your answers. Run them and they will tell you if something looks wrong.</p>
+</div></blockquote>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">square</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;Squares a number&quot;&quot;&quot;</span>
-    <span class="n">y</span> <span class="o">=</span> <span class="n">x</span><span class="o">*</span><span class="n">x</span>
+    <span class="n">y</span> <span class="o">=</span> <span class="n">x</span> <span class="o">*</span> <span class="n">x</span>
     <span class="k">return</span> <span class="n">y</span>
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">square</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
+
+
+<span class="nb">print</span><span class="p">(</span><span class="n">square</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>16
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>16
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Evaluate the line below for help on the square function</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Run this for help on the square function: it shows the docstring</span>
 <span class="n">help</span><span class="p">(</span><span class="n">square</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -1604,15 +1593,16 @@ square(x)
 </div>
 </div>
 </div>
-<p><strong>Exercise</strong></p>
-<p>Look at the function defined below. Try to determine, on paper, exactly what it will return for some small values of n. Test that. Can you figure out what mathematical function this is calculating?</p>
+<section id="reading-and-writing-functions-core">
+<h2>1. Reading and writing functions (Core)<a class="headerlink" href="#reading-and-writing-functions-core" title="Permalink to this headline">#</a></h2>
+<p><strong>Exercise 1.1. Predict first:</strong> look at the function below. Work out <em>on paper</em> what it returns for <code class="docutils literal notranslate"><span class="pre">n</span></code> = 1, 2, 3 and 4. Store your answer for <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">=</span> <span class="pre">4</span></code> in <code class="docutils literal notranslate"><span class="pre">my_prediction</span></code>, then test it. What mathematical function is this?</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">mystery</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;This function is a mystery&quot;&quot;&quot;</span>
     <span class="n">y</span> <span class="o">=</span> <span class="mi">1</span>
-    <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="p">):</span>
-        <span class="n">y</span> <span class="o">=</span> <span class="n">y</span><span class="o">*</span><span class="n">x</span>
+    <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="n">y</span> <span class="o">=</span> <span class="n">y</span> <span class="o">*</span> <span class="n">x</span>
     <span class="k">return</span> <span class="n">y</span>
 </pre></div>
 </div>
@@ -1620,347 +1610,339 @@ square(x)
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mystery</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">my_prediction</span> <span class="o">=</span> <span class="mi">24</span>  <span class="c1"># 1 * 2 * 3 * 4</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">mystery</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="n">mystery</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="n">mystery</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="n">mystery</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
+<span class="c1"># It&#39;s the factorial, n! (math.factorial does the same thing).</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>3628800
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1 2 6 24
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">math</span>
-<span class="n">math</span><span class="o">.</span><span class="n">factorial</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">my_prediction</span> <span class="o">==</span> <span class="n">mystery</span><span class="p">(</span><span class="mi">4</span><span class="p">),</span> <span class="s2">&quot;Not quite. Run mystery(4) to see the answer, then work through the loop on paper one step at a time to see why&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>3628800
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
 </pre></div>
 </div>
 </div>
 </div>
-<p><strong>Exercise</strong></p>
-<p>Write a function which sums the numbers up to n, and returns the result. Test it.</p>
+<p><strong>Exercise 1.2.</strong> Write a function <code class="docutils literal notranslate"><span class="pre">summation(n)</span></code> that adds up the whole numbers from 1 to <code class="docutils literal notranslate"><span class="pre">n</span></code> and returns the result. Give it a docstring.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">summation</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;This function is a mystery&quot;&quot;&quot;</span>
-    <span class="n">y</span> <span class="o">=</span> <span class="mi">0</span>
-    <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span><span class="o">+</span><span class="mi">1</span><span class="p">):</span>
-        <span class="n">y</span> <span class="o">+=</span> <span class="n">x</span>
-    <span class="k">return</span> <span class="n">y</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Returns 1 + 2 + ... + n&quot;&quot;&quot;</span>
+    <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="n">total</span> <span class="o">=</span> <span class="n">total</span> <span class="o">+</span> <span class="n">x</span>
+    <span class="k">return</span> <span class="n">total</span>
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">summation</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">summation</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;summation(1) should be 1&quot;</span>
+<span class="k">assert</span> <span class="n">summation</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span> <span class="o">==</span> <span class="mi">55</span><span class="p">,</span> <span class="s2">&quot;summation(10) should be 55&quot;</span>
+<span class="k">assert</span> <span class="n">summation</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span> <span class="o">==</span> <span class="mi">5050</span><span class="p">,</span> <span class="s2">&quot;summation(100) should be 5050&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>55
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
 </pre></div>
 </div>
 </div>
 </div>
-<p><strong>Exercise (difficult)</strong></p>
-<p>Write a function which determines if an integer is prime (meaning it has no number other than one that divides it without a remainder). Remember the remainder operator is <code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">%</span> <span class="pre">y</span></code>. This function will need a loop and a conditional.</p>
-<p>You can check if two things are not equal either with</p>
-<p><code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">x</span> <span class="pre">!=</span> <span class="pre">y:</span></code></p>
-<p>or</p>
-<p><code class="docutils literal notranslate"><span class="pre">if</span> <span class="pre">not</span> <span class="pre">x</span> <span class="pre">==</span> <span class="pre">y</span></code>:</p>
+</section>
+<section id="importing-functions-core">
+<h2>2. Importing functions (Core)<a class="headerlink" href="#importing-functions-core" title="Permalink to this headline">#</a></h2>
+<p>Only a few functions are built into Python: there are no trigonometric functions, for example. Python’s abilities are massively extended by <em>importing modules</em>. Many very powerful modules are available. For now we’ll use the <code class="docutils literal notranslate"><span class="pre">math</span></code> module. Its functions are used with a <code class="docutils literal notranslate"><span class="pre">.</span></code>, like this:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">math</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span> <span class="o">/</span> <span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">radians</span><span class="p">(</span><span class="mi">180</span><span class="p">))</span>  <span class="c1"># Converts degrees to radians</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>0.5000000000000001
+1.4142135623730951
+3.141592653589793
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Exercise 2.1.</strong> Write a loop to test the identity <span class="math notranslate nohighlight">\(\cos^2 \theta + \sin^2 \theta = 1\)</span> for 100 values of <span class="math notranslate nohighlight">\(\theta\)</span> between 0 and <span class="math notranslate nohighlight">\(2\pi\)</span>. Store the <em>largest</em> difference from 1 that you find in <code class="docutils literal notranslate"><span class="pre">max_deviation</span></code>. Is it exactly zero? Why not?</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">max_deviation</span> <span class="o">=</span> <span class="mi">0</span>
+<span class="k">for</span> <span class="n">idx</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100</span><span class="p">):</span>
+    <span class="n">theta</span> <span class="o">=</span> <span class="n">idx</span> <span class="o">/</span> <span class="mi">100</span> <span class="o">*</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span>
+    <span class="n">deviation</span> <span class="o">=</span> <span class="nb">abs</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">theta</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">math</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">theta</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">deviation</span> <span class="o">&gt;</span> <span class="n">max_deviation</span><span class="p">:</span>
+        <span class="n">max_deviation</span> <span class="o">=</span> <span class="n">deviation</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">max_deviation</span><span class="p">)</span>
+<span class="c1"># About 2e-16: not exactly zero, because computers store numbers to about 16 significant figures,</span>
+<span class="c1"># so each calculation can be out in the last digit (rounding error).</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2.220446049250313e-16
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">max_deviation</span> <span class="o">&lt;</span> <span class="mf">1e-15</span><span class="p">,</span> <span class="s2">&quot;The identity should hold to about 1e-16. Did you take abs() of the difference?&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="functions-for-physics-core">
+<h2>3. Functions for physics (Core)<a class="headerlink" href="#functions-for-physics-core" title="Permalink to this headline">#</a></h2>
+<p><strong>Exercise 3.1.</strong> Write a function <code class="docutils literal notranslate"><span class="pre">kinetic_energy(mass,</span> <span class="pre">speed)</span></code> that returns <span class="math notranslate nohighlight">\(\frac{1}{2}mv^2\)</span>. Say in the docstring what units it expects and returns.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">kinetic_energy</span><span class="p">(</span><span class="n">mass</span><span class="p">,</span> <span class="n">speed</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Kinetic energy (J) of a mass (kg) moving at a speed (m/s)&quot;&quot;&quot;</span>
+    <span class="k">return</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="n">mass</span> <span class="o">*</span> <span class="n">speed</span><span class="o">**</span><span class="mi">2</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">kinetic_energy</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">9</span><span class="p">,</span> <span class="s2">&quot;A 2 kg mass at 3 m/s has 9 J&quot;</span>
+<span class="k">assert</span> <span class="n">kinetic_energy</span><span class="p">(</span><span class="mf">0.45</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span> <span class="o">==</span> <span class="mi">90</span><span class="p">,</span> <span class="s2">&quot;A 0.45 kg football at 20 m/s has 90 J&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
+</pre></div>
+</div>
+</div>
+</div>
+<p>A function can return more than one value, separated by commas, and you can store them in separate variables:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">min_and_max</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">a</span> <span class="o">&lt;</span> <span class="n">b</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span>
+    <span class="k">return</span> <span class="n">b</span><span class="p">,</span> <span class="n">a</span>
+
+<span class="n">smallest</span><span class="p">,</span> <span class="n">largest</span> <span class="o">=</span> <span class="n">min_and_max</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>Exercise 3.2.</strong> A projectile launched from flat ground at speed <span class="math notranslate nohighlight">\(v\)</span>, at angle <span class="math notranslate nohighlight">\(\theta\)</span> above the horizontal, has range <span class="math notranslate nohighlight">\(R = v^2 \sin 2\theta / g\)</span> and maximum height <span class="math notranslate nohighlight">\(H = v^2 \sin^2\theta / (2g)\)</span>. Write a function <code class="docutils literal notranslate"><span class="pre">range_and_height(speed,</span> <span class="pre">angle,</span> <span class="pre">g)</span></code> that takes the angle in <em>degrees</em> and returns <code class="docutils literal notranslate"><span class="pre">R</span></code> and <code class="docutils literal notranslate"><span class="pre">H</span></code>.</p>
+<details>
+<summary><b>Hint</b></summary>
+<p><code class="docutils literal notranslate"><span class="pre">math.sin</span></code> works in radians, so convert the angle first with <code class="docutils literal notranslate"><span class="pre">math.radians</span></code>.</p>
+</details><div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">range_and_height</span><span class="p">(</span><span class="n">speed</span><span class="p">,</span> <span class="n">angle</span><span class="p">,</span> <span class="n">g</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Range and maximum height (m) of a projectile launched at speed (m/s), angle (degrees), with</span>
+<span class="sd">    gravitational acceleration g (m/s^2), ignoring air resistance.&quot;&quot;&quot;</span>
+    <span class="n">theta</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">radians</span><span class="p">(</span><span class="n">angle</span><span class="p">)</span>
+    <span class="n">R</span> <span class="o">=</span> <span class="n">speed</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">theta</span><span class="p">)</span> <span class="o">/</span> <span class="n">g</span>
+    <span class="n">H</span> <span class="o">=</span> <span class="n">speed</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">theta</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">g</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">R</span><span class="p">,</span> <span class="n">H</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="n">R</span><span class="p">,</span> <span class="n">H</span> <span class="o">=</span> <span class="n">range_and_height</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">45</span><span class="p">,</span> <span class="mf">9.81</span><span class="p">)</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">R</span> <span class="o">-</span> <span class="mf">40.77</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.01</span><span class="p">,</span> <span class="s2">&quot;20 m/s at 45 degrees should go about 40.77 m. Did you convert to radians?&quot;</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">H</span> <span class="o">-</span> <span class="mf">10.19</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.01</span><span class="p">,</span> <span class="s2">&quot;20 m/s at 45 degrees should reach about 10.19 m&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
+</pre></div>
+</div>
+</div>
+</div>
+<p>Arguments can have <em>default values</em>, which are used if you don’t give that argument. Arguments with defaults must come <em>after</em> those without. Since most of our projectiles are on Earth, we could write <code class="docutils literal notranslate"><span class="pre">def</span> <span class="pre">range_and_height(speed,</span> <span class="pre">angle,</span> <span class="pre">g=9.81):</span></code>. Then <code class="docutils literal notranslate"><span class="pre">range_and_height(20,</span> <span class="pre">45)</span></code> uses <span class="math notranslate nohighlight">\(g = 9.81\)</span>, and <code class="docutils literal notranslate"><span class="pre">range_and_height(20,</span> <span class="pre">45,</span> <span class="pre">g=1.62)</span></code> is the same throw on the Moon. You’ll use default values a lot, and they come back when we write classes in 3b.</p>
+<p><strong>Exercise 3.3.</strong> Copy your <code class="docutils literal notranslate"><span class="pre">range_and_height</span></code> function and give <code class="docutils literal notranslate"><span class="pre">g</span></code> a default value of 9.81 m/s². How much further does the 20 m/s, 45° throw go on the Moon (<span class="math notranslate nohighlight">\(g = 1.62\)</span> m/s²)? Store the ratio of the Moon’s range to the Earth’s in <code class="docutils literal notranslate"><span class="pre">moon_ratio</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">range_and_height</span><span class="p">(</span><span class="n">speed</span><span class="p">,</span> <span class="n">angle</span><span class="p">,</span> <span class="n">g</span><span class="o">=</span><span class="mf">9.81</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Range and maximum height (m) of a projectile launched at speed (m/s), angle (degrees), with</span>
+<span class="sd">    gravitational acceleration g (m/s^2, default: Earth), ignoring air resistance.&quot;&quot;&quot;</span>
+    <span class="n">theta</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">radians</span><span class="p">(</span><span class="n">angle</span><span class="p">)</span>
+    <span class="n">R</span> <span class="o">=</span> <span class="n">speed</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">theta</span><span class="p">)</span> <span class="o">/</span> <span class="n">g</span>
+    <span class="n">H</span> <span class="o">=</span> <span class="n">speed</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">theta</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">/</span> <span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">g</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">R</span><span class="p">,</span> <span class="n">H</span>
+
+
+<span class="n">earth_range</span><span class="p">,</span> <span class="n">earth_height</span> <span class="o">=</span> <span class="n">range_and_height</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">45</span><span class="p">)</span>
+<span class="n">moon_range</span><span class="p">,</span> <span class="n">moon_height</span> <span class="o">=</span> <span class="n">range_and_height</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">45</span><span class="p">,</span> <span class="n">g</span><span class="o">=</span><span class="mf">1.62</span><span class="p">)</span>
+<span class="n">moon_ratio</span> <span class="o">=</span> <span class="n">moon_range</span> <span class="o">/</span> <span class="n">earth_range</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">moon_ratio</span><span class="p">)</span>  <span class="c1"># 9.81 / 1.62 = 6.06</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6.055555555555556
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">range_and_height</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">45</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="mf">40.77</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.01</span><span class="p">,</span> <span class="s2">&quot;range_and_height(20, 45) should use g = 9.81 by default&quot;</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">moon_ratio</span> <span class="o">-</span> <span class="mf">6.06</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.01</span><span class="p">,</span> <span class="s2">&quot;The ball should go 9.81 / 1.62 = 6.06 times further on the Moon&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="prime-numbers-further">
+<h2>4. Prime numbers (Further)<a class="headerlink" href="#prime-numbers-further" title="Permalink to this headline">#</a></h2>
+<p><strong>Exercise 4.1.</strong> Write a function <code class="docutils literal notranslate"><span class="pre">is_prime(number)</span></code> that returns <code class="docutils literal notranslate"><span class="pre">True</span></code> if a whole number is prime (its only divisors are 1 and itself) and <code class="docutils literal notranslate"><span class="pre">False</span></code> if not. Remember that the remainder of <code class="docutils literal notranslate"><span class="pre">x</span></code> divided by <code class="docutils literal notranslate"><span class="pre">y</span></code> is <code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">%</span> <span class="pre">y</span></code>. Your function will need a loop and a conditional. (1 is not prime.)</p>
+<p>Then use it, with a loop, to make a list <code class="docutils literal notranslate"><span class="pre">primes_below_50</span></code> of all the primes below 50.</p>
+<details>
+<summary><b>Hint</b></summary>
+<p>Try dividing <code class="docutils literal notranslate"><span class="pre">number</span></code> by every whole number from 2 up to <code class="docutils literal notranslate"><span class="pre">number</span> <span class="pre">-</span> <span class="pre">1</span></code>. If any of them leaves no remainder, it isn’t prime, and you can <code class="docutils literal notranslate"><span class="pre">return</span> <span class="pre">False</span></code> straight away. If the loop finishes without finding one, <code class="docutils literal notranslate"><span class="pre">return</span> <span class="pre">True</span></code>. Don’t forget to deal with 0 and 1 first.</p>
+</details><div class="cell docutils container">
+<div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">is_prime</span><span class="p">(</span><span class="n">number</span><span class="p">):</span>
-    <span class="k">if</span> <span class="n">number</span> <span class="o">==</span> <span class="mi">1</span> <span class="ow">or</span> <span class="n">number</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;True if the whole number `number` is prime&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="n">number</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
         <span class="k">return</span> <span class="kc">False</span>
-    <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">number</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">number</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Must be a positive integer&quot;</span><span class="p">)</span>
-        
     <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">number</span><span class="p">):</span>
         <span class="k">if</span> <span class="n">number</span> <span class="o">%</span> <span class="n">x</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
             <span class="k">return</span> <span class="kc">False</span>
     <span class="k">return</span> <span class="kc">True</span>
-    
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">i</span><span class="p">,</span> <span class="n">is_prime</span><span class="p">(</span><span class="n">i</span><span class="p">))</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>0 False
-1 False
-2 True
-3 True
-4 False
-5 True
-6 False
-7 True
-8 False
-9 False
-10 False
-11 True
-12 False
-13 True
-14 False
-15 False
-16 False
-17 True
-18 False
-19 True
-20 False
-21 False
-22 False
-23 True
-24 False
-25 False
-26 False
-27 False
-28 False
-29 True
-30 False
-31 True
-32 False
-33 False
-34 False
-35 False
-36 False
-37 True
-38 False
-39 False
-40 False
-41 True
-42 False
-43 True
-44 False
-45 False
-46 False
-47 True
-48 False
-49 False
-50 False
-51 False
-52 False
-53 True
-54 False
-55 False
-56 False
-57 False
-58 False
-59 True
-60 False
-61 True
-62 False
-63 False
-64 False
-65 False
-66 False
-67 True
-68 False
-69 False
-70 False
-71 True
-72 False
-73 True
-74 False
-75 False
-76 False
-77 False
-78 False
-79 True
-80 False
-81 False
-82 False
-83 True
-84 False
-85 False
-86 False
-87 False
-88 False
-89 True
-90 False
-91 False
-92 False
-93 False
-94 False
-95 False
-96 False
-97 True
-98 False
-99 False
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">is_prime</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
-<span class="ne">ValueError</span><span class="g g-Whitespace">                                </span>Traceback (most recent call last)
-<span class="n">Input</span> <span class="n">In</span> <span class="p">[</span><span class="mi">11</span><span class="p">],</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
-<span class="ne">----&gt; </span><span class="mi">1</span> <span class="n">is_prime</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
 
-<span class="nn">Input In [9],</span> in <span class="ni">is_prime</span><span class="nt">(number)</span>
-<span class="g g-Whitespace">      </span><span class="mi">3</span>     <span class="k">return</span> <span class="kc">False</span>
-<span class="g g-Whitespace">      </span><span class="mi">4</span> <span class="k">if</span> <span class="nb">type</span><span class="p">(</span><span class="n">number</span><span class="p">)</span> <span class="ow">is</span> <span class="ow">not</span> <span class="nb">int</span> <span class="ow">or</span> <span class="n">number</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
-<span class="ne">----&gt; </span><span class="mi">5</span>     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Must be a positive integer&quot;</span><span class="p">)</span>
-<span class="g g-Whitespace">      </span><span class="mi">7</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="n">number</span><span class="p">):</span>
-<span class="g g-Whitespace">      </span><span class="mi">8</span>     <span class="k">if</span> <span class="n">number</span> <span class="o">%</span> <span class="n">x</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
 
-<span class="ne">ValueError</span>: Must be a positive integer
-</pre></div>
-</div>
-</div>
-</div>
-<section id="importing-a-function">
-<h2>Importing a function<a class="headerlink" href="#importing-a-function" title="Permalink to this headline">#</a></h2>
-<p>There’s only a few functions built into Python. You may notice that there’s no trigonometry functions. Python’s capabilities can be massively extended by importing a module. Many very powerful modules are available, but for an example we’ll use the math module. Functions in the module are accessed with a similar syntax to methods. We’ll see ways of shortening this later.</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">math</span>
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">math</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="o">/</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">primes_below_50</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">50</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">is_prime</span><span class="p">(</span><span class="n">i</span><span class="p">):</span>
+        <span class="n">primes_below_50</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">primes_below_50</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>0.5000000000000001
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47]
 </pre></div>
 </div>
 </div>
 </div>
-<p><strong>Exercise</strong></p>
-<p>Write a loop to test the identity <span class="math notranslate nohighlight">\(\cos^2 \theta + \sin^2 \theta = 1\)</span> for many values of <span class="math notranslate nohighlight">\(\theta\)</span>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">idx</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">100</span><span class="p">):</span>
-    <span class="n">theta</span> <span class="o">=</span> <span class="n">idx</span><span class="o">/</span><span class="mi">100</span> <span class="o">*</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">theta</span><span class="p">,</span> <span class="n">math</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">theta</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span> <span class="o">+</span> <span class="n">math</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">theta</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">is_prime</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span> <span class="ow">and</span> <span class="n">is_prime</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span> <span class="ow">and</span> <span class="n">is_prime</span><span class="p">(</span><span class="mi">9</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span> <span class="ow">and</span> <span class="n">is_prime</span><span class="p">(</span><span class="mi">97</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">&quot;Check is_prime on 1, 2, 9 and 97&quot;</span>
+<span class="k">assert</span> <span class="n">primes_below_50</span> <span class="o">==</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">13</span><span class="p">,</span> <span class="mi">17</span><span class="p">,</span> <span class="mi">19</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">29</span><span class="p">,</span> <span class="mi">31</span><span class="p">,</span> <span class="mi">37</span><span class="p">,</span> <span class="mi">41</span><span class="p">,</span> <span class="mi">43</span><span class="p">,</span> <span class="mi">47</span><span class="p">],</span> <span class="sa">f</span><span class="s2">&quot;Got </span><span class="si">{</span><span class="n">primes_below_50</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>0.0 1.0
-0.06283185307179587 1.0
-0.12566370614359174 1.0
-0.18849555921538758 1.0
-0.25132741228718347 1.0
-0.3141592653589793 0.9999999999999999
-0.37699111843077515 1.0
-0.4398229715025711 1.0
-0.5026548245743669 1.0
-0.5654866776461628 1.0
-0.6283185307179586 1.0
-0.6911503837897545 0.9999999999999999
-0.7539822368615503 1.0
-0.8168140899333463 1.0
-0.8796459430051422 0.9999999999999999
-0.9424777960769379 1.0
-1.0053096491487339 1.0
-1.0681415022205298 1.0
-1.1309733552923256 1.0000000000000002
-1.1938052083641213 1.0
-1.2566370614359172 0.9999999999999999
-1.319468914507713 1.0
-1.382300767579509 0.9999999999999999
-1.4451326206513049 1.0
-1.5079644737231006 1.0
-1.5707963267948966 1.0
-1.6336281798666925 1.0
-1.6964600329384885 0.9999999999999999
-1.7592918860102844 0.9999999999999999
-1.82212373908208 1.0
-1.8849555921538759 1.0
-1.9477874452256718 0.9999999999999999
-2.0106192982974678 1.0
-2.0734511513692637 1.0
-2.1362830044410597 1.0
-2.199114857512855 0.9999999999999999
-2.261946710584651 1.0
-2.324778563656447 0.9999999999999999
-2.3876104167282426 1.0
-2.4504422698000385 1.0
-2.5132741228718345 1.0
-2.57610597594363 1.0
-2.638937829015426 1.0
-2.701769682087222 0.9999999999999999
-2.764601535159018 1.0
-2.827433388230814 1.0
-2.8902652413026098 1.0
-2.9530970943744053 1.0
-3.015928947446201 0.9999999999999999
-3.078760800517997 1.0
-3.141592653589793 1.0
-3.204424506661589 1.0
-3.267256359733385 1.0
-3.330088212805181 0.9999999999999999
-3.392920065876977 1.0
-3.455751918948773 1.0
-3.518583772020569 1.0
-3.581415625092364 0.9999999999999999
-3.64424747816416 0.9999999999999999
-3.707079331235956 1.0
-3.7699111843077517 0.9999999999999999
-3.8327430373795477 0.9999999999999999
-3.8955748904513436 1.0
-3.958406743523139 1.0
-4.0212385965949355 1.0
-4.084070449666731 1.0
-4.1469023027385274 1.0
-4.209734155810323 1.0
-4.272566008882119 1.0
-4.335397861953914 0.9999999999999999
-4.39822971502571 1.0
-4.461061568097506 1.0
-4.523893421169302 1.0
-4.586725274241098 1.0
-4.649557127312894 1.0
-4.71238898038469 1.0
-4.775220833456485 0.9999999999999999
-4.838052686528282 1.0
-4.900884539600077 1.0
-4.9637163926718735 1.0
-5.026548245743669 1.0
-5.089380098815465 0.9999999999999999
-5.15221195188726 1.0
-5.215043804959056 1.0
-5.277875658030852 1.0
-5.340707511102648 1.0
-5.403539364174444 1.0
-5.46637121724624 1.0
-5.529203070318036 1.0
-5.592034923389832 0.9999999999999999
-5.654866776461628 1.0000000000000002
-5.717698629533424 1.0
-5.7805304826052195 1.0
-5.843362335677016 0.9999999999999999
-5.9061941887488105 1.0
-5.969026041820607 1.0
-6.031857894892402 1.0
-6.094689747964199 1.0
-6.157521601035994 1.0
-6.220353454107791 1.0
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Exercise 4.2.</strong> Your function probably tries every number up to <code class="docutils literal notranslate"><span class="pre">number</span> <span class="pre">-</span> <span class="pre">1</span></code>. It only needs to try numbers up to <span class="math notranslate nohighlight">\(\sqrt{\text{number}}\)</span>: why? Change it to do that, and check it still gives the same list. (In week 8 you’ll learn how to measure how much faster this makes it.)</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">is_prime</span><span class="p">(</span><span class="n">number</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;True if the whole number `number` is prime&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="n">number</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">False</span>
+    <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">number</span><span class="p">))</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">number</span> <span class="o">%</span> <span class="n">x</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+            <span class="k">return</span> <span class="kc">False</span>
+    <span class="k">return</span> <span class="kc">True</span>
+
+<span class="c1"># If number = a * b with a &lt;= b, then a &lt;= sqrt(number). So if there is no divisor up to</span>
+<span class="c1"># sqrt(number), there isn&#39;t one at all.</span>
+<span class="n">check</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">50</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">is_prime</span><span class="p">(</span><span class="n">i</span><span class="p">):</span>
+        <span class="n">check</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">check</span> <span class="o">==</span> <span class="n">primes_below_50</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>True
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="newton-s-method-for-square-roots-challenge">
+<h2>5. Newton’s method for square roots (Challenge)<a class="headerlink" href="#newton-s-method-for-square-roots-challenge" title="Permalink to this headline">#</a></h2>
+<p>How does <code class="docutils literal notranslate"><span class="pre">math.sqrt</span></code> work? One way to find <span class="math notranslate nohighlight">\(\sqrt{a}\)</span> is <em>Newton’s method</em>: start with a guess <span class="math notranslate nohighlight">\(x\)</span> (say <span class="math notranslate nohighlight">\(x = a\)</span>), and repeatedly replace it with</p>
+<div class="math notranslate nohighlight">
+\[x \to \frac{1}{2}\left(x + \frac{a}{x}\right).\]</div>
+<p>Each step roughly doubles the number of correct digits. Write a function <code class="docutils literal notranslate"><span class="pre">newton_sqrt(a,</span> <span class="pre">tolerance=1e-12)</span></code> that keeps updating <span class="math notranslate nohighlight">\(x\)</span> until <span class="math notranslate nohighlight">\(|x^2 - a| &lt; \text{tolerance} \times a\)</span>, and returns <span class="math notranslate nohighlight">\(x\)</span> and the number of steps it took. Compare with <code class="docutils literal notranslate"><span class="pre">math.sqrt</span></code> for a few values of <span class="math notranslate nohighlight">\(a\)</span>, from very small to very large. How many steps does it take? (You’ll meet Newton’s method again for solving equations in week 6.)</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">newton_sqrt</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">tolerance</span><span class="o">=</span><span class="mf">1e-12</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Square root of a &gt; 0 by Newton&#39;s method. Returns the root and the number of steps.&quot;&quot;&quot;</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">a</span>
+    <span class="n">steps</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">while</span> <span class="nb">abs</span><span class="p">(</span><span class="n">x</span> <span class="o">*</span> <span class="n">x</span> <span class="o">-</span> <span class="n">a</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="n">tolerance</span> <span class="o">*</span> <span class="n">a</span><span class="p">:</span>
+        <span class="n">x</span> <span class="o">=</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="p">(</span><span class="n">x</span> <span class="o">+</span> <span class="n">a</span> <span class="o">/</span> <span class="n">x</span><span class="p">)</span>
+        <span class="n">steps</span> <span class="o">=</span> <span class="n">steps</span> <span class="o">+</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">x</span><span class="p">,</span> <span class="n">steps</span>
+
+
+<span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mf">1e-6</span><span class="p">,</span> <span class="mf">1e6</span><span class="p">,</span> <span class="mf">1e20</span><span class="p">]:</span>
+    <span class="n">root</span><span class="p">,</span> <span class="n">steps</span> <span class="o">=</span> <span class="n">newton_sqrt</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">root</span><span class="p">,</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">a</span><span class="p">),</span> <span class="n">steps</span><span class="p">)</span>
+<span class="c1"># A handful of steps for a near 1; more for very big or very small a, because the first guess</span>
+<span class="c1"># (x = a) is far from the answer, and early steps only halve the error. Once close, it converges</span>
+<span class="c1"># extremely fast.</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2 1.414213562373095 1.4142135623730951 5
+1e-06 0.0010000000000000117 0.001 14
+1000000.0 1000.0000000000118 1000.0 14
+1e+20 10000000000.0 10000000000.0 38
 </pre></div>
 </div>
 </div>
@@ -2005,7 +1987,7 @@ square(x)
     <a class='right-next' id="next-link" href="CompPhys_Lect01a_05_Numpy.html" title="next page">
     <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Numpy</p>
+        <p class="prev-next-title">NumPy arrays (recap)</p>
     </div>
     <i class="fas fa-angle-right"></i>
     </a>

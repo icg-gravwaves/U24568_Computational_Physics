@@ -6,7 +6,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
 
-    <title>Acronyms and more exploration &#8212; Computational Physics U24568</title>
+    <title>More statistics: PDFs, CDFs and large numbers &#8212; Computational Physics U24568</title>
     
   <!-- Loaded before other Sphinx assets -->
   <link href="../_static/styles/theme.css?digest=1999514e3f237ded88cf" rel="stylesheet">
@@ -50,10 +50,14 @@ const thebe_selector_input = "pre"
 const thebe_selector_output = ".output, .cell_output"
 </script>
     <script async="async" src="../_static/sphinx-thebe.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://unpkg.com/@jupyter-widgets/html-manager@^0.20.1/dist/embed-amd.js"></script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Acronyms and more exploration - SOLVED" href="CompPhys_Lect02b_02_MoreStatistics_SOLUTIONS.html" />
-    <link rel="prev" title="Statistical distributions and python - SOLVED" href="CompPhys_Lect02b_01_Distributions_SOLUTIONS.html" />
+    <link rel="next" title="SOLUTIONS: More statistics: PDFs, CDFs and large numbers" href="CompPhys_Lect02b_02_MoreStatistics_SOLUTIONS.html" />
+    <link rel="prev" title="SOLUTIONS: Statistical distributions" href="CompPhys_Lect02b_01_Distributions_SOLUTIONS.html" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="docsearch:language" content="None">
     
@@ -136,12 +140,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals.html">
-     Loops, Lists and Conditionals
+     Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals_SOLUTIONS.html">
-     Loops, Lists and Conditionals - SOLUTIONS
+     SOLUTIONS: Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
@@ -151,27 +155,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_04_Functions_SOLUTIONS.html">
-     Writing functions - SOLUTIONS
+     SOLUTIONS: Writing functions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy.html">
-     Numpy
+     NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy_SOLUTIONS.html">
-     Numpy - SOLUTIONS
+     SOLUTIONS: NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting.html">
-     Plotting
+     Plotting (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting_SOLUTIONS.html">
-     Plotting - SOLUTIONS
+     SOLUTIONS: Plotting (recap)
     </a>
    </li>
   </ul>
@@ -198,32 +202,32 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B.html">
-     Problem B
+     Problem B: the median
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B_SOLUTIONS.html">
-     Problem B - Solutions
+     SOLUTIONS: Problem B: the median
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C.html">
-     Problem C
+     Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C_SOLUTIONS.html">
-     Problem C - Solutions
+     SOLUTIONS: Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D.html">
-     Problem D - Challenging
+     Problem D: the largest product in a grid
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D_SOLUTIONS.html">
-     Problem D - SOLUTIONS
+     SOLUTIONS: Problem D: the largest product in a grid
     </a>
    </li>
   </ul>
@@ -240,12 +244,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review.html">
-     Review
+     Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review_SOLUTION.html">
-     Review - SOLVED
+     SOLUTIONS: Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
@@ -255,47 +259,47 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_02_BooleanIndexing_SOLUTION.html">
-     Boolean indexing - SOLVED
+     SOLUTIONS: Boolean indexing
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods.html">
-     Methods of numpy arrays.
+     Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods_SOLUTION.html">
-     Methods of numpy arrays - SOLVED
+     SOLUTIONS: Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices.html">
-     Matrices in numpy
+     Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices_SOLUTION.html">
-     Matrices in numpy - SOLVED
+     SOLUTIONS: Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO.html">
-     Saving data in numpy/pandas - a recap
+     Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO_SOLUTION.html">
-     Saving data in numpy/pandas - a recap - SOLVED
+     SOLUTIONS: Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary.html">
-     Final exercise and summary
+     Final exercise: heating a box of gas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary_SOLUTION.html">
-     Final exercise and summary - SOLVED
+     SOLUTIONS: Final exercise: heating a box of gas
     </a>
    </li>
   </ul>
@@ -312,32 +316,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul class="current">
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02b_01_Distributions.html">
-     Statistical distributions and python
+     Statistical distributions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02b_01_Distributions_SOLUTIONS.html">
-     Statistical distributions and python - SOLVED
+     SOLUTIONS: Statistical distributions
     </a>
    </li>
    <li class="toctree-l2 current active">
     <a class="current reference internal" href="#">
-     Acronyms and more exploration
+     More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02b_02_MoreStatistics_SOLUTIONS.html">
-     Acronyms and more exploration - SOLVED
+     SOLUTIONS: More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02b_03_Challenge.html">
-     Data challenge…
+     Data challenge: which distribution?
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02b_03_Challenge_SOLUTIONS.html">
-     Data challenge - SOLVED
+     SOLUTIONS: Data challenge: which distribution?
     </a>
    </li>
   </ul>
@@ -359,7 +363,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_01_GeneratingData_SOLUTIONS.html">
-     SOLUTIONS - Generating mock data by drawing from distributions
+     SOLUTIONS: Generating mock data by drawing from distributions
     </a>
    </li>
    <li class="toctree-l2">
@@ -373,7 +377,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_02_ComputingPi_SOLUTIONS.html">
-     SOLUTIONS - Calculating
+     SOLUTIONS: Calculating
      <span class="math notranslate nohighlight">
       \(\pi\)
      </span>
@@ -387,7 +391,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_03_WhatIsNoise_SOLUTIONS.html">
-     SOLUTIONS - What is noise?
+     SOLUTIONS: What is noise?
     </a>
    </li>
   </ul>
@@ -414,12 +418,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise.html">
-     EXERCISE - Initializing a class
+     Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE - Initializing a class
+     SOLUTIONS: Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
@@ -429,27 +433,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice.html">
-     EXERCISES - Practicing defining classes
+     Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice_SOLUTIONS.html">
-     SOLUTIONS: EXERCISES - Practicing defining classes
+     SOLUTIONS: Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_06_Attributes_and_inheritance.html">
-     Class attributes and inheritence
+     Class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise.html">
-     EXERCISE: Class attributes and inheritence
+     Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE: Class attributes and inheritence
+     SOLUTIONS: Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
@@ -486,119 +490,54 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../04a/CompPhys_Lect04a_01_Introduction.html">
-     Introduction
+     Introduction: more Python techniques
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_List_comprehensions_overview.html">
-     List comprehensions - Overview
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions.html">
+     Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1.html">
-     List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions_SOLUTIONS.html">
+     SOLUTIONS: Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1_SOLUTION.html">
-     SOLUTIONS: List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators.html">
+     Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_List_comprehensions_conditionals.html">
-     List Comprehensions - Including conditionals
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators_SOLUTIONS.html">
+     SOLUTIONS: Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2.html">
-     List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion.html">
+     Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2_SOLUTION.html">
-     SOLUTIONS: List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion_SOLUTIONS.html">
+     SOLUTIONS: Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_06_Set_dictionary_comprehensions.html">
-     Set and Dictionary Comprehensions
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects.html">
+     Functions as objects, and lambda
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_07_Generators_overview.html">
-     Generators - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1.html">
-     Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_09_Generators_more_detail.html">
-     Generators - A bit more complexity
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2.html">
-     Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_11_Recursion_overview.html">
-     Recursion - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises.html">
-     Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises_SOLUTION.html">
-     SOLUTIONS: Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_13_Lambda_overview.html">
-     Function as a value and the lambda operator - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises.html">
-     Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises_SOLUTION.html">
-     SOLUTIONS: Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises.html">
-     Summary Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises_SOLUTION.html">
-     Summary Exercises - SOLUTIONS
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects_SOLUTIONS.html">
+     SOLUTIONS: Functions as objects, and lambda
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../04b/overview.html">
-   Lecture 4b: Data Cleaning
+   Lecture 4b: Model Fitting
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" type="checkbox"/>
   <label for="toctree-checkbox-8">
@@ -618,12 +557,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2.html">
-     Data from a Periodic Star
+     Data from a periodic star
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2_SOLUTIONS.html">
-     SOLUTIONS: Data from a Periodic Star
+     SOLUTIONS: Data from a periodic star
     </a>
    </li>
   </ul>
@@ -640,12 +579,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod.html">
-     The Euler Method
+     The Euler method
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod_SOLUTIONS.html">
-     SOLUTIONS: The Euler Method
+     SOLUTIONS: The Euler method
     </a>
    </li>
    <li class="toctree-l2">
@@ -660,39 +599,39 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid.html">
-     The Sinusoid
+     The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid_SOLUTIONS.html">
-     SOLUTIONS: The Sinusoid
+     SOLUTIONS: The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations.html">
-     Coupled Equations
+     Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations_SOLUTIONS.html">
-     SOLUTIONS: Coupled Equations
+     SOLUTIONS: Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation.html">
-     Nonlinear Equation
+     A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation_SOLUTIONS.html">
-     SOLUTIONS: Nonlinear Equation
+     SOLUTIONS: A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../05b/overview.html">
-   Lecture 5b: Ordinary differential equations II
+   Lecture 5b: Midpoint Review
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" type="checkbox"/>
   <label for="toctree-checkbox-10">
@@ -701,43 +640,83 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity.html">
-     Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review.html">
+     Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity_SOLUTION.html">
-     SOLUTIONS: Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth.html">
-     Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review.html">
+     Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth_SOLUTION.html">
-     SOLUTIONS: Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission.html">
-     Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review.html">
+     Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission_SOLUTION.html">
-     SOLUTIONS: Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_BlackHoleMergers.html">
-     Merging black holes
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review.html">
+     Question 4: binomial coefficients
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Challenges.html">
-     Challenges
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 4: binomial coefficients
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review.html">
+     Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review.html">
+     Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review.html">
+     Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review.html">
+     Question 8
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 8
     </a>
    </li>
   </ul>
@@ -754,32 +733,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review.html">
-     Plotting: Review
+     Plotting: review
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Plotting: Review
+     SOLUTIONS: Plotting: review
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter.html">
-     Advanced Plotting: Scatter plots
+     Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter_SOLUTIONS.html">
-     SOLUTIONS - Advanced Plotting: Scatter plots
+     SOLUTIONS: Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps.html">
-     Advanced Plotting: Heatmaps
+     Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps_SOLUTIONS.html">
-     SOLUTIONS- Advanced Plotting: Heatmaps
+     SOLUTIONS: Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
@@ -789,14 +768,34 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_04_Subplots_SOLUTIONS.html">
-     SOLUTIONS- Advanced plotting: subplots
+     SOLUTIONS: Advanced plotting: subplots
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots.html">
+     Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots_SOLUTIONS.html">
+     SOLUTIONS: Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments.html">
+     Installing packages and using environments
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments_SOLUTIONS.html">
+     SOLUTIONS: Installing packages and using environments
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../06b/overview.html">
-   Lecture 6b: Midpoint Review
+   Lecture 6b: Ordinary differential equations II
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" type="checkbox"/>
   <label for="toctree-checkbox-12">
@@ -805,70 +804,50 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review.html">
-     Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity.html">
+     Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity_SOLUTION.html">
+     SOLUTIONS: Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review.html">
-     Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth.html">
+     Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth_SOLUTION.html">
+     SOLUTIONS: Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review.html">
-     Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission.html">
+     Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission_SOLUTION.html">
+     SOLUTIONS: Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review.html">
-     Question 4
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_BlackHoleMergers.html">
+     Merging black holes
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 4
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review.html">
-     Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review.html">
-     Question 6
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 6
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Challenges.html">
+     Challenges
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../07a/overview.html">
-   Lecture 7a: Ordinary differential equations III - N-body simulations and more
+   Lecture 7a: LaTeX
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" type="checkbox"/>
   <label for="toctree-checkbox-13">
@@ -877,25 +856,15 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody.html">
-     N-body Simulations and More
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody_SOLUTIONS.html">
-     N-body Simulations and More - SOLUTIONS
+    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_LaTeX_quickstart.html">
+     LaTeX quick-start
     </a>
    </li>
   </ul>
  </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="../07b/overview.html">
-   Lecture 7b: LaTeX
-  </a>
- </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08a/overview.html">
-   Lecture 8a: Signal processing 1, Discrete Fourier Transforms
+  <a class="reference internal" href="../07b/overview.html">
+   Lecture 7b: Signal processing 1, Discrete Fourier Transforms
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" type="checkbox"/>
   <label for="toctree-checkbox-14">
@@ -904,75 +873,75 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_DFT_overview.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_01_DFT_overview.html">
      Discrete Fourier Transforms - What is a Fourier transform?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_DFT_coding_help.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_02_DFT_coding_help.html">
      Discrete Fourier Transforms - What we need to remember for coding
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard.html">
      Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard_SOLUTION.html">
-     Coding up a Fourier transform - HARD VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy.html">
      Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy_SOLUTION.html">
-     Coding up a Fourier transform - EASY(IER) VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises.html">
+     Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises_SOLUTION.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.html">
+     SOLUTIONS: Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_06_DFT_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_06_DFT_summary.html">
      Discrete Fourier Transforms - SUMMARY
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_07_Aliasing_introduction.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_07_Aliasing_introduction.html">
      Aliasing
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises.html">
      Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises_SOLUTION.html">
-     Aliasing exercises - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises_SOLUTION.html">
+     SOLUTIONS: Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_09_Aliasing_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_09_Aliasing_summary.html">
      Aliasing Summary
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08b/overview.html">
-   Lecture 8b: Signal processing 2, Manipulating data in the frequency domain
+  <a class="reference internal" href="../08a/overview.html">
+   Lecture 8a: Signal processing 2, Manipulating data in the frequency domain
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" type="checkbox"/>
   <label for="toctree-checkbox-15">
@@ -981,50 +950,60 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter.html">
      A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter_SOLUTION.html">
-     A naive implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.html">
+     SOLUTIONS: A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter.html">
      An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter_SOLUTION.html">
-     An improved implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter_SOLUTION.html">
+     SOLUTIONS: An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_LongConvolutionExample.html">
-     A long example of applying a high-pass filter through convolution
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample.html">
+     A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_Scipy.html">
-     High pass filtering with scipy
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample_SOLUTION.html">
+     SOLUTIONS: A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy.html">
+     High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy_SOLUTION.html">
+     SOLUTIONS: High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises.html">
      Exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises_SOLUTION.html">
-     Exercises - SOLUTIONS
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises_SOLUTION.html">
+     SOLUTIONS: Exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09a/overview.html">
-   Lecture 9a: Code Optimization in Python (I)
+  <a class="reference internal" href="../08b/overview.html">
+   Lecture 8b: Code Optimization in Python
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" type="checkbox"/>
   <label for="toctree-checkbox-16">
@@ -1033,80 +1012,80 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_Introduction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_Introduction.html">
      Introduction to optimization
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_InstallingProfilers.html">
-     Importing needed profilers
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_InstallingProfilers.html">
+     Installing the profilers
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_OptimizationExample.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_OptimizationExample.html">
      A long(ish) example showing how to optimize a numerical integration code
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises.html">
-     Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises.html">
+     Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises_SOLUTIONS.html">
-     SOLUTIONS: Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.html">
+     SOLUTIONS: Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt.html">
-     Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt.html">
+     Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt_SOLUTIONS.html">
-     SOLUTIONS: Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.html">
+     SOLUTIONS: Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool.html">
-     Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool.html">
+     Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool_SOLUTIONS.html">
-     SOLUTIONS: Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.html">
+     SOLUTIONS: Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction.html">
      Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.html">
      SOLUTIONS: Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions.html">
      Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions_SOLUTIONS.html">
      SOLUTIONS: Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_09_Acknowledgements.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_09_Acknowledgements.html">
      Acknowledgements
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09b/overview.html">
-   Lecture 9b: Signal processing 3, Cross-correlation, convolution and matched-filtering
+  <a class="reference internal" href="../09a/overview.html">
+   Lecture 9a: Signal processing 3, Cross-correlation, convolution and matched-filtering
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" type="checkbox"/>
   <label for="toctree-checkbox-17">
@@ -1115,30 +1094,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CrossCorrelation1.html">
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_CrossCorrelation1.html">
      Cross-correlation to find a known signal in noise
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_CrossCorrelationExercises.html">
-     Cross correlation exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_CrossCorrelationExercises.html">
+     Cross-correlation exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_FreqDomainCrossCorrelation.html">
-     Using Fourier transforms to do cross-correlation quicker (convolution)
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_FreqDomainCrossCorrelation.html">
+     Using Fourier transforms to do cross-correlation quicker
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_04_SignalExercises.html">
-     Exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_SignalExercises.html">
+     Signal-finding exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10a/overview.html">
-   Lecture 10a: Monte Carlo Techniques
+  <a class="reference internal" href="../09b/overview.html">
+   Lecture 9b: Monte Carlo Techniques
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" type="checkbox"/>
   <label for="toctree-checkbox-18">
@@ -1147,40 +1126,40 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG.html">
      Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG_SOLUTIONS.html">
      SOLUTIONS: Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino.html">
      Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino_SOLUTIONS.html">
      SOLUTIONS: Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties.html">
-     Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties.html">
+     Parameter uncertainties with Monte Carlo
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties_SOLUTIONS.html">
-     SOLUTIONS: Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties_SOLUTIONS.html">
+     SOLUTIONS: Parameter uncertainties with Monte Carlo
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10b/overview.html">
-   Lecture 10b: Significance
+  <a class="reference internal" href="../10a/overview.html">
+   Lecture 10a: Significance
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" type="checkbox"/>
   <label for="toctree-checkbox-19">
@@ -1189,30 +1168,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_Introduction.html">
-     Significance - why does it matter?
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_Introduction.html">
+     Significance: why does it matter?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_Demonstration_of_FAR.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_Demonstration_of_FAR.html">
      Computing the significance of a weak signal
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_differing_signals.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_differing_signals.html">
      Computing significance for different signals
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_extrapolating.html">
-     Assessing significance of very loud signals
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_04_extrapolating.html">
+     Assessing the significance of very loud signals
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11a/overview.html">
-   Lecture 11a: Markov Chain Monte Carlo
+  <a class="reference internal" href="../10b/overview.html">
+   Lecture 10b: Markov Chain Monte Carlo
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" type="checkbox"/>
   <label for="toctree-checkbox-20">
@@ -1221,60 +1200,28 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_01_TheGoldfishBowlDescription.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_TheGoldfishBowlDescription.html">
      The Goldfish Bowl - Description
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_02_TheGoldfishBowlDemonstration.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_TheGoldfishBowlDemonstration.html">
      The Goldfish Bowl - Interactive Demonstration
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_03_BayesTheorem.html">
-     Bayes Theorem
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_BayesTheorem.html">
+     Bayes’ theorem
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_04_NoisyDataFittingRevisited.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_NoisyDataFittingRevisited.html">
      Fitting noisy data revisited
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_05_FittingSignals.html">
-     Finding parameters of signals in noise - CHALLENGING
-    </a>
-   </li>
-  </ul>
- </li>
- <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11b/overview.html">
-   Lecture 11b: Using Cython to get the speed of C in Python
-  </a>
-  <input class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" type="checkbox"/>
-  <label for="toctree-checkbox-21">
-   <i class="fas fa-chevron-down">
-   </i>
-  </label>
-  <ul>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_1_CythonDemonstration.html">
-     Cython demonstrated
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_2_CythonDemonstration2.html">
-     A longer Cython example
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_3_Examples1.html">
-     Exercise Set 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_4_Examples2.html">
-     Exercise Set 2
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_05_FittingSignals.html">
+     Finding the parameters of signals in noise (Challenge)
     </a>
    </li>
   </ul>
@@ -1522,60 +1469,29 @@ title="Print to PDF"
     <nav id="bd-toc-nav" aria-label="Page">
         <ul class="visible nav section-nav flex-column">
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#rvs-pdf-pmf-cdf-and-other-acronyms">
-   RVS, PDF, PMF, CDF and other acronyms…
+  <a class="reference internal nav-link" href="#what-a-distribution-object-can-do-core">
+   1. What a distribution object can do (Core)
   </a>
-  <ul class="nav section-nav flex-column">
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#exercise">
-     Exercise
-    </a>
-   </li>
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id1">
-     Exercise
-    </a>
-   </li>
-  </ul>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#large-number-limit">
-   Large number limit
+  <a class="reference internal nav-link" href="#large-numbers-of-counts-core">
+   2. Large numbers of counts (Core)
   </a>
-  <ul class="nav section-nav flex-column">
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id2">
-     Exercise
-    </a>
-   </li>
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id3">
-     Exercise
-    </a>
-   </li>
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id4">
-     Exercise
-    </a>
-   </li>
-  </ul>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#higher-moments">
-   Higher Moments
+  <a class="reference internal nav-link" href="#the-central-limit-theorem-further">
+   3. The central limit theorem (Further)
   </a>
-  <ul class="nav section-nav flex-column">
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id5">
-     Exercise
-    </a>
-   </li>
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id6">
-     Exercise
-    </a>
-   </li>
-  </ul>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#skewness-and-kurtosis-challenge">
+   4. Skewness and kurtosis (Challenge)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#summary">
+   Summary
+  </a>
  </li>
 </ul>
 
@@ -1586,7 +1502,7 @@ title="Print to PDF"
         <div class="col pl-md-3 pl-lg-5 content-container">
             <!-- Table of contents that is only displayed when printing the page -->
             <div id="jb-print-docs-body" class="onlyprint">
-                <h1>Acronyms and more exploration</h1>
+                <h1>More statistics: PDFs, CDFs and large numbers</h1>
                 <!-- Table of contents -->
                 <div id="print-main-content">
                     <div id="jb-print-toc">
@@ -1597,60 +1513,29 @@ title="Print to PDF"
                         <nav aria-label="Page">
                             <ul class="visible nav section-nav flex-column">
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#rvs-pdf-pmf-cdf-and-other-acronyms">
-   RVS, PDF, PMF, CDF and other acronyms…
+  <a class="reference internal nav-link" href="#what-a-distribution-object-can-do-core">
+   1. What a distribution object can do (Core)
   </a>
-  <ul class="nav section-nav flex-column">
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#exercise">
-     Exercise
-    </a>
-   </li>
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id1">
-     Exercise
-    </a>
-   </li>
-  </ul>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#large-number-limit">
-   Large number limit
+  <a class="reference internal nav-link" href="#large-numbers-of-counts-core">
+   2. Large numbers of counts (Core)
   </a>
-  <ul class="nav section-nav flex-column">
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id2">
-     Exercise
-    </a>
-   </li>
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id3">
-     Exercise
-    </a>
-   </li>
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id4">
-     Exercise
-    </a>
-   </li>
-  </ul>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#higher-moments">
-   Higher Moments
+  <a class="reference internal nav-link" href="#the-central-limit-theorem-further">
+   3. The central limit theorem (Further)
   </a>
-  <ul class="nav section-nav flex-column">
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id5">
-     Exercise
-    </a>
-   </li>
-   <li class="toc-h3 nav-item toc-entry">
-    <a class="reference internal nav-link" href="#id6">
-     Exercise
-    </a>
-   </li>
-  </ul>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#skewness-and-kurtosis-challenge">
+   4. Skewness and kurtosis (Challenge)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#summary">
+   Summary
+  </a>
  </li>
 </ul>
 
@@ -1662,132 +1547,275 @@ title="Print to PDF"
                 
               <div>
                 
-  <section class="tex2jax_ignore mathjax_ignore" id="acronyms-and-more-exploration">
-<h1>Acronyms and more exploration<a class="headerlink" href="#acronyms-and-more-exploration" title="Permalink to this headline">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="more-statistics-pdfs-cdfs-and-large-numbers">
+<h1>More statistics: PDFs, CDFs and large numbers<a class="headerlink" href="#more-statistics-pdfs-cdfs-and-large-numbers" title="Permalink to this headline">#</a></h1>
+<p>In the last notebook we <em>made random samples</em> from distributions. Often, though, we want to ask a question about the distribution itself: how likely is a measurement this far from the expected value? How many counts should set off a radiation alarm? <code class="docutils literal notranslate"><span class="pre">scipy.stats</span></code> can answer questions like these exactly, without making any random numbers at all. Then we’ll look at what happens to the Poisson distribution when the counts get large, and why the normal distribution turns up everywhere.</p>
+<blockquote>
+<div><p><strong>How this notebook is organised</strong></p>
+<ul class="simple">
+<li><p><strong>Core</strong> sections are the important part. If you finish the Core sections, you have done what you need to.</p></li>
+<li><p><strong>Further</strong> sections give more practice and more physics. Try them if you have time.</p></li>
+<li><p><strong>Challenge</strong> sections are open-ended and harder. Nobody is expected to finish them.</p></li>
+</ul>
+<p>Cells marked <strong>Check</strong> test your answers. Run them and they will tell you if something looks wrong.</p>
+</div></blockquote>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">matplotlib</span> inline
 <span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
 <span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
-<span class="kn">import</span> <span class="nn">numpy.random</span> <span class="k">as</span> <span class="nn">rnd</span>
-<span class="kn">import</span> <span class="nn">scipy.stats</span> <span class="k">as</span> <span class="nn">sci_rnd</span>
-<span class="kn">from</span> <span class="nn">scipy.stats</span> <span class="kn">import</span> <span class="n">kurtosis</span>
-<span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
+<span class="kn">import</span> <span class="nn">scipy.stats</span> <span class="k">as</span> <span class="nn">stats</span>
+
+<span class="c1"># A random number generator. Giving it a seed means everyone gets the same &quot;random&quot; numbers.</span>
+<span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 </div>
-<section id="rvs-pdf-pmf-cdf-and-other-acronyms">
-<h2>RVS, PDF, PMF, CDF and other acronyms…<a class="headerlink" href="#rvs-pdf-pmf-cdf-and-other-acronyms" title="Permalink to this headline">#</a></h2>
-<p>By now you will likely have noticed that in scipy.stats we called “distribution”.rvs to get random varibles which were distributed as a particular distribution.</p>
-<p>So what do the other functions mean within the class of a particular distribution?</p>
-<section id="exercise">
-<h3>Exercise<a class="headerlink" href="#exercise" title="Permalink to this headline">#</a></h3>
-<p>Look up the definitions of:</p>
-<ol class="simple">
-<li><p>RVS</p></li>
-<li><p>PMF</p></li>
-<li><p>PDF</p></li>
-<li><p>CDF</p></li>
-<li><p>PPF</p></li>
-</ol>
-<p>Write them down below</p>
+<section id="what-a-distribution-object-can-do-core">
+<h2>1. What a distribution object can do (Core)<a class="headerlink" href="#what-a-distribution-object-can-do-core" title="Permalink to this headline">#</a></h2>
+<p>Every distribution in <code class="docutils literal notranslate"><span class="pre">scipy.stats</span></code> has these methods (and more):</p>
+<table class="colwidths-auto table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Method</p></th>
+<th class="head"><p>Name</p></th>
+<th class="head"><p>What it gives</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.rvs(...)</span></code></p></td>
+<td><p>Random variates</p></td>
+<td><p>Random samples, as in the last notebook.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">.pdf(x,</span> <span class="pre">...)</span></code></p></td>
+<td><p>Probability density function</p></td>
+<td><p>For a <em>continuous</em> distribution: how likely values near <code class="docutils literal notranslate"><span class="pre">x</span></code> are. The probability of being between <span class="math notranslate nohighlight">\(a\)</span> and <span class="math notranslate nohighlight">\(b\)</span> is the area under the PDF between them.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.pmf(k,</span> <span class="pre">...)</span></code></p></td>
+<td><p>Probability mass function</p></td>
+<td><p>For a <em>discrete</em> distribution: the probability of getting exactly <code class="docutils literal notranslate"><span class="pre">k</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">.cdf(x,</span> <span class="pre">...)</span></code></p></td>
+<td><p>Cumulative distribution function</p></td>
+<td><p>The probability of getting a value <strong>less than or equal to</strong> <code class="docutils literal notranslate"><span class="pre">x</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.sf(x,</span> <span class="pre">...)</span></code></p></td>
+<td><p>Survival function</p></td>
+<td><p>The probability of getting a value <strong>greater than</strong> <code class="docutils literal notranslate"><span class="pre">x</span></code>: <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">-</span> <span class="pre">cdf(x)</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">.ppf(q,</span> <span class="pre">...)</span></code></p></td>
+<td><p>Percent point function</p></td>
+<td><p>The inverse of the CDF: the value that a fraction <code class="docutils literal notranslate"><span class="pre">q</span></code> of samples are below.</p></td>
+</tr>
+</tbody>
+</table>
+<p>The parameters go after <code class="docutils literal notranslate"><span class="pre">x</span></code>: for the normal distribution they are the mean and standard deviation (<code class="docutils literal notranslate"><span class="pre">loc</span></code> and <code class="docutils literal notranslate"><span class="pre">scale</span></code>), and for the Poisson distribution the mean <code class="docutils literal notranslate"><span class="pre">mu</span></code>. For example, the PDF of a normal distribution with a mean of 5 and a standard deviation of 2, plotted as a curve on top of a histogram of samples from it:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
-</pre></div>
-</div>
-</div>
-</div>
-</section>
-<section id="id1">
-<h3>Exercise<a class="headerlink" href="#id1" title="Permalink to this headline">#</a></h3>
-<ol class="simple">
-<li><p>Use the scipy stats package and the above definitions to plot a curve (not a histogram!) of a Gaussian Distribution from x=0 to x=10 where the Gaussian distribution has a mean of 5 and a standard deviation of 2.</p></li>
-</ol>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
-</pre></div>
-</div>
-</div>
-</div>
-</section>
-</section>
-<section id="large-number-limit">
-<h2>Large number limit<a class="headerlink" href="#large-number-limit" title="Permalink to this headline">#</a></h2>
-<p>Let’s see what happens when we have a high average rate of counts in a Poisson process.</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">poisson1</span> <span class="o">=</span> <span class="n">rnd</span><span class="o">.</span><span class="n">poisson</span><span class="p">(</span><span class="mf">1.</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">10000</span><span class="p">)</span>
-<span class="n">poisson10</span> <span class="o">=</span> <span class="n">rnd</span><span class="o">.</span><span class="n">poisson</span><span class="p">(</span><span class="mf">10.</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">10000</span><span class="p">)</span>
-<span class="n">poisson10000</span> <span class="o">=</span> <span class="n">rnd</span><span class="o">.</span><span class="n">poisson</span><span class="p">(</span><span class="mf">10000.</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">10000</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">poisson1</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">10</span><span class="o">+</span><span class="mf">0.5</span><span class="p">),</span> <span class="n">density</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">samples</span> <span class="o">=</span> <span class="n">stats</span><span class="o">.</span><span class="n">norm</span><span class="o">.</span><span class="n">rvs</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">100000</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="n">rng</span><span class="p">)</span>
+<span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span> <span class="mi">13</span><span class="p">,</span> <span class="mi">500</span><span class="p">)</span>
+
+<span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">samples</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">density</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Samples&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">stats</span><span class="o">.</span><span class="n">norm</span><span class="o">.</span><span class="n">pdf</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;PDF&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;x&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;Probability density&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>(array([0.3678, 0.3689, 0.1863, 0.0584, 0.0144, 0.0037, 0.0005, 0.    ,
-        0.    , 0.    ]),
- array([ 0.,  1.,  2.,  3.,  4.,  5.,  6.,  7.,  8.,  9., 10.]),
- &lt;BarContainer object of 10 artists&gt;)
-</pre></div>
-</div>
-<img alt="../_images/CompPhys_Lect02b_02_MoreStatistics_9_1.png" src="../_images/CompPhys_Lect02b_02_MoreStatistics_9_1.png" />
+<img alt="../_images/CompPhys_Lect02b_02_MoreStatistics_4_0.png" src="../_images/CompPhys_Lect02b_02_MoreStatistics_4_0.png" />
 </div>
 </div>
-<div class="cell docutils container">
+<p><strong>Exercise 1.1.</strong> In the last notebook, students measured <span class="math notranslate nohighlight">\(g\)</span> with a random error of <span class="math notranslate nohighlight">\(0.05\ \mathrm{m\,s^{-2}}\)</span>. Use the normal CDF to work out:</p>
+<ol class="simple">
+<li><p>the probability that one student’s measurement is below 9.70 (store it in <code class="docutils literal notranslate"><span class="pre">p_low</span></code>);</p></li>
+<li><p>the probability that it is more than <span class="math notranslate nohighlight">\(2\sigma\)</span> away from 9.81, in <em>either</em> direction (store it in <code class="docutils literal notranslate"><span class="pre">p_2sigma</span></code>). Is it about 5%?</p></li>
+</ol>
+<p>Then plot the CDF of this distribution, from 9.6 to 10.0.</p>
+<details>
+<summary><b>Hint</b></summary>
+<p><code class="docutils literal notranslate"><span class="pre">stats.norm.cdf(9.70,</span> <span class="pre">9.81,</span> <span class="pre">0.05)</span></code> is the probability of a value below 9.70. For part 2, the probability of being more than <span class="math notranslate nohighlight">\(2\sigma\)</span> <em>below</em> is <code class="docutils literal notranslate"><span class="pre">cdf(9.71,</span> <span class="pre">...)</span></code>, and by symmetry the probability of being more than <span class="math notranslate nohighlight">\(2\sigma\)</span> <em>above</em> is the same.</p>
+</details><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">poisson10</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">25</span><span class="p">)</span><span class="o">+</span><span class="mf">0.5</span><span class="p">),</span> <span class="n">density</span><span class="o">=</span><span class="kc">True</span><span class="p">);</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">p_low</span> <span class="o">=</span> <span class="o">...</span>  <span class="c1"># Answer here</span>
+<span class="n">p_2sigma</span> <span class="o">=</span> <span class="o">...</span>  <span class="c1"># Answer here</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">p_low</span><span class="p">,</span> <span class="n">p_2sigma</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/CompPhys_Lect02b_02_MoreStatistics_10_0.png" src="../_images/CompPhys_Lect02b_02_MoreStatistics_10_0.png" />
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Ellipsis Ellipsis
+</pre></div>
+</div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">poisson10000</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="mi">30</span><span class="p">,</span> <span class="n">density</span><span class="o">=</span><span class="kc">True</span><span class="p">);</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">p_low</span> <span class="o">-</span> <span class="mf">0.0139</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.0005</span><span class="p">,</span> <span class="s2">&quot;p_low should be about 0.014: did you put the mean and the standard deviation in the right order?&quot;</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">p_2sigma</span> <span class="o">-</span> <span class="mf">0.0455</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.0005</span><span class="p">,</span> <span class="s2">&quot;p_2sigma should be about 0.0455, a bit less than 5%&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/CompPhys_Lect02b_02_MoreStatistics_11_0.png" src="../_images/CompPhys_Lect02b_02_MoreStatistics_11_0.png" />
-</div>
-</div>
-<section id="id2">
-<h3>Exercise<a class="headerlink" href="#id2" title="Permalink to this headline">#</a></h3>
-<p>What are the mean and variance of these three processes?</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
+<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
+<span class="ne">TypeError</span><span class="g g-Whitespace">                                 </span>Traceback (most recent call last)
+<span class="n">Input</span> <span class="n">In</span> <span class="p">[</span><span class="mi">4</span><span class="p">],</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
+<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="c1"># Check: run me</span>
+<span class="ne">----&gt; </span><span class="mi">2</span> <span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">p_low</span> <span class="o">-</span> <span class="mf">0.0139</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.0005</span><span class="p">,</span> <span class="s2">&quot;p_low should be about 0.014: did you put the mean and the standard deviation in the right order?&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">p_2sigma</span> <span class="o">-</span> <span class="mf">0.0455</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.0005</span><span class="p">,</span> <span class="s2">&quot;p_2sigma should be about 0.0455, a bit less than 5%&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">4</span> <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+
+<span class="ne">TypeError</span>: unsupported operand type(s) for -: &#39;ellipsis&#39; and &#39;float&#39;
 </pre></div>
 </div>
 </div>
 </div>
-</section>
-<section id="id3">
-<h3>Exercise<a class="headerlink" href="#id3" title="Permalink to this headline">#</a></h3>
-<p>How do the mean and variance depend on the rate of the Poisson process? Can you make a plot? Do number of counts become more or less accurate as they get big?</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
-</pre></div>
-</div>
-</div>
-</div>
-</section>
-<section id="id4">
-<h3>Exercise<a class="headerlink" href="#id4" title="Permalink to this headline">#</a></h3>
+<p><strong>Exercise 1.2.</strong> A Geiger counter near a source counts 4.2 clicks per second on average (a Poisson distribution with <code class="docutils literal notranslate"><span class="pre">mu=4.2</span></code>).</p>
 <ol class="simple">
-<li><p>Can you make a normal distribution that looks like poisson10 and another that matches poisson10000? Plot them and verify that they look alike.</p></li>
+<li><p>Use the PMF to find the probability of exactly 0 clicks in a second, and store it in <code class="docutils literal notranslate"><span class="pre">p_zero</span></code>. Plot the PMF for 0 to 15 clicks, as points or bars.</p></li>
+<li><p>Use the survival function to find the probability of <em>more than</em> 9 clicks in a second (that is, 10 or more). Store it in <code class="docutils literal notranslate"><span class="pre">p_ten_or_more</span></code>.</p></li>
+<li><p>The counter has an alarm that should go off less than once a day by chance. What’s the smallest number of clicks in one second, <span class="math notranslate nohighlight">\(N\)</span>, for which the probability of <span class="math notranslate nohighlight">\(N\)</span> <em>or more</em> is less than one in 86,400 (the number of seconds in a day)? Store it in <code class="docutils literal notranslate"><span class="pre">alarm_level</span></code>. Use <code class="docutils literal notranslate"><span class="pre">ppf</span></code>, then check your answer with <code class="docutils literal notranslate"><span class="pre">sf</span></code>.</p></li>
+</ol>
+<details>
+<summary><b>Hint</b></summary>
+<p><code class="docutils literal notranslate"><span class="pre">stats.poisson.ppf(q,</span> <span class="pre">4.2)</span></code> gives the smallest <span class="math notranslate nohighlight">\(k\)</span> for which the CDF (the probability of <span class="math notranslate nohighlight">\(k\)</span> or fewer) is at least <code class="docutils literal notranslate"><span class="pre">q</span></code>. If the probability of <span class="math notranslate nohighlight">\(k\)</span> or fewer is at least <span class="math notranslate nohighlight">\(1 - 1/86400\)</span>, the probability of <em>more</em> than <span class="math notranslate nohighlight">\(k\)</span> is at most <span class="math notranslate nohighlight">\(1/86400\)</span>. So the alarm level is one more than <code class="docutils literal notranslate"><span class="pre">ppf(1</span> <span class="pre">-</span> <span class="pre">1/86400,</span> <span class="pre">4.2)</span></code>. Check with <code class="docutils literal notranslate"><span class="pre">stats.poisson.sf(alarm_level</span> <span class="pre">-</span> <span class="pre">1,</span> <span class="pre">4.2)</span></code>, the probability of <code class="docutils literal notranslate"><span class="pre">alarm_level</span></code> or more.</p>
+</details><div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">p_zero</span> <span class="o">=</span> <span class="o">...</span>  <span class="c1"># Answer here</span>
+<span class="n">p_ten_or_more</span> <span class="o">=</span> <span class="o">...</span>  <span class="c1"># Answer here</span>
+<span class="n">alarm_level</span> <span class="o">=</span> <span class="o">...</span>  <span class="c1"># Answer here</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">p_zero</span><span class="p">,</span> <span class="n">p_ten_or_more</span><span class="p">,</span> <span class="n">alarm_level</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Ellipsis Ellipsis Ellipsis
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">p_zero</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="mf">4.2</span><span class="p">))</span> <span class="o">&lt;</span> <span class="mf">1e-6</span><span class="p">,</span> <span class="s2">&quot;The probability of no clicks should be exp(-4.2), about 0.015&quot;</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">p_ten_or_more</span> <span class="o">-</span> <span class="mf">0.0111</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.0005</span><span class="p">,</span> <span class="s2">&quot;The probability of 10 or more clicks should be about 0.011&quot;</span>
+<span class="k">assert</span> <span class="n">stats</span><span class="o">.</span><span class="n">poisson</span><span class="o">.</span><span class="n">sf</span><span class="p">(</span><span class="n">alarm_level</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">1</span> <span class="o">/</span> <span class="mi">86400</span> <span class="o">&lt;</span> <span class="n">stats</span><span class="o">.</span><span class="n">poisson</span><span class="o">.</span><span class="n">sf</span><span class="p">(</span><span class="n">alarm_level</span> <span class="o">-</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">),</span> <span class="s2">&quot;alarm_level should be the smallest N with P(N or more) &lt; 1/86400&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
+<span class="ne">TypeError</span><span class="g g-Whitespace">                                 </span>Traceback (most recent call last)
+<span class="n">Input</span> <span class="n">In</span> <span class="p">[</span><span class="mi">6</span><span class="p">],</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
+<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="c1"># Check: run me</span>
+<span class="ne">----&gt; </span><span class="mi">2</span> <span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">p_zero</span> <span class="o">-</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="mf">4.2</span><span class="p">))</span> <span class="o">&lt;</span> <span class="mf">1e-6</span><span class="p">,</span> <span class="s2">&quot;The probability of no clicks should be exp(-4.2), about 0.015&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">p_ten_or_more</span> <span class="o">-</span> <span class="mf">0.0111</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.0005</span><span class="p">,</span> <span class="s2">&quot;The probability of 10 or more clicks should be about 0.011&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">4</span> <span class="k">assert</span> <span class="n">stats</span><span class="o">.</span><span class="n">poisson</span><span class="o">.</span><span class="n">sf</span><span class="p">(</span><span class="n">alarm_level</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">1</span> <span class="o">/</span> <span class="mi">86400</span> <span class="o">&lt;</span> <span class="n">stats</span><span class="o">.</span><span class="n">poisson</span><span class="o">.</span><span class="n">sf</span><span class="p">(</span><span class="n">alarm_level</span> <span class="o">-</span> <span class="mi">2</span><span class="p">,</span> <span class="mf">4.2</span><span class="p">),</span> <span class="s2">&quot;alarm_level should be the smallest N with P(N or more) &lt; 1/86400&quot;</span>
+
+<span class="ne">TypeError</span>: unsupported operand type(s) for -: &#39;ellipsis&#39; and &#39;float&#39;
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="large-numbers-of-counts-core">
+<h2>2. Large numbers of counts (Core)<a class="headerlink" href="#large-numbers-of-counts-core" title="Permalink to this headline">#</a></h2>
+<p>What happens to the Poisson distribution when the average number of counts gets large? Here are 10,000 samples for average rates of 1, 10 and 10,000:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">poisson1</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">poisson</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">10000</span><span class="p">)</span>
+<span class="n">poisson10</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">poisson</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">10000</span><span class="p">)</span>
+<span class="n">poisson10000</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">poisson</span><span class="p">(</span><span class="mi">10000</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">10000</span><span class="p">)</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mf">3.5</span><span class="p">))</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">poisson1</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="o">-</span><span class="mf">0.5</span><span class="p">,</span> <span class="mf">8.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">density</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">poisson10</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="o">-</span><span class="mf">0.5</span><span class="p">,</span> <span class="mf">26.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="n">density</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">hist</span><span class="p">(</span><span class="n">poisson10000</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">density</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">ax</span><span class="p">,</span> <span class="n">rate</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">axes</span><span class="p">,</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10000</span><span class="p">]):</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Average rate </span><span class="si">{</span><span class="n">rate</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;Counts&quot;</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;Probability&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../_images/CompPhys_Lect02b_02_MoreStatistics_12_0.png" src="../_images/CompPhys_Lect02b_02_MoreStatistics_12_0.png" />
+</div>
+</div>
+<p><strong>Exercise 2.1.</strong> For average rates from 1 to 1000, make 10,000 Poisson samples, and find their mean and standard deviation. Plot the <em>relative</em> scatter, (standard deviation) / (mean), against the rate on log-log axes. Do counts become more or less precise as they get bigger? Store the relative scatter for a rate of 100 in <code class="docutils literal notranslate"><span class="pre">relative_100</span></code>.</p>
+<details>
+<summary><b>Hint</b></summary>
+<p>Use <code class="docutils literal notranslate"><span class="pre">rates</span> <span class="pre">=</span> <span class="pre">np.array([1,</span> <span class="pre">3,</span> <span class="pre">10,</span> <span class="pre">30,</span> <span class="pre">100,</span> <span class="pre">300,</span> <span class="pre">1000])</span></code> and a <code class="docutils literal notranslate"><span class="pre">for</span></code> loop to fill in arrays of means and standard deviations. Compare your results with <span class="math notranslate nohighlight">\(1/\sqrt{\text{rate}}\)</span>.</p>
+</details><div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">relative_100</span> <span class="o">=</span> <span class="o">...</span>  <span class="c1"># Answer here</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">relative_100</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.005</span><span class="p">,</span> <span class="s2">&quot;For a rate of 100, the standard deviation should be about 10, so the relative scatter about 0.1&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
+<span class="ne">TypeError</span><span class="g g-Whitespace">                                 </span>Traceback (most recent call last)
+<span class="n">Input</span> <span class="n">In</span> <span class="p">[</span><span class="mi">9</span><span class="p">],</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
+<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="c1"># Check: run me</span>
+<span class="ne">----&gt; </span><span class="mi">2</span> <span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">relative_100</span> <span class="o">-</span> <span class="mf">0.1</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.005</span><span class="p">,</span> <span class="s2">&quot;For a rate of 100, the standard deviation should be about 10, so the relative scatter about 0.1&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+
+<span class="ne">TypeError</span>: unsupported operand type(s) for -: &#39;ellipsis&#39; and &#39;float&#39;
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Exercise 2.2.</strong> On top of the histograms of <code class="docutils literal notranslate"><span class="pre">poisson10</span></code> and <code class="docutils literal notranslate"><span class="pre">poisson10000</span></code>, plot the PDF of a normal distribution with the same mean and standard deviation. How well do they match?</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
+</pre></div>
+</div>
+</div>
+</div>
+<blockquote>
+<div><p><strong>Key idea:</strong> for large numbers of counts, the Poisson distribution becomes a normal distribution with mean <span class="math notranslate nohighlight">\(\lambda\)</span> and standard deviation <span class="math notranslate nohighlight">\(\sqrt{\lambda}\)</span>. This is one example of the <em>central limit theorem</em>: add up lots of independent random things (here, lots of independent decays), and the total is close to normally distributed, <em>whatever</em> the distribution of each one.</p>
+</div></blockquote>
+</section>
+<section id="the-central-limit-theorem-further">
+<h2>3. The central limit theorem (Further)<a class="headerlink" href="#the-central-limit-theorem-further" title="Permalink to this headline">#</a></h2>
+<p><strong>Exercise 3.1.</strong> Make 100,000 samples of the <em>sum</em> of <span class="math notranslate nohighlight">\(n\)</span> uniform random numbers between 0 and 1, for <span class="math notranslate nohighlight">\(n\)</span> = 1, 2, 3 and 12. Plot a histogram for each. What happens to the shape? (Hint: <code class="docutils literal notranslate"><span class="pre">rng.uniform(0,</span> <span class="pre">1,</span> <span class="pre">size=(100000,</span> <span class="pre">n))</span></code> makes a 2D array with <code class="docutils literal notranslate"><span class="pre">n</span></code> columns, and <code class="docutils literal notranslate"><span class="pre">np.sum(...,</span> <span class="pre">axis=1)</span></code> adds along each row.)</p>
+<p>For <span class="math notranslate nohighlight">\(n = 12\)</span>, compare with a normal distribution with mean <span class="math notranslate nohighlight">\(n/2 = 6\)</span> and standard deviation <span class="math notranslate nohighlight">\(\sqrt{n/12} = 1\)</span>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="skewness-and-kurtosis-challenge">
+<h2>4. Skewness and kurtosis (Challenge)<a class="headerlink" href="#skewness-and-kurtosis-challenge" title="Permalink to this headline">#</a></h2>
+<p>The mean and the standard deviation don’t tell you everything about the shape of a distribution. Two more statistics are:</p>
+<ul class="simple">
+<li><p><strong>skewness</strong>: how lopsided the distribution is. It’s zero for a symmetric distribution, positive if it has a longer tail to the right.</p></li>
+<li><p><strong>kurtosis</strong>: how heavy the tails are compared with a normal distribution. SciPy defines it so that it is zero for a normal distribution.</p></li>
+</ul>
+<p>They’re in <code class="docutils literal notranslate"><span class="pre">scipy.stats</span></code> as <code class="docutils literal notranslate"><span class="pre">stats.skew(data)</span></code> and <code class="docutils literal notranslate"><span class="pre">stats.kurtosis(data)</span></code>.</p>
+<ol class="simple">
+<li><p>Find the skewness and kurtosis of <code class="docutils literal notranslate"><span class="pre">poisson10</span></code>, and of a normal sample with the same mean and standard deviation. Can you tell them apart, even though the mean and standard deviation are the same? Then do the same for <code class="docutils literal notranslate"><span class="pre">poisson10000</span></code>.</p></li>
+<li><p>For a Poisson distribution, the skewness is <span class="math notranslate nohighlight">\(1/\sqrt{\lambda}\)</span> and the kurtosis is <span class="math notranslate nohighlight">\(1/\lambda\)</span>. Check this for rates from 1 to 1000. Why does this agree with what you found in Section 2?</p></li>
 </ol>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1797,37 +1825,13 @@ title="Print to PDF"
 </div>
 </div>
 </section>
-</section>
-<section id="higher-moments">
-<h2>Higher Moments<a class="headerlink" href="#higher-moments" title="Permalink to this headline">#</a></h2>
-<p>There are more statistics that can be calculated beyond mean and standard deviation. The next two are called skewness and kurtosis.</p>
-<p>If two distributions have the same mean and standard deviation, kurtosis can help tell them apart. Positive kurtosis means that there are many values very far from the center; negative that they are concentrated at the middle. The normal distribution is defined to have zero kurtosis.</p>
-<section id="id5">
-<h3>Exercise<a class="headerlink" href="#id5" title="Permalink to this headline">#</a></h3>
-<ol class="simple">
-<li><p>Recall how to make a normal distribution with the same mean and standard deviation as a given Poisson distribution. We’ve imported a <code class="docutils literal notranslate"><span class="pre">kurtosis</span></code> function (see above). Try using the kurtosis to prove that poisson and normal distibutions are actually different.  Redo this for Poisson10000 - what do you notice?</p></li>
-</ol>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
-</pre></div>
-</div>
-</div>
-</div>
-</section>
-<section id="id6">
-<h3>Exercise<a class="headerlink" href="#id6" title="Permalink to this headline">#</a></h3>
-<ol class="simple">
-<li><p>Find a function to import for skewness and test this for your two distributions.</p></li>
-</ol>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
-</pre></div>
-</div>
-</div>
-</div>
-</section>
+<section id="summary">
+<h2>Summary<a class="headerlink" href="#summary" title="Permalink to this headline">#</a></h2>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">scipy.stats</span></code> distributions have <code class="docutils literal notranslate"><span class="pre">.pdf</span></code> (continuous) or <code class="docutils literal notranslate"><span class="pre">.pmf</span></code> (discrete), <code class="docutils literal notranslate"><span class="pre">.cdf</span></code>, <code class="docutils literal notranslate"><span class="pre">.sf</span></code> and <code class="docutils literal notranslate"><span class="pre">.ppf</span></code>, as well as <code class="docutils literal notranslate"><span class="pre">.rvs</span></code>. These answer questions about probabilities exactly, without random sampling.</p></li>
+<li><p>For a count with a large average <span class="math notranslate nohighlight">\(\lambda\)</span>, the Poisson distribution is close to a normal distribution with standard deviation <span class="math notranslate nohighlight">\(\sqrt{\lambda}\)</span>, so the relative uncertainty is <span class="math notranslate nohighlight">\(1/\sqrt{\lambda}\)</span>.</p></li>
+<li><p>The central limit theorem: sums of many independent random numbers are close to normally distributed. That’s why the normal distribution describes the scatter of so many measurements.</p></li>
+</ul>
 </section>
 </section>
 
@@ -1862,13 +1866,13 @@ title="Print to PDF"
         <i class="fas fa-angle-left"></i>
         <div class="prev-next-info">
             <p class="prev-next-subtitle">previous</p>
-            <p class="prev-next-title">Statistical distributions and python - SOLVED</p>
+            <p class="prev-next-title">SOLUTIONS: Statistical distributions</p>
         </div>
     </a>
     <a class='right-next' id="next-link" href="CompPhys_Lect02b_02_MoreStatistics_SOLUTIONS.html" title="next page">
     <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Acronyms and more exploration - SOLVED</p>
+        <p class="prev-next-title">SOLUTIONS: More statistics: PDFs, CDFs and large numbers</p>
     </div>
     <i class="fas fa-angle-right"></i>
     </a>

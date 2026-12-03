@@ -1,0 +1,1835 @@
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+    <title>LaTeX quick-start &#8212; Computational Physics U24568</title>
+    
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=1999514e3f237ded88cf" rel="stylesheet">
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=1999514e3f237ded88cf" rel="stylesheet">
+
+    
+  <link rel="stylesheet"
+    href="../_static/vendor/fontawesome/5.13.0/css/all.min.css">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../_static/vendor/fontawesome/5.13.0/webfonts/fa-solid-900.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin
+    href="../_static/vendor/fontawesome/5.13.0/webfonts/fa-brands-400.woff2">
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" href="../_static/styles/sphinx-book-theme.css?digest=5115cc725059bd94278eecd172e13a965bf8f5a9" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/design-style.b7bb847fb20b106c3d81b95245e65545.min.css" />
+    
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=1999514e3f237ded88cf">
+
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/doctools.js"></script>
+    <script src="../_static/clipboard.min.js"></script>
+    <script src="../_static/copybutton.js"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?digest=9c920249402e914e316237a7dbc6769907cce411"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown, .tag_hide_input div.cell_input, .tag_hide-input div.cell_input, .tag_hide_output div.cell_output, .tag_hide-output div.cell_output, .tag_hide_cell.cell, .tag_hide-cell.cell';</script>
+    <script src="../_static/design-tabs.js"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
+const thebe_selector = ".thebe,.cell"
+const thebe_selector_input = "pre"
+const thebe_selector_output = ".output, .cell_output"
+</script>
+    <script async="async" src="../_static/sphinx-thebe.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://unpkg.com/@jupyter-widgets/html-manager@^0.20.1/dist/embed-amd.js"></script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Lecture 7b: Signal processing 1, Discrete Fourier Transforms" href="../07b/overview.html" />
+    <link rel="prev" title="Lecture 7a: LaTeX" href="overview.html" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="docsearch:language" content="None">
+    
+
+    <!-- Google Analytics -->
+    
+  </head>
+  <body data-spy="scroll" data-target="#bd-toc-nav" data-offset="60">
+<!-- Checkboxes to toggle the left sidebar -->
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle navigation sidebar">
+<label class="overlay overlay-navbar" for="__navigation">
+    <div class="visually-hidden">Toggle navigation sidebar</div>
+</label>
+<!-- Checkboxes to toggle the in-page toc -->
+<input type="checkbox" class="sidebar-toggle" name="__page-toc" id="__page-toc" aria-label="Toggle in-page Table of Contents">
+<label class="overlay overlay-pagetoc" for="__page-toc">
+    <div class="visually-hidden">Toggle in-page Table of Contents</div>
+</label>
+<!-- Headers at the top -->
+<div class="announcement header-item noprint"></div>
+<div class="header header-item noprint"></div>
+
+    
+    <div class="container-fluid" id="banner"></div>
+
+    
+
+    <div class="container-xl">
+      <div class="row">
+          
+<!-- Sidebar -->
+<div class="bd-sidebar noprint" id="site-navigation">
+    <div class="bd-sidebar__content">
+        <div class="bd-sidebar__top"><div class="navbar-brand-box">
+    <a class="navbar-brand text-wrap" href="../index.html">
+      
+        <!-- `logo` is deprecated in Sphinx 4.0, so remove this when we stop supporting 3 -->
+        
+      
+      
+      <img src="../_static/logo.png" class="logo" alt="logo">
+      
+      
+      <h1 class="site-logo" id="site-title">Computational Physics U24568</h1>
+      
+    </a>
+</div><form class="bd-search d-flex align-items-center" action="../search.html" method="get">
+  <i class="icon fas fa-search"></i>
+  <input type="search" class="form-control" name="q" id="search-input" placeholder="Search this book..." aria-label="Search this book..." autocomplete="off" >
+</form><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../intro.html">
+                    Welcome to your Jupyter Book
+                </a>
+            </li>
+        </ul>
+        <ul class="current nav bd-sidenav">
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../01a/overview.html">
+   Lecture 1a - Introduction and recap
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" type="checkbox"/>
+  <label for="toctree-checkbox-1">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_02_Expressions_Datatypes_Errors.html">
+     Expressions, data types and Errors
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_02_Expressions_Datatypes_Errors_SOLUTIONS.html">
+     Expressions, data types and Errors - SOLUTIONS
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals.html">
+     Lists, loops and conditionals (recap)
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals_SOLUTIONS.html">
+     SOLUTIONS: Lists, loops and conditionals (recap)
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_04_Functions.html">
+     Writing functions
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_04_Functions_SOLUTIONS.html">
+     SOLUTIONS: Writing functions
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy.html">
+     NumPy arrays (recap)
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy_SOLUTIONS.html">
+     SOLUTIONS: NumPy arrays (recap)
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting.html">
+     Plotting (recap)
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting_SOLUTIONS.html">
+     SOLUTIONS: Plotting (recap)
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../01b/overview.html">
+   Lecture 1b - Problem solving (in python)
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" type="checkbox"/>
+  <label for="toctree-checkbox-2">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01b/CompPhys_Lect01b_02_Problem_A.html">
+     Problem A
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01b/CompPhys_Lect01b_02_Problem_A_SOLUTIONS.html">
+     Problem A - Solutions
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B.html">
+     Problem B: the median
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B_SOLUTIONS.html">
+     SOLUTIONS: Problem B: the median
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C.html">
+     Problem C: anagrams
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C_SOLUTIONS.html">
+     SOLUTIONS: Problem C: anagrams
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D.html">
+     Problem D: the largest product in a grid
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D_SOLUTIONS.html">
+     SOLUTIONS: Problem D: the largest product in a grid
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../02a/overview.html">
+   Lecture 2a - Advanced Numpy and Data Manipulation
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" type="checkbox"/>
+  <label for="toctree-checkbox-3">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review.html">
+     Review: slicing a sensor map
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review_SOLUTION.html">
+     SOLUTIONS: Review: slicing a sensor map
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_02_BooleanIndexing.html">
+     Boolean indexing
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_02_BooleanIndexing_SOLUTION.html">
+     SOLUTIONS: Boolean indexing
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods.html">
+     Methods of numpy arrays
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods_SOLUTION.html">
+     SOLUTIONS: Methods of numpy arrays
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices.html">
+     Matrices and multi-dimensional arrays
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices_SOLUTION.html">
+     SOLUTIONS: Matrices and multi-dimensional arrays
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO.html">
+     Saving and loading data with numpy and pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO_SOLUTION.html">
+     SOLUTIONS: Saving and loading data with numpy and pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary.html">
+     Final exercise: heating a box of gas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary_SOLUTION.html">
+     SOLUTIONS: Final exercise: heating a box of gas
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../02b/overview.html">
+   Lecture 2b - Statistics I
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" type="checkbox"/>
+  <label for="toctree-checkbox-4">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions.html">
+     Statistical distributions
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions_SOLUTIONS.html">
+     SOLUTIONS: Statistical distributions
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics.html">
+     More statistics: PDFs, CDFs and large numbers
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics_SOLUTIONS.html">
+     SOLUTIONS: More statistics: PDFs, CDFs and large numbers
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge.html">
+     Data challenge: which distribution?
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge_SOLUTIONS.html">
+     SOLUTIONS: Data challenge: which distribution?
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../03a/overview.html">
+   Lecture 3a - Statistics II
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" type="checkbox"/>
+  <label for="toctree-checkbox-5">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03a/CompPhys_Lect03a_01_GeneratingData.html">
+     Generating mock data by drawing from distributions
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03a/CompPhys_Lect03a_01_GeneratingData_SOLUTIONS.html">
+     SOLUTIONS: Generating mock data by drawing from distributions
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03a/CompPhys_Lect03a_02_ComputingPi.html">
+     Calculating
+     <span class="math notranslate nohighlight">
+      \(\pi\)
+     </span>
+     by Monte Carlo
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03a/CompPhys_Lect03a_02_ComputingPi_SOLUTIONS.html">
+     SOLUTIONS: Calculating
+     <span class="math notranslate nohighlight">
+      \(\pi\)
+     </span>
+     by Monte Carlo
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03a/CompPhys_Lect03a_03_WhatIsNoise.html">
+     What is noise?
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03a/CompPhys_Lect03a_03_WhatIsNoise_SOLUTIONS.html">
+     SOLUTIONS: What is noise?
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../03b/overview.html">
+   Lecture 3b: Class Conundrums
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" type="checkbox"/>
+  <label for="toctree-checkbox-6">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_01_Introduction.html">
+     Introduction
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_02_Initializing_a_class.html">
+     Initializing a class
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise.html">
+     Exercise: initializing a class
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise_SOLUTIONS.html">
+     SOLUTIONS: Exercise: initializing a class
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_04_Optional_arguments.html">
+     Optional arguments
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice.html">
+     Exercises: practising defining classes
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice_SOLUTIONS.html">
+     SOLUTIONS: Exercises: practising defining classes
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_06_Attributes_and_inheritance.html">
+     Class attributes and inheritance
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise.html">
+     Exercise: class attributes and inheritance
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise_SOLUTIONS.html">
+     SOLUTIONS: Exercise: class attributes and inheritance
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_08_Recap.html">
+     Recap
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_09_Summary_exercises.html">
+     SUMMARY EXERCISES
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_09_Summary_exercises_SOLUTIONS.html">
+     SOLUTIONS: SUMMARY EXERCISES
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../03b/CompPhys_Lect03b_10_Acknowledgements.html">
+     Acknowledgements
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../04a/overview.html">
+   Lecture 4a: Advanced Techniques
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" type="checkbox"/>
+  <label for="toctree-checkbox-7">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_01_Introduction.html">
+     Introduction: more Python techniques
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions.html">
+     Comprehensions: building lists in one line
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions_SOLUTIONS.html">
+     SOLUTIONS: Comprehensions: building lists in one line
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators.html">
+     Generators: values on demand
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators_SOLUTIONS.html">
+     SOLUTIONS: Generators: values on demand
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion.html">
+     Recursion: functions that call themselves
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion_SOLUTIONS.html">
+     SOLUTIONS: Recursion: functions that call themselves
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects.html">
+     Functions as objects, and lambda
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects_SOLUTIONS.html">
+     SOLUTIONS: Functions as objects, and lambda
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../04b/overview.html">
+   Lecture 4b: Model Fitting
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" type="checkbox"/>
+  <label for="toctree-checkbox-8">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04b/CompPhys_Lect04b_01_ModelFitting_Part1.html">
+     Determining the Hubble Constant
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04b/CompPhys_Lect04b_01_ModelFitting_Part1_SOLUTIONS.html">
+     SOLUTIONS: Determining the Hubble Constant
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2.html">
+     Data from a periodic star
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2_SOLUTIONS.html">
+     SOLUTIONS: Data from a periodic star
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../05a/overview.html">
+   Lecture 5a: Ordinary differential equations I
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" type="checkbox"/>
+  <label for="toctree-checkbox-9">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod.html">
+     The Euler method
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod_SOLUTIONS.html">
+     SOLUTIONS: The Euler method
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_02_DecayingExponential.html">
+     The Decaying Exponential
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_02_DecayingExponential_SOLUTIONS.html">
+     SOLUTIONS: The Decaying Exponential
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid.html">
+     The sinusoid: oscillators
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid_SOLUTIONS.html">
+     SOLUTIONS: The sinusoid: oscillators
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations.html">
+     Coupled equations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations_SOLUTIONS.html">
+     SOLUTIONS: Coupled equations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation.html">
+     A nonlinear equation: the van der Pol oscillator
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation_SOLUTIONS.html">
+     SOLUTIONS: A nonlinear equation: the van der Pol oscillator
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../05b/overview.html">
+   Lecture 5b: Midpoint Review
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" type="checkbox"/>
+  <label for="toctree-checkbox-10">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review.html">
+     Question 1: lists and loops
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 1: lists and loops
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review.html">
+     Question 2: Pythagorean triples
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 2: Pythagorean triples
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review.html">
+     Question 3: a Line class
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 3: a Line class
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review.html">
+     Question 4: binomial coefficients
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 4: binomial coefficients
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review.html">
+     Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review.html">
+     Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review.html">
+     Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review.html">
+     Question 8
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 8
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../06a/overview.html">
+   Lecture 6a: Advanced Plotting
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-11" name="toctree-checkbox-11" type="checkbox"/>
+  <label for="toctree-checkbox-11">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review.html">
+     Plotting: review
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review_SOLUTIONS.html">
+     SOLUTIONS: Plotting: review
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter.html">
+     Advanced plotting: scatter plots
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter_SOLUTIONS.html">
+     SOLUTIONS: Advanced plotting: scatter plots
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps.html">
+     Advanced plotting: heatmaps
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps_SOLUTIONS.html">
+     SOLUTIONS: Advanced plotting: heatmaps
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_04_Subplots.html">
+     Advanced plotting: subplots
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_04_Subplots_SOLUTIONS.html">
+     SOLUTIONS: Advanced plotting: subplots
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots.html">
+     Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots_SOLUTIONS.html">
+     SOLUTIONS: Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments.html">
+     Installing packages and using environments
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments_SOLUTIONS.html">
+     SOLUTIONS: Installing packages and using environments
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../06b/overview.html">
+   Lecture 6b: Ordinary differential equations II
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" type="checkbox"/>
+  <label for="toctree-checkbox-12">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity.html">
+     Gravity!
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity_SOLUTION.html">
+     SOLUTIONS: Gravity!
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth.html">
+     Earth’s Orbit
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth_SOLUTION.html">
+     SOLUTIONS: Earth’s Orbit
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission.html">
+     Mission to Mars
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission_SOLUTION.html">
+     SOLUTIONS: Mission to Mars
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_BlackHoleMergers.html">
+     Merging black holes
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Challenges.html">
+     Challenges
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 current active has-children">
+  <a class="reference internal" href="overview.html">
+   Lecture 7a: LaTeX
+  </a>
+  <input checked="" class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" type="checkbox"/>
+  <label for="toctree-checkbox-13">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul class="current">
+   <li class="toctree-l2 current active">
+    <a class="current reference internal" href="#">
+     LaTeX quick-start
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../07b/overview.html">
+   Lecture 7b: Signal processing 1, Discrete Fourier Transforms
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" type="checkbox"/>
+  <label for="toctree-checkbox-14">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_01_DFT_overview.html">
+     Discrete Fourier Transforms - What is a Fourier transform?
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_02_DFT_coding_help.html">
+     Discrete Fourier Transforms - What we need to remember for coding
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard.html">
+     Coding up a Fourier transform - HARD VERSION
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - HARD VERSION
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy.html">
+     Coding up a Fourier transform - EASY(IER) VERSION
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - EASY(IER) VERSION
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises.html">
+     Discrete Fourier Transforms: further exercises
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.html">
+     SOLUTIONS: Discrete Fourier Transforms: further exercises
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_06_DFT_summary.html">
+     Discrete Fourier Transforms - SUMMARY
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_07_Aliasing_introduction.html">
+     Aliasing
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises.html">
+     Aliasing exercises
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises_SOLUTION.html">
+     SOLUTIONS: Aliasing exercises
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_09_Aliasing_summary.html">
+     Aliasing Summary
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../08a/overview.html">
+   Lecture 8a: Signal processing 2, Manipulating data in the frequency domain
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" type="checkbox"/>
+  <label for="toctree-checkbox-15">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter.html">
+     A naive implementation of a high-pass filter
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.html">
+     SOLUTIONS: A naive implementation of a high-pass filter
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter.html">
+     An improved implementation of a high-pass filter
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter_SOLUTION.html">
+     SOLUTIONS: An improved implementation of a high-pass filter
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample.html">
+     A long example: high-pass filtering by convolution
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample_SOLUTION.html">
+     SOLUTIONS: A long example: high-pass filtering by convolution
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy.html">
+     High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy_SOLUTION.html">
+     SOLUTIONS: High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises.html">
+     Exercises
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises_SOLUTION.html">
+     SOLUTIONS: Exercises
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../08b/overview.html">
+   Lecture 8b: Code Optimization in Python
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" type="checkbox"/>
+  <label for="toctree-checkbox-16">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_Introduction.html">
+     Introduction to optimization
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_InstallingProfilers.html">
+     Installing the profilers
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_OptimizationExample.html">
+     A long(ish) example showing how to optimize a numerical integration code
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises.html">
+     Optimization exercises: removing for loops!
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.html">
+     SOLUTIONS: Optimization exercises: removing for loops!
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt.html">
+     Optimising code that numpy can’t help with
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.html">
+     SOLUTIONS: Optimising code that numpy can’t help with
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool.html">
+     Using the right tool
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.html">
+     SOLUTIONS: Using the right tool
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction.html">
+     Writing a function to sort an array
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.html">
+     SOLUTIONS: Writing a function to sort an array
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions.html">
+     Some sort methods to compare against
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions_SOLUTIONS.html">
+     SOLUTIONS: Some sort methods to compare against
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_09_Acknowledgements.html">
+     Acknowledgements
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../09a/overview.html">
+   Lecture 9a: Signal processing 3, Cross-correlation, convolution and matched-filtering
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" type="checkbox"/>
+  <label for="toctree-checkbox-17">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_CrossCorrelation1.html">
+     Cross-correlation to find a known signal in noise
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_CrossCorrelationExercises.html">
+     Cross-correlation exercises
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_FreqDomainCrossCorrelation.html">
+     Using Fourier transforms to do cross-correlation quicker
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_SignalExercises.html">
+     Signal-finding exercises
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../09b/overview.html">
+   Lecture 9b: Monte Carlo Techniques
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" type="checkbox"/>
+  <label for="toctree-checkbox-18">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG.html">
+     Calculating g with errors
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG_SOLUTIONS.html">
+     SOLUTIONS: Calculating g with errors
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino.html">
+     Beat the casino!
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino_SOLUTIONS.html">
+     SOLUTIONS: Beat the casino!
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties.html">
+     Parameter uncertainties with Monte Carlo
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties_SOLUTIONS.html">
+     SOLUTIONS: Parameter uncertainties with Monte Carlo
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../10a/overview.html">
+   Lecture 10a: Significance
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" type="checkbox"/>
+  <label for="toctree-checkbox-19">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_Introduction.html">
+     Significance: why does it matter?
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_Demonstration_of_FAR.html">
+     Computing the significance of a weak signal
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_differing_signals.html">
+     Computing significance for different signals
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_04_extrapolating.html">
+     Assessing the significance of very loud signals
+    </a>
+   </li>
+  </ul>
+ </li>
+ <li class="toctree-l1 has-children">
+  <a class="reference internal" href="../10b/overview.html">
+   Lecture 10b: Markov Chain Monte Carlo
+  </a>
+  <input class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" type="checkbox"/>
+  <label for="toctree-checkbox-20">
+   <i class="fas fa-chevron-down">
+   </i>
+  </label>
+  <ul>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_TheGoldfishBowlDescription.html">
+     The Goldfish Bowl - Description
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_TheGoldfishBowlDemonstration.html">
+     The Goldfish Bowl - Interactive Demonstration
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_BayesTheorem.html">
+     Bayes’ theorem
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_NoisyDataFittingRevisited.html">
+     Fitting noisy data revisited
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_05_FittingSignals.html">
+     Finding the parameters of signals in noise (Challenge)
+    </a>
+   </li>
+  </ul>
+ </li>
+</ul>
+
+    </div>
+</nav></div>
+        <div class="bd-sidebar__bottom">
+             <!-- To handle the deprecated key -->
+            
+            <div class="navbar_extra_footer">
+            Powered by <a href="https://jupyterbook.org">Jupyter Book</a>
+            </div>
+            
+        </div>
+    </div>
+    <div id="rtd-footer-container"></div>
+</div>
+
+
+          
+
+
+          
+<!-- A tiny helper pixel to detect if we've scrolled -->
+<div class="sbt-scroll-pixel-helper"></div>
+<!-- Main content -->
+<div class="col py-0 content-container">
+    
+    <div class="header-article row sticky-top noprint">
+        
+
+
+
+<div class="col py-1 d-flex header-article-main">
+    <div class="header-article__left">
+        
+        <label for="__navigation"
+  class="headerbtn"
+  data-toggle="tooltip"
+data-placement="right"
+title="Toggle navigation"
+>
+  
+
+<span class="headerbtn__icon-container">
+  <i class="fas fa-bars"></i>
+  </span>
+
+</label>
+
+        
+    </div>
+    <div class="header-article__right">
+<button onclick="toggleFullScreen()"
+  class="headerbtn"
+  data-toggle="tooltip"
+data-placement="bottom"
+title="Fullscreen mode"
+>
+  
+
+<span class="headerbtn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+<div class="menu-dropdown menu-dropdown-repository-buttons">
+  <button class="headerbtn menu-dropdown__trigger"
+      aria-label="Source repositories">
+      <i class="fab fa-github"></i>
+  </button>
+  <div class="menu-dropdown__content">
+    <ul>
+      <li>
+        <a href="https://github.com/icg-gravwaves/U24568_Computational_Physics"
+   class="headerbtn"
+   data-toggle="tooltip"
+data-placement="left"
+title="Source repository"
+>
+  
+
+<span class="headerbtn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="headerbtn__text-container">repository</span>
+</a>
+
+      </li>
+      
+      <li>
+        <a href="https://github.com/icg-gravwaves/U24568_Computational_Physics/issues/new?title=Issue%20on%20page%20%2F07a/CompPhys_Lect07a_01_LaTeX_quickstart.html&body=Your%20issue%20content%20here."
+   class="headerbtn"
+   data-toggle="tooltip"
+data-placement="left"
+title="Open an issue"
+>
+  
+
+<span class="headerbtn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="headerbtn__text-container">open issue</span>
+</a>
+
+      </li>
+      
+    </ul>
+  </div>
+</div>
+
+<div class="menu-dropdown menu-dropdown-download-buttons">
+  <button class="headerbtn menu-dropdown__trigger"
+      aria-label="Download this page">
+      <i class="fas fa-download"></i>
+  </button>
+  <div class="menu-dropdown__content">
+    <ul>
+      <li>
+        <a href="../_sources/07a/CompPhys_Lect07a_01_LaTeX_quickstart.md"
+   class="headerbtn"
+   data-toggle="tooltip"
+data-placement="left"
+title="Download source file"
+>
+  
+
+<span class="headerbtn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="headerbtn__text-container">.md</span>
+</a>
+
+      </li>
+      
+      <li>
+        
+<button onclick="printPdf(this)"
+  class="headerbtn"
+  data-toggle="tooltip"
+data-placement="left"
+title="Print to PDF"
+>
+  
+
+<span class="headerbtn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="headerbtn__text-container">.pdf</span>
+</button>
+
+      </li>
+      
+    </ul>
+  </div>
+</div>
+<label for="__page-toc"
+  class="headerbtn headerbtn-page-toc"
+  
+>
+  
+
+<span class="headerbtn__icon-container">
+  <i class="fas fa-list"></i>
+  </span>
+
+</label>
+
+    </div>
+</div>
+
+<!-- Table of contents -->
+<div class="col-md-3 bd-toc show noprint">
+    <div class="tocsection onthispage pt-5 pb-3">
+        <i class="fas fa-list"></i> Contents
+    </div>
+    <nav id="bd-toc-nav" aria-label="Page">
+        <ul class="visible nav section-nav flex-column">
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#why-latex">
+   Why LaTeX?
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#getting-started-overleaf">
+   Getting started: Overleaf
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#a-minimal-report">
+   A minimal report
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#text-and-structure">
+   Text and structure
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#equations">
+   Equations
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#figures">
+   Figures
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#tables">
+   Tables
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#cross-references-and-citations">
+   Cross-references and citations
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#when-it-goes-wrong">
+   When it goes wrong
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#exercise">
+   Exercise
+  </a>
+ </li>
+</ul>
+
+    </nav>
+</div>
+    </div>
+    <div class="article row">
+        <div class="col pl-md-3 pl-lg-5 content-container">
+            <!-- Table of contents that is only displayed when printing the page -->
+            <div id="jb-print-docs-body" class="onlyprint">
+                <h1>LaTeX quick-start</h1>
+                <!-- Table of contents -->
+                <div id="print-main-content">
+                    <div id="jb-print-toc">
+                        
+                        <div>
+                            <h2> Contents </h2>
+                        </div>
+                        <nav aria-label="Page">
+                            <ul class="visible nav section-nav flex-column">
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#why-latex">
+   Why LaTeX?
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#getting-started-overleaf">
+   Getting started: Overleaf
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#a-minimal-report">
+   A minimal report
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#text-and-structure">
+   Text and structure
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#equations">
+   Equations
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#figures">
+   Figures
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#tables">
+   Tables
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#cross-references-and-citations">
+   Cross-references and citations
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#when-it-goes-wrong">
+   When it goes wrong
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#exercise">
+   Exercise
+  </a>
+ </li>
+</ul>
+
+                        </nav>
+                    </div>
+                </div>
+            </div>
+            <main id="main-content" role="main">
+                
+              <div>
+                
+  <section class="tex2jax_ignore mathjax_ignore" id="latex-quick-start">
+<h1>LaTeX quick-start<a class="headerlink" href="#latex-quick-start" title="Permalink to this headline">#</a></h1>
+<p>This page is a quick reference for writing a physics report in LaTeX: enough to get started, and to come back to when you’re writing coursework 2. It goes alongside the material for this session on Moodle.</p>
+<section id="why-latex">
+<h2>Why LaTeX?<a class="headerlink" href="#why-latex" title="Permalink to this headline">#</a></h2>
+<p>In Word, you format the text as you type. In LaTeX, you write plain text with <em>commands</em> that describe the structure (“this is a section heading”, “this is an equation”, “put figure 2 here”), and LaTeX does the typesetting. That takes a little getting used to, but it means:</p>
+<ul class="simple">
+<li><p>equations look professional, and are quick to type once you know the commands;</p></li>
+<li><p>figures, tables, equations and references are numbered automatically, and cross-references update themselves;</p></li>
+<li><p>almost every physics paper and thesis is written in it, so it’s a skill you’ll keep using.</p></li>
+</ul>
+</section>
+<section id="getting-started-overleaf">
+<h2>Getting started: Overleaf<a class="headerlink" href="#getting-started-overleaf" title="Permalink to this headline">#</a></h2>
+<p>The easiest way to start is <a class="reference external" href="https://www.overleaf.com">Overleaf</a>, which runs in a web browser, so there’s nothing to install. Make a free account, then <strong>New Project → Blank Project</strong>. You type on the left, press <strong>Recompile</strong>, and the PDF appears on the right. (You can also install LaTeX on your own computer, for example <a class="reference external" href="https://tug.org/texlive/">TeX Live</a> or <a class="reference external" href="https://miktex.org/">MiKTeX</a>, but you don’t need to.)</p>
+</section>
+<section id="a-minimal-report">
+<h2>A minimal report<a class="headerlink" href="#a-minimal-report" title="Permalink to this headline">#</a></h2>
+<p>Copy this into a new Overleaf project and recompile. Every part of it is explained below.</p>
+<div class="highlight-latex notranslate"><div class="highlight"><pre><span></span><span class="k">\documentclass</span><span class="na">[11pt]</span><span class="nb">{</span>article<span class="nb">}</span>
+
+<span class="k">\usepackage</span><span class="nb">{</span>amsmath<span class="nb">}</span>     <span class="c">% better equations</span>
+<span class="k">\usepackage</span><span class="nb">{</span>graphicx<span class="nb">}</span>    <span class="c">% figures</span>
+<span class="k">\usepackage</span><span class="nb">{</span>booktabs<span class="nb">}</span>    <span class="c">% nicer tables</span>
+<span class="k">\usepackage</span><span class="nb">{</span>siunitx<span class="nb">}</span>     <span class="c">% numbers and units</span>
+<span class="k">\usepackage</span><span class="na">[margin=2.5cm]</span><span class="nb">{</span>geometry<span class="nb">}</span>
+
+<span class="k">\title</span><span class="nb">{</span>Measuring the spring constant of a spring<span class="nb">}</span>
+<span class="k">\author</span><span class="nb">{</span>A. Student<span class="nb">}</span>
+<span class="k">\date</span><span class="nb">{</span><span class="k">\today</span><span class="nb">}</span>
+
+<span class="k">\begin</span><span class="nb">{</span>document<span class="nb">}</span>
+<span class="k">\maketitle</span>
+
+<span class="k">\begin</span><span class="nb">{</span>abstract<span class="nb">}</span>
+We measured the extension of a spring for eight masses, and fitted a straight
+line to find the spring constant, <span class="s">$</span><span class="nb">k </span><span class="o">=</span><span class="nb"> </span><span class="nv">\SI</span><span class="nb">{</span><span class="m">24</span><span class="nb">.</span><span class="m">3</span><span class="nb"> </span><span class="nv">\pm</span><span class="nb"> </span><span class="m">0</span><span class="nb">.</span><span class="m">3</span><span class="nb">}{N.m^{</span><span class="o">-</span><span class="m">1</span><span class="nb">}}</span><span class="s">$</span>.
+<span class="k">\end</span><span class="nb">{</span>abstract<span class="nb">}</span>
+
+<span class="k">\section</span><span class="nb">{</span>Introduction<span class="nb">}</span>
+Hooke&#39;s law~<span class="k">\cite</span><span class="nb">{</span>hooke<span class="nb">}</span> says that the extension <span class="s">$</span><span class="nb">x</span><span class="s">$</span> of a spring is proportional
+to the force on it,
+<span class="k">\begin</span><span class="nb">{</span>equation<span class="nb">}</span>
+  mg = kx,
+  <span class="k">\label</span><span class="nb">{</span>eq:hooke<span class="nb">}</span>
+<span class="k">\end</span><span class="nb">{</span>equation<span class="nb">}</span>
+where <span class="s">$</span><span class="nb">k</span><span class="s">$</span> is the spring constant.
+
+<span class="k">\section</span><span class="nb">{</span>Method<span class="nb">}</span>
+Masses from <span class="k">\SI</span><span class="nb">{</span>0.05<span class="nb">}{</span>kg<span class="nb">}</span> to <span class="k">\SI</span><span class="nb">{</span>0.40<span class="nb">}{</span>kg<span class="nb">}</span> were hung from the spring, and the
+extension measured with a ruler (Table~<span class="k">\ref</span><span class="nb">{</span>tab:data<span class="nb">}</span>).
+
+<span class="k">\section</span><span class="nb">{</span>Results<span class="nb">}</span>
+Figure~<span class="k">\ref</span><span class="nb">{</span>fig:fit<span class="nb">}</span> shows a straight-line fit to the data. From
+Equation~<span class="k">\ref</span><span class="nb">{</span>eq:hooke<span class="nb">}</span>, the slope is <span class="s">$</span><span class="nb">g</span><span class="o">/</span><span class="nb">k</span><span class="s">$</span>.
+
+<span class="k">\begin</span><span class="nb">{</span>figure<span class="nb">}</span>[htbp]
+  <span class="k">\centering</span>
+  <span class="k">\includegraphics</span><span class="na">[width=0.7\textwidth]</span><span class="nb">{</span>spring<span class="nb">_</span>fit.pdf<span class="nb">}</span>
+  <span class="k">\caption</span><span class="nb">{</span>Extension of the spring against mass, with a least-squares
+           straight-line fit.<span class="nb">}</span>
+  <span class="k">\label</span><span class="nb">{</span>fig:fit<span class="nb">}</span>
+<span class="k">\end</span><span class="nb">{</span>figure<span class="nb">}</span>
+
+<span class="k">\section</span><span class="nb">{</span>Conclusions<span class="nb">}</span>
+The spring constant is <span class="s">$</span><span class="nb">k </span><span class="o">=</span><span class="nb"> </span><span class="nv">\SI</span><span class="nb">{</span><span class="m">24</span><span class="nb">.</span><span class="m">3</span><span class="nb"> </span><span class="nv">\pm</span><span class="nb"> </span><span class="m">0</span><span class="nb">.</span><span class="m">3</span><span class="nb">}{N.m^{</span><span class="o">-</span><span class="m">1</span><span class="nb">}}</span><span class="s">$</span>.
+
+<span class="k">\begin</span><span class="nb">{</span>thebibliography<span class="nb">}{</span>9<span class="nb">}</span>
+<span class="k">\bibitem</span><span class="nb">{</span>hooke<span class="nb">}</span> R.~Hooke, <span class="k">\emph</span><span class="nb">{</span>Lectures de Potentia Restitutiva<span class="nb">}</span> (1678).
+<span class="k">\end</span><span class="nb">{</span>thebibliography<span class="nb">}</span>
+
+<span class="k">\end</span><span class="nb">{</span>document<span class="nb">}</span>
+</pre></div>
+</div>
+<p>A LaTeX document has two parts. The <em>preamble</em>, before <code class="docutils literal notranslate"><span class="pre">\begin{document}</span></code>, sets things up: the type of document, and the <em>packages</em> (extra features) it uses. The <em>body</em>, between <code class="docutils literal notranslate"><span class="pre">\begin{document}</span></code> and <code class="docutils literal notranslate"><span class="pre">\end{document}</span></code>, is the document itself. Anything after a <code class="docutils literal notranslate"><span class="pre">%</span></code> on a line is a comment, and is ignored.</p>
+</section>
+<section id="text-and-structure">
+<h2>Text and structure<a class="headerlink" href="#text-and-structure" title="Permalink to this headline">#</a></h2>
+<ul class="simple">
+<li><p>Paragraphs are separated by a <strong>blank line</strong>. A single line break is ignored, so you can break lines wherever you like.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">\section{...}</span></code>, <code class="docutils literal notranslate"><span class="pre">\subsection{...}</span></code> and <code class="docutils literal notranslate"><span class="pre">\subsubsection{...}</span></code> make numbered headings.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">\emph{...}</span></code> for emphasis (italics), <code class="docutils literal notranslate"><span class="pre">\textbf{...}</span></code> for bold.</p></li>
+<li><p>Lists:</p></li>
+</ul>
+<div class="highlight-latex notranslate"><div class="highlight"><pre><span></span><span class="k">\begin</span><span class="nb">{</span>itemize<span class="nb">}</span>          <span class="c">% or enumerate, for a numbered list</span>
+  <span class="k">\item</span> First point.
+  <span class="k">\item</span> Second point.
+<span class="k">\end</span><span class="nb">{</span>itemize<span class="nb">}</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>These characters are special in LaTeX: <code class="docutils literal notranslate"><span class="pre">%</span> <span class="pre">$</span> <span class="pre">&amp;</span> <span class="pre">#</span> <span class="pre">_</span> <span class="pre">{</span> <span class="pre">}</span> <span class="pre">~</span> <span class="pre">^</span> <span class="pre">\</span></code>. To print one in your text, put a backslash in front: <code class="docutils literal notranslate"><span class="pre">\%</span></code>, <code class="docutils literal notranslate"><span class="pre">\$</span></code>, <code class="docutils literal notranslate"><span class="pre">\&amp;</span></code>, <code class="docutils literal notranslate"><span class="pre">\#</span></code>, <code class="docutils literal notranslate"><span class="pre">\_</span></code>. (This is the most common cause of errors: a <code class="docutils literal notranslate"><span class="pre">%</span></code> in “a 5% error” turns the rest of the line into a comment, and an <code class="docutils literal notranslate"><span class="pre">_</span></code> in a variable name like <code class="docutils literal notranslate"><span class="pre">sample_rate</span></code> only works inside maths.)</p></li>
+</ul>
+</section>
+<section id="equations">
+<h2>Equations<a class="headerlink" href="#equations" title="Permalink to this headline">#</a></h2>
+<p>Maths goes between dollar signs in a sentence (<em>inline</em>), or in an <code class="docutils literal notranslate"><span class="pre">equation</span></code> environment on its own line (<em>displayed</em>, and numbered):</p>
+<div class="highlight-latex notranslate"><div class="highlight"><pre><span></span>The energy is <span class="s">$</span><span class="nb">E </span><span class="o">=</span><span class="nb"> mc^</span><span class="m">2</span><span class="s">$</span>, and the period of a pendulum is
+<span class="k">\begin</span><span class="nb">{</span>equation<span class="nb">}</span>
+  T = 2<span class="k">\pi</span> <span class="k">\sqrt</span><span class="nb">{</span><span class="k">\frac</span><span class="nb">{</span>L<span class="nb">}{</span>g<span class="nb">}}</span>.
+  <span class="k">\label</span><span class="nb">{</span>eq:pendulum<span class="nb">}</span>
+<span class="k">\end</span><span class="nb">{</span>equation<span class="nb">}</span>
+</pre></div>
+</div>
+<table class="colwidths-auto table">
+<thead>
+<tr class="row-odd"><th class="head"><p>You want</p></th>
+<th class="head"><p>You type</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(x^2\)</span>, <span class="math notranslate nohighlight">\(x_i\)</span>, <span class="math notranslate nohighlight">\(x_{i+1}^{2}\)</span></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">x^2</span></code>, <code class="docutils literal notranslate"><span class="pre">x_i</span></code>, <code class="docutils literal notranslate"><span class="pre">x_{i+1}^{2}</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\frac{a}{b}\)</span>, <span class="math notranslate nohighlight">\(\sqrt{x}\)</span></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">\frac{a}{b}</span></code>, <code class="docutils literal notranslate"><span class="pre">\sqrt{x}</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\alpha, \beta, \omega, \Omega\)</span></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">\alpha,</span> <span class="pre">\beta,</span> <span class="pre">\omega,</span> <span class="pre">\Omega</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\sum_{i=1}^{N} x_i\)</span>, <span class="math notranslate nohighlight">\(\int_0^\infty f(x)\,dx\)</span></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">\sum_{i=1}^{N}</span> <span class="pre">x_i</span></code>, <code class="docutils literal notranslate"><span class="pre">\int_0^\infty</span> <span class="pre">f(x)\,dx</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(\frac{dy}{dt}\)</span>, <span class="math notranslate nohighlight">\(\frac{\partial^2 u}{\partial x^2}\)</span></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">\frac{dy}{dt}</span></code>, <code class="docutils literal notranslate"><span class="pre">\frac{\partial^2</span> <span class="pre">u}{\partial</span> <span class="pre">x^2}</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\sin\theta\)</span>, <span class="math notranslate nohighlight">\(\ln x\)</span>, <span class="math notranslate nohighlight">\(\exp(x)\)</span></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">\sin\theta</span></code>, <code class="docutils literal notranslate"><span class="pre">\ln</span> <span class="pre">x</span></code>, <code class="docutils literal notranslate"><span class="pre">\exp(x)</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(a \times b\)</span>, <span class="math notranslate nohighlight">\(a \approx b\)</span>, <span class="math notranslate nohighlight">\(a \le b\)</span>, <span class="math notranslate nohighlight">\(\pm\)</span></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">\times</span> <span class="pre">b</span></code>, <code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">\approx</span> <span class="pre">b</span></code>, <code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">\le</span> <span class="pre">b</span></code>, <code class="docutils literal notranslate"><span class="pre">\pm</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><span class="math notranslate nohighlight">\(\left( \frac{a}{b} \right)\)</span> (brackets that grow)</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">\left(</span> <span class="pre">\frac{a}{b}</span> <span class="pre">\right)</span></code></p></td>
+</tr>
+</tbody>
+</table>
+<p>You’ve been using this already: the maths in the Jupyter notebooks for this course is written in LaTeX. To see how any equation in a notebook was typed, double-click on the cell.</p>
+<p>Several equations lined up at the <code class="docutils literal notranslate"><span class="pre">=</span></code> signs use <code class="docutils literal notranslate"><span class="pre">align</span></code> (from the <code class="docutils literal notranslate"><span class="pre">amsmath</span></code> package), with <code class="docutils literal notranslate"><span class="pre">&amp;</span></code> before each <code class="docutils literal notranslate"><span class="pre">=</span></code> and <code class="docutils literal notranslate"><span class="pre">\\</span></code> at the end of each line:</p>
+<div class="highlight-latex notranslate"><div class="highlight"><pre><span></span><span class="k">\begin</span><span class="nb">{</span>align<span class="nb">}</span>
+  <span class="k">\frac</span><span class="nb">{</span>dx<span class="nb">}{</span>dt<span class="nb">}</span> <span class="nb">&amp;</span>= v, <span class="k">\\</span>
+  <span class="k">\frac</span><span class="nb">{</span>dv<span class="nb">}{</span>dt<span class="nb">}</span> <span class="nb">&amp;</span>= -<span class="k">\omega</span><span class="nb">^</span>2 x.
+<span class="k">\end</span><span class="nb">{</span>align<span class="nb">}</span>
+</pre></div>
+</div>
+<p><strong>Units</strong>: in maths, letters are italic, which is right for variables but wrong for units. The <code class="docutils literal notranslate"><span class="pre">siunitx</span></code> package handles numbers and units properly: <code class="docutils literal notranslate"><span class="pre">\SI{9.81}{m.s^{-2}}</span></code> gives 9.81 m s⁻², and <code class="docutils literal notranslate"><span class="pre">\SI{24.3</span> <span class="pre">\pm</span> <span class="pre">0.3}{N.m^{-1}}</span></code> gives a value with an uncertainty.</p>
+</section>
+<section id="figures">
+<h2>Figures<a class="headerlink" href="#figures" title="Permalink to this headline">#</a></h2>
+<p>Save your figures from Python as PDF files: they stay sharp at any size.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="s2">&quot;spring_fit.pdf&quot;</span><span class="p">,</span> <span class="n">bbox_inches</span><span class="o">=</span><span class="s2">&quot;tight&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Upload the file to your Overleaf project (the <strong>Upload</strong> button, top left), and include it with a <code class="docutils literal notranslate"><span class="pre">figure</span></code> environment, as in the example report. Things to know:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">width=0.7\textwidth</span></code> sets the width to 70% of the width of the text.</p></li>
+<li><p>Every figure needs a <code class="docutils literal notranslate"><span class="pre">\caption</span></code>, which describes what it shows. Put the <code class="docutils literal notranslate"><span class="pre">\label</span></code> <em>after</em> the <code class="docutils literal notranslate"><span class="pre">\caption</span></code>, or the numbering goes wrong.</p></li>
+<li><p>LaTeX decides where to put figures (“floats”), so they may not appear exactly where you typed them. That’s normal. Refer to them by number (<code class="docutils literal notranslate"><span class="pre">Figure~\ref{fig:fit}</span></code>), not as “the figure below”. <code class="docutils literal notranslate"><span class="pre">[htbp]</span></code> lets LaTeX put the figure <strong>h</strong>ere, at the <strong>t</strong>op or <strong>b</strong>ottom of a page, or on a separate <strong>p</strong>age.</p></li>
+<li><p>Make the text in your plots big enough to read once the figure has been shrunk to fit the page.</p></li>
+</ul>
+</section>
+<section id="tables">
+<h2>Tables<a class="headerlink" href="#tables" title="Permalink to this headline">#</a></h2>
+<div class="highlight-latex notranslate"><div class="highlight"><pre><span></span><span class="k">\begin</span><span class="nb">{</span>table<span class="nb">}</span>[htbp]
+  <span class="k">\centering</span>
+  <span class="k">\caption</span><span class="nb">{</span>Extension of the spring for each mass.<span class="nb">}</span>
+  <span class="k">\label</span><span class="nb">{</span>tab:data<span class="nb">}</span>
+  <span class="k">\begin</span><span class="nb">{</span>tabular<span class="nb">}{</span>cc<span class="nb">}</span>
+    <span class="k">\toprule</span>
+    Mass (kg) <span class="nb">&amp;</span> Extension (m) <span class="k">\\</span>
+    <span class="k">\midrule</span>
+    0.05 <span class="nb">&amp;</span> 0.0224 <span class="k">\\</span>
+    0.10 <span class="nb">&amp;</span> 0.0414 <span class="k">\\</span>
+    0.15 <span class="nb">&amp;</span> 0.0636 <span class="k">\\</span>
+    <span class="k">\bottomrule</span>
+  <span class="k">\end</span><span class="nb">{</span>tabular<span class="nb">}</span>
+<span class="k">\end</span><span class="nb">{</span>table<span class="nb">}</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">{cc}</span></code> says there are two columns, both <strong>c</strong>entred (<code class="docutils literal notranslate"><span class="pre">l</span></code> and <code class="docutils literal notranslate"><span class="pre">r</span></code> for left and right). <code class="docutils literal notranslate"><span class="pre">&amp;</span></code> separates the columns, and <code class="docutils literal notranslate"><span class="pre">\\</span></code> ends each row. <code class="docutils literal notranslate"><span class="pre">\toprule</span></code>, <code class="docutils literal notranslate"><span class="pre">\midrule</span></code> and <code class="docutils literal notranslate"><span class="pre">\bottomrule</span></code> come from the <code class="docutils literal notranslate"><span class="pre">booktabs</span></code> package. For tables, the caption usually goes <em>above</em>.</p>
+</section>
+<section id="cross-references-and-citations">
+<h2>Cross-references and citations<a class="headerlink" href="#cross-references-and-citations" title="Permalink to this headline">#</a></h2>
+<ul class="simple">
+<li><p>Give anything numbered a <code class="docutils literal notranslate"><span class="pre">\label{...}</span></code>, and refer to it with <code class="docutils literal notranslate"><span class="pre">\ref{...}</span></code>. The <code class="docutils literal notranslate"><span class="pre">~</span></code> is a space that won’t break across lines, so <code class="docutils literal notranslate"><span class="pre">Figure~\ref{fig:fit}</span></code> never splits “Figure” from its number. Prefixes like <code class="docutils literal notranslate"><span class="pre">fig:</span></code>, <code class="docutils literal notranslate"><span class="pre">eq:</span></code> and <code class="docutils literal notranslate"><span class="pre">tab:</span></code> aren’t required, but help you keep track.</p></li>
+<li><p>For a short list of references, <code class="docutils literal notranslate"><span class="pre">thebibliography</span></code> (as in the example) is simplest: each <code class="docutils literal notranslate"><span class="pre">\bibitem{key}</span></code> is one reference, and <code class="docutils literal notranslate"><span class="pre">\cite{key}</span></code> in the text gives its number. For longer reports, look up BibTeX, which can make the list for you from a file of references.</p></li>
+<li><p>If a reference shows as <strong>??</strong>, recompile: LaTeX needs two passes to fill in the numbers.</p></li>
+</ul>
+</section>
+<section id="when-it-goes-wrong">
+<h2>When it goes wrong<a class="headerlink" href="#when-it-goes-wrong" title="Permalink to this headline">#</a></h2>
+<p>LaTeX error messages can be cryptic. On Overleaf, click the error to jump to the line it’s on (or just before it). The usual culprits are:</p>
+<table class="colwidths-auto table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Error message</p></th>
+<th class="head"><p>Likely cause</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Missing</span> <span class="pre">$</span> <span class="pre">inserted</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">_</span></code> or <code class="docutils literal notranslate"><span class="pre">^</span></code> (or a maths command) used outside maths, for example <code class="docutils literal notranslate"><span class="pre">sample_rate</span></code> in normal text. Use <code class="docutils literal notranslate"><span class="pre">sample\_rate</span></code>, or put the maths in <code class="docutils literal notranslate"><span class="pre">$...$</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">Undefined</span> <span class="pre">control</span> <span class="pre">sequence</span></code></p></td>
+<td><p>A typo in a command (<code class="docutils literal notranslate"><span class="pre">\fraq</span></code>), or a command from a package you haven’t loaded.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">Missing</span> <span class="pre">}</span> <span class="pre">inserted</span></code>, <code class="docutils literal notranslate"><span class="pre">Runaway</span> <span class="pre">argument</span></code></p></td>
+<td><p>An opening <code class="docutils literal notranslate"><span class="pre">{</span></code> without a closing <code class="docutils literal notranslate"><span class="pre">}</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">File</span> <span class="pre">'x.pdf'</span> <span class="pre">not</span> <span class="pre">found</span></code></p></td>
+<td><p>The figure file hasn’t been uploaded, or the name doesn’t match exactly (it’s case-sensitive).</p></td>
+</tr>
+<tr class="row-even"><td><p>Text after <code class="docutils literal notranslate"><span class="pre">%</span></code> disappears</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">%</span></code> starts a comment: use <code class="docutils literal notranslate"><span class="pre">\%</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">\begin{x}</span> <span class="pre">ended</span> <span class="pre">by</span> <span class="pre">\end{y}</span></code></p></td>
+<td><p>Environments must be closed in the reverse order to how they were opened.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Recompile often: it’s much easier to find an error in the last two lines you typed than in the last two pages.</p>
+</section>
+<section id="exercise">
+<h2>Exercise<a class="headerlink" href="#exercise" title="Permalink to this headline">#</a></h2>
+<p>Write a one-page report on the spring-constant measurement from notebook 1a_06 (Plotting):</p>
+<ol class="simple">
+<li><p>In that notebook, make the plot of the data with error bars and the fitted line, and save it with <code class="docutils literal notranslate"><span class="pre">plt.savefig(&quot;spring_fit.pdf&quot;,</span> <span class="pre">bbox_inches=&quot;tight&quot;)</span></code>.</p></li>
+<li><p>Start a new Overleaf project from the minimal report above, and upload your figure.</p></li>
+<li><p>Add a table of the measurements (all eight of them), an equation for the straight line you fitted, and your result for <span class="math notranslate nohighlight">\(k\)</span> with its uncertainty.</p></li>
+<li><p>Check that every figure, table and equation is referred to by number in the text, and that the PDF compiles with no errors.</p></li>
+</ol>
+<p>If you finish, try: putting two plots side by side (look up the <code class="docutils literal notranslate"><span class="pre">subcaption</span></code> package); writing the equations of the Euler method from lecture 5a using <code class="docutils literal notranslate"><span class="pre">align</span></code>; or making your reference list with BibTeX.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "icg-gravwaves/U24568_Computational_Physics",
+            ref: "main",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            kernelName: "python3",
+            path: "./07a"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+              </div>
+              
+            </main>
+            <footer class="footer-article noprint">
+                
+    <!-- Previous / next buttons -->
+<div class='prev-next-area'>
+    <a class='left-prev' id="prev-link" href="overview.html" title="previous page">
+        <i class="fas fa-angle-left"></i>
+        <div class="prev-next-info">
+            <p class="prev-next-subtitle">previous</p>
+            <p class="prev-next-title">Lecture 7a: LaTeX</p>
+        </div>
+    </a>
+    <a class='right-next' id="next-link" href="../07b/overview.html" title="next page">
+    <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">Lecture 7b: Signal processing 1, Discrete Fourier Transforms</p>
+    </div>
+    <i class="fas fa-angle-right"></i>
+    </a>
+</div>
+            </footer>
+        </div>
+    </div>
+    <div class="footer-content row">
+        <footer class="col footer"><p>
+  
+    By Becky Canning, Gareth Cabourn Davies, Ian Harry, Andrew Lundgren, Laura Nuttall and Samantha Penny<br/>
+  
+      &copy; Copyright 2022.<br/>
+</p>
+        </footer>
+    </div>
+    
+</div>
+
+
+      </div>
+    </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../_static/scripts/pydata-sphinx-theme.js?digest=1999514e3f237ded88cf"></script>
+
+
+  </body>
+</html>

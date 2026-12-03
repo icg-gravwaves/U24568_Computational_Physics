@@ -6,7 +6,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
 
-    <title>Problem B - Solutions &#8212; Computational Physics U24568</title>
+    <title>SOLUTIONS: Problem B: the median &#8212; Computational Physics U24568</title>
     
   <!-- Loaded before other Sphinx assets -->
   <link href="../_static/styles/theme.css?digest=1999514e3f237ded88cf" rel="stylesheet">
@@ -50,10 +50,14 @@ const thebe_selector_input = "pre"
 const thebe_selector_output = ".output, .cell_output"
 </script>
     <script async="async" src="../_static/sphinx-thebe.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://unpkg.com/@jupyter-widgets/html-manager@^0.20.1/dist/embed-amd.js"></script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Problem C" href="CompPhys_Lect01b_04_Problem_C.html" />
-    <link rel="prev" title="Problem B" href="CompPhys_Lect01b_03_Problem_B.html" />
+    <link rel="next" title="Problem C: anagrams" href="CompPhys_Lect01b_04_Problem_C.html" />
+    <link rel="prev" title="Problem B: the median" href="CompPhys_Lect01b_03_Problem_B.html" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="docsearch:language" content="None">
     
@@ -136,12 +140,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals.html">
-     Loops, Lists and Conditionals
+     Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals_SOLUTIONS.html">
-     Loops, Lists and Conditionals - SOLUTIONS
+     SOLUTIONS: Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
@@ -151,27 +155,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_04_Functions_SOLUTIONS.html">
-     Writing functions - SOLUTIONS
+     SOLUTIONS: Writing functions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy.html">
-     Numpy
+     NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy_SOLUTIONS.html">
-     Numpy - SOLUTIONS
+     SOLUTIONS: NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting.html">
-     Plotting
+     Plotting (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting_SOLUTIONS.html">
-     Plotting - SOLUTIONS
+     SOLUTIONS: Plotting (recap)
     </a>
    </li>
   </ul>
@@ -198,32 +202,32 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01b_03_Problem_B.html">
-     Problem B
+     Problem B: the median
     </a>
    </li>
    <li class="toctree-l2 current active">
     <a class="current reference internal" href="#">
-     Problem B - Solutions
+     SOLUTIONS: Problem B: the median
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01b_04_Problem_C.html">
-     Problem C
+     Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01b_04_Problem_C_SOLUTIONS.html">
-     Problem C - Solutions
+     SOLUTIONS: Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01b_05_Problem_D.html">
-     Problem D - Challenging
+     Problem D: the largest product in a grid
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect01b_05_Problem_D_SOLUTIONS.html">
-     Problem D - SOLUTIONS
+     SOLUTIONS: Problem D: the largest product in a grid
     </a>
    </li>
   </ul>
@@ -240,12 +244,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review.html">
-     Review
+     Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review_SOLUTION.html">
-     Review - SOLVED
+     SOLUTIONS: Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
@@ -255,47 +259,47 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_02_BooleanIndexing_SOLUTION.html">
-     Boolean indexing - SOLVED
+     SOLUTIONS: Boolean indexing
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods.html">
-     Methods of numpy arrays.
+     Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods_SOLUTION.html">
-     Methods of numpy arrays - SOLVED
+     SOLUTIONS: Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices.html">
-     Matrices in numpy
+     Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices_SOLUTION.html">
-     Matrices in numpy - SOLVED
+     SOLUTIONS: Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO.html">
-     Saving data in numpy/pandas - a recap
+     Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO_SOLUTION.html">
-     Saving data in numpy/pandas - a recap - SOLVED
+     SOLUTIONS: Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary.html">
-     Final exercise and summary
+     Final exercise: heating a box of gas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary_SOLUTION.html">
-     Final exercise and summary - SOLVED
+     SOLUTIONS: Final exercise: heating a box of gas
     </a>
    </li>
   </ul>
@@ -312,32 +316,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions.html">
-     Statistical distributions and python
+     Statistical distributions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions_SOLUTIONS.html">
-     Statistical distributions and python - SOLVED
+     SOLUTIONS: Statistical distributions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics.html">
-     Acronyms and more exploration
+     More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics_SOLUTIONS.html">
-     Acronyms and more exploration - SOLVED
+     SOLUTIONS: More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge.html">
-     Data challenge…
+     Data challenge: which distribution?
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge_SOLUTIONS.html">
-     Data challenge - SOLVED
+     SOLUTIONS: Data challenge: which distribution?
     </a>
    </li>
   </ul>
@@ -359,7 +363,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_01_GeneratingData_SOLUTIONS.html">
-     SOLUTIONS - Generating mock data by drawing from distributions
+     SOLUTIONS: Generating mock data by drawing from distributions
     </a>
    </li>
    <li class="toctree-l2">
@@ -373,7 +377,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_02_ComputingPi_SOLUTIONS.html">
-     SOLUTIONS - Calculating
+     SOLUTIONS: Calculating
      <span class="math notranslate nohighlight">
       \(\pi\)
      </span>
@@ -387,7 +391,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_03_WhatIsNoise_SOLUTIONS.html">
-     SOLUTIONS - What is noise?
+     SOLUTIONS: What is noise?
     </a>
    </li>
   </ul>
@@ -414,12 +418,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise.html">
-     EXERCISE - Initializing a class
+     Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE - Initializing a class
+     SOLUTIONS: Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
@@ -429,27 +433,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice.html">
-     EXERCISES - Practicing defining classes
+     Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice_SOLUTIONS.html">
-     SOLUTIONS: EXERCISES - Practicing defining classes
+     SOLUTIONS: Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_06_Attributes_and_inheritance.html">
-     Class attributes and inheritence
+     Class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise.html">
-     EXERCISE: Class attributes and inheritence
+     Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE: Class attributes and inheritence
+     SOLUTIONS: Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
@@ -486,119 +490,54 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../04a/CompPhys_Lect04a_01_Introduction.html">
-     Introduction
+     Introduction: more Python techniques
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_List_comprehensions_overview.html">
-     List comprehensions - Overview
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions.html">
+     Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1.html">
-     List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions_SOLUTIONS.html">
+     SOLUTIONS: Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1_SOLUTION.html">
-     SOLUTIONS: List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators.html">
+     Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_List_comprehensions_conditionals.html">
-     List Comprehensions - Including conditionals
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators_SOLUTIONS.html">
+     SOLUTIONS: Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2.html">
-     List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion.html">
+     Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2_SOLUTION.html">
-     SOLUTIONS: List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion_SOLUTIONS.html">
+     SOLUTIONS: Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_06_Set_dictionary_comprehensions.html">
-     Set and Dictionary Comprehensions
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects.html">
+     Functions as objects, and lambda
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_07_Generators_overview.html">
-     Generators - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1.html">
-     Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_09_Generators_more_detail.html">
-     Generators - A bit more complexity
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2.html">
-     Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_11_Recursion_overview.html">
-     Recursion - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises.html">
-     Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises_SOLUTION.html">
-     SOLUTIONS: Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_13_Lambda_overview.html">
-     Function as a value and the lambda operator - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises.html">
-     Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises_SOLUTION.html">
-     SOLUTIONS: Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises.html">
-     Summary Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises_SOLUTION.html">
-     Summary Exercises - SOLUTIONS
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects_SOLUTIONS.html">
+     SOLUTIONS: Functions as objects, and lambda
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../04b/overview.html">
-   Lecture 4b: Data Cleaning
+   Lecture 4b: Model Fitting
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" type="checkbox"/>
   <label for="toctree-checkbox-8">
@@ -618,12 +557,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2.html">
-     Data from a Periodic Star
+     Data from a periodic star
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2_SOLUTIONS.html">
-     SOLUTIONS: Data from a Periodic Star
+     SOLUTIONS: Data from a periodic star
     </a>
    </li>
   </ul>
@@ -640,12 +579,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod.html">
-     The Euler Method
+     The Euler method
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod_SOLUTIONS.html">
-     SOLUTIONS: The Euler Method
+     SOLUTIONS: The Euler method
     </a>
    </li>
    <li class="toctree-l2">
@@ -660,39 +599,39 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid.html">
-     The Sinusoid
+     The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid_SOLUTIONS.html">
-     SOLUTIONS: The Sinusoid
+     SOLUTIONS: The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations.html">
-     Coupled Equations
+     Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations_SOLUTIONS.html">
-     SOLUTIONS: Coupled Equations
+     SOLUTIONS: Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation.html">
-     Nonlinear Equation
+     A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation_SOLUTIONS.html">
-     SOLUTIONS: Nonlinear Equation
+     SOLUTIONS: A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../05b/overview.html">
-   Lecture 5b: Ordinary differential equations II
+   Lecture 5b: Midpoint Review
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" type="checkbox"/>
   <label for="toctree-checkbox-10">
@@ -701,43 +640,83 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity.html">
-     Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review.html">
+     Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity_SOLUTION.html">
-     SOLUTIONS: Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth.html">
-     Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review.html">
+     Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth_SOLUTION.html">
-     SOLUTIONS: Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission.html">
-     Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review.html">
+     Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission_SOLUTION.html">
-     SOLUTIONS: Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_BlackHoleMergers.html">
-     Merging black holes
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review.html">
+     Question 4: binomial coefficients
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Challenges.html">
-     Challenges
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 4: binomial coefficients
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review.html">
+     Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review.html">
+     Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review.html">
+     Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review.html">
+     Question 8
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 8
     </a>
    </li>
   </ul>
@@ -754,32 +733,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review.html">
-     Plotting: Review
+     Plotting: review
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Plotting: Review
+     SOLUTIONS: Plotting: review
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter.html">
-     Advanced Plotting: Scatter plots
+     Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter_SOLUTIONS.html">
-     SOLUTIONS - Advanced Plotting: Scatter plots
+     SOLUTIONS: Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps.html">
-     Advanced Plotting: Heatmaps
+     Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps_SOLUTIONS.html">
-     SOLUTIONS- Advanced Plotting: Heatmaps
+     SOLUTIONS: Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
@@ -789,14 +768,34 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_04_Subplots_SOLUTIONS.html">
-     SOLUTIONS- Advanced plotting: subplots
+     SOLUTIONS: Advanced plotting: subplots
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots.html">
+     Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots_SOLUTIONS.html">
+     SOLUTIONS: Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments.html">
+     Installing packages and using environments
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments_SOLUTIONS.html">
+     SOLUTIONS: Installing packages and using environments
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../06b/overview.html">
-   Lecture 6b: Midpoint Review
+   Lecture 6b: Ordinary differential equations II
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" type="checkbox"/>
   <label for="toctree-checkbox-12">
@@ -805,70 +804,50 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review.html">
-     Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity.html">
+     Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity_SOLUTION.html">
+     SOLUTIONS: Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review.html">
-     Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth.html">
+     Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth_SOLUTION.html">
+     SOLUTIONS: Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review.html">
-     Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission.html">
+     Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission_SOLUTION.html">
+     SOLUTIONS: Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review.html">
-     Question 4
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_BlackHoleMergers.html">
+     Merging black holes
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 4
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review.html">
-     Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review.html">
-     Question 6
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 6
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Challenges.html">
+     Challenges
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../07a/overview.html">
-   Lecture 7a: Ordinary differential equations III - N-body simulations and more
+   Lecture 7a: LaTeX
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" type="checkbox"/>
   <label for="toctree-checkbox-13">
@@ -877,25 +856,15 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody.html">
-     N-body Simulations and More
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody_SOLUTIONS.html">
-     N-body Simulations and More - SOLUTIONS
+    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_LaTeX_quickstart.html">
+     LaTeX quick-start
     </a>
    </li>
   </ul>
  </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="../07b/overview.html">
-   Lecture 7b: LaTeX
-  </a>
- </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08a/overview.html">
-   Lecture 8a: Signal processing 1, Discrete Fourier Transforms
+  <a class="reference internal" href="../07b/overview.html">
+   Lecture 7b: Signal processing 1, Discrete Fourier Transforms
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" type="checkbox"/>
   <label for="toctree-checkbox-14">
@@ -904,75 +873,75 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_DFT_overview.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_01_DFT_overview.html">
      Discrete Fourier Transforms - What is a Fourier transform?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_DFT_coding_help.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_02_DFT_coding_help.html">
      Discrete Fourier Transforms - What we need to remember for coding
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard.html">
      Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard_SOLUTION.html">
-     Coding up a Fourier transform - HARD VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy.html">
      Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy_SOLUTION.html">
-     Coding up a Fourier transform - EASY(IER) VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises.html">
+     Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises_SOLUTION.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.html">
+     SOLUTIONS: Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_06_DFT_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_06_DFT_summary.html">
      Discrete Fourier Transforms - SUMMARY
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_07_Aliasing_introduction.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_07_Aliasing_introduction.html">
      Aliasing
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises.html">
      Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises_SOLUTION.html">
-     Aliasing exercises - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises_SOLUTION.html">
+     SOLUTIONS: Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_09_Aliasing_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_09_Aliasing_summary.html">
      Aliasing Summary
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08b/overview.html">
-   Lecture 8b: Signal processing 2, Manipulating data in the frequency domain
+  <a class="reference internal" href="../08a/overview.html">
+   Lecture 8a: Signal processing 2, Manipulating data in the frequency domain
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" type="checkbox"/>
   <label for="toctree-checkbox-15">
@@ -981,50 +950,60 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter.html">
      A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter_SOLUTION.html">
-     A naive implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.html">
+     SOLUTIONS: A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter.html">
      An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter_SOLUTION.html">
-     An improved implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter_SOLUTION.html">
+     SOLUTIONS: An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_LongConvolutionExample.html">
-     A long example of applying a high-pass filter through convolution
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample.html">
+     A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_Scipy.html">
-     High pass filtering with scipy
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample_SOLUTION.html">
+     SOLUTIONS: A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy.html">
+     High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy_SOLUTION.html">
+     SOLUTIONS: High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises.html">
      Exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises_SOLUTION.html">
-     Exercises - SOLUTIONS
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises_SOLUTION.html">
+     SOLUTIONS: Exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09a/overview.html">
-   Lecture 9a: Code Optimization in Python (I)
+  <a class="reference internal" href="../08b/overview.html">
+   Lecture 8b: Code Optimization in Python
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" type="checkbox"/>
   <label for="toctree-checkbox-16">
@@ -1033,80 +1012,80 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_Introduction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_Introduction.html">
      Introduction to optimization
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_InstallingProfilers.html">
-     Importing needed profilers
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_InstallingProfilers.html">
+     Installing the profilers
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_OptimizationExample.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_OptimizationExample.html">
      A long(ish) example showing how to optimize a numerical integration code
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises.html">
-     Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises.html">
+     Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises_SOLUTIONS.html">
-     SOLUTIONS: Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.html">
+     SOLUTIONS: Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt.html">
-     Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt.html">
+     Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt_SOLUTIONS.html">
-     SOLUTIONS: Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.html">
+     SOLUTIONS: Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool.html">
-     Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool.html">
+     Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool_SOLUTIONS.html">
-     SOLUTIONS: Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.html">
+     SOLUTIONS: Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction.html">
      Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.html">
      SOLUTIONS: Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions.html">
      Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions_SOLUTIONS.html">
      SOLUTIONS: Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_09_Acknowledgements.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_09_Acknowledgements.html">
      Acknowledgements
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09b/overview.html">
-   Lecture 9b: Signal processing 3, Cross-correlation, convolution and matched-filtering
+  <a class="reference internal" href="../09a/overview.html">
+   Lecture 9a: Signal processing 3, Cross-correlation, convolution and matched-filtering
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" type="checkbox"/>
   <label for="toctree-checkbox-17">
@@ -1115,30 +1094,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CrossCorrelation1.html">
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_CrossCorrelation1.html">
      Cross-correlation to find a known signal in noise
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_CrossCorrelationExercises.html">
-     Cross correlation exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_CrossCorrelationExercises.html">
+     Cross-correlation exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_FreqDomainCrossCorrelation.html">
-     Using Fourier transforms to do cross-correlation quicker (convolution)
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_FreqDomainCrossCorrelation.html">
+     Using Fourier transforms to do cross-correlation quicker
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_04_SignalExercises.html">
-     Exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_SignalExercises.html">
+     Signal-finding exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10a/overview.html">
-   Lecture 10a: Monte Carlo Techniques
+  <a class="reference internal" href="../09b/overview.html">
+   Lecture 9b: Monte Carlo Techniques
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" type="checkbox"/>
   <label for="toctree-checkbox-18">
@@ -1147,40 +1126,40 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG.html">
      Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG_SOLUTIONS.html">
      SOLUTIONS: Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino.html">
      Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino_SOLUTIONS.html">
      SOLUTIONS: Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties.html">
-     Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties.html">
+     Parameter uncertainties with Monte Carlo
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties_SOLUTIONS.html">
-     SOLUTIONS: Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties_SOLUTIONS.html">
+     SOLUTIONS: Parameter uncertainties with Monte Carlo
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10b/overview.html">
-   Lecture 10b: Significance
+  <a class="reference internal" href="../10a/overview.html">
+   Lecture 10a: Significance
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" type="checkbox"/>
   <label for="toctree-checkbox-19">
@@ -1189,30 +1168,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_Introduction.html">
-     Significance - why does it matter?
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_Introduction.html">
+     Significance: why does it matter?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_Demonstration_of_FAR.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_Demonstration_of_FAR.html">
      Computing the significance of a weak signal
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_differing_signals.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_differing_signals.html">
      Computing significance for different signals
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_extrapolating.html">
-     Assessing significance of very loud signals
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_04_extrapolating.html">
+     Assessing the significance of very loud signals
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11a/overview.html">
-   Lecture 11a: Markov Chain Monte Carlo
+  <a class="reference internal" href="../10b/overview.html">
+   Lecture 10b: Markov Chain Monte Carlo
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" type="checkbox"/>
   <label for="toctree-checkbox-20">
@@ -1221,60 +1200,28 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_01_TheGoldfishBowlDescription.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_TheGoldfishBowlDescription.html">
      The Goldfish Bowl - Description
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_02_TheGoldfishBowlDemonstration.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_TheGoldfishBowlDemonstration.html">
      The Goldfish Bowl - Interactive Demonstration
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_03_BayesTheorem.html">
-     Bayes Theorem
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_BayesTheorem.html">
+     Bayes’ theorem
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_04_NoisyDataFittingRevisited.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_NoisyDataFittingRevisited.html">
      Fitting noisy data revisited
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_05_FittingSignals.html">
-     Finding parameters of signals in noise - CHALLENGING
-    </a>
-   </li>
-  </ul>
- </li>
- <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11b/overview.html">
-   Lecture 11b: Using Cython to get the speed of C in Python
-  </a>
-  <input class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" type="checkbox"/>
-  <label for="toctree-checkbox-21">
-   <i class="fas fa-chevron-down">
-   </i>
-  </label>
-  <ul>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_1_CythonDemonstration.html">
-     Cython demonstrated
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_2_CythonDemonstration2.html">
-     A longer Cython example
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_3_Examples1.html">
-     Exercise Set 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_4_Examples2.html">
-     Exercise Set 2
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_05_FittingSignals.html">
+     Finding the parameters of signals in noise (Challenge)
     </a>
    </li>
   </ul>
@@ -1522,6 +1469,31 @@ title="Print to PDF"
     <nav id="bd-toc-nav" aria-label="Page">
         <ul class="visible nav section-nav flex-column">
  <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#thinking-it-through-core">
+   1. Thinking it through (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#coding-it-up-core">
+   2. Coding it up (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#even-numbers-of-elements-core">
+   3. Even numbers of elements (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#outliers-further">
+   4. Outliers (Further)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#faster-challenge">
+   5. Faster (Challenge)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
   <a class="reference internal nav-link" href="#lessons-learned">
    Lessons learned
   </a>
@@ -1535,7 +1507,7 @@ title="Print to PDF"
         <div class="col pl-md-3 pl-lg-5 content-container">
             <!-- Table of contents that is only displayed when printing the page -->
             <div id="jb-print-docs-body" class="onlyprint">
-                <h1>Problem B - Solutions</h1>
+                <h1>SOLUTIONS: Problem B: the median</h1>
                 <!-- Table of contents -->
                 <div id="print-main-content">
                     <div id="jb-print-toc">
@@ -1545,6 +1517,31 @@ title="Print to PDF"
                         </div>
                         <nav aria-label="Page">
                             <ul class="visible nav section-nav flex-column">
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#thinking-it-through-core">
+   1. Thinking it through (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#coding-it-up-core">
+   2. Coding it up (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#even-numbers-of-elements-core">
+   3. Even numbers of elements (Core)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#outliers-further">
+   4. Outliers (Further)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#faster-challenge">
+   5. Faster (Challenge)
+  </a>
+ </li>
  <li class="toc-h2 nav-item toc-entry">
   <a class="reference internal nav-link" href="#lessons-learned">
    Lessons learned
@@ -1560,37 +1557,49 @@ title="Print to PDF"
                 
               <div>
                 
-  <section class="tex2jax_ignore mathjax_ignore" id="problem-b-solutions">
-<h1>Problem B - Solutions<a class="headerlink" href="#problem-b-solutions" title="Permalink to this headline">#</a></h1>
-<p>For our second problem you will calculate the ‘median’ (middle value) of an array. (Again, do not use built-in functions, or use Google, or ChatGPT/Colab-AI for this)</p>
+  <section class="tex2jax_ignore mathjax_ignore" id="solutions-problem-b-the-median">
+<h1>SOLUTIONS: Problem B: the median<a class="headerlink" href="#solutions-problem-b-the-median" title="Permalink to this headline">#</a></h1>
+<p>For our second problem you will calculate the <em>median</em> (the middle value) of an array. (Again, please don’t use built-in functions, Google, or ChatGPT/Colab-AI for this.)</p>
+<p>Why would a physicist care? The median is much less affected by <em>outliers</em> than the mean. Suppose one pixel of a camera is read out nine times, and in one of the readings a cosmic ray hits it: the mean of the nine readings is pulled far off, but the median barely notices. You’ll try this at the end.</p>
+<blockquote>
+<div><p><strong>How this notebook is organised</strong></p>
+<ul class="simple">
+<li><p><strong>Core</strong> sections are the important part. If you finish the Core sections, you have done what you need to.</p></li>
+<li><p><strong>Further</strong> sections give more practice and more physics. Try them if you have time.</p></li>
+<li><p><strong>Challenge</strong> sections are open-ended and harder. Nobody is expected to finish them.</p></li>
+</ul>
+<p>Cells marked <strong>Check</strong> test your answers. Run them and they will tell you if something looks wrong.</p>
+</div></blockquote>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
-
-<span class="n">array1b</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
 </div>
-<p>What is the median of this array?  No code - just write it down. (You can google “median” if you don’t know, or can’t remember, what it is)</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The median is 2&#39;</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>The median is 2
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">array1b</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
 </pre></div>
 </div>
 </div>
 </div>
-<p>Even though you worked this out in your head you probably had a few lines of reasoning which you might not have realised you were consciously making. These steps might be summarised as (not in correct order):</p>
+<section id="thinking-it-through-core">
+<h2>1. Thinking it through (Core)<a class="headerlink" href="#thinking-it-through-core" title="Permalink to this headline">#</a></h2>
+<p>What is the median of <code class="docutils literal notranslate"><span class="pre">array1b</span></code>? No code: just write it down. (You can look up “median” if you don’t know, or can’t remember, what it is.)</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># The median is 2</span>
+</pre></div>
+</div>
+</div>
+</div>
+<p>Even though you worked this out in your head, you probably went through a few steps of reasoning without noticing. They might be summarised as (not in the right order):</p>
 <div class="alert-success">
-1. Check if your array is sorted.
+1. Check that your array is sorted.
 </div>
 <div class="alert-info">
-2. Report the value of the array which corresponds to this middle index.
+2. Report the value of the array at this middle index.
 </div>
 <div class="alert-danger">
 3. Count the number of data points in your array.
@@ -1598,171 +1607,103 @@ title="Print to PDF"
 <div class="alert-warning">
 4. Find the index of the middle value.
 </div>
-<p>How many different ways can you order the boxes above to still give you a recipe for finding the middle of our array above? (e.g. 1-2-3-4 - does this work?)</p>
+<p>In how many different orders can you put the boxes above and still have a recipe for finding the median? (For example, does 1-2-3-4 work?)</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;1-3-4-2 and 3-1-4-2 and 3-4-1-2 all work&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># 1-3-4-2, 3-1-4-2 and 3-4-1-2 all work.</span>
+<span class="c1"># You must count (3) before you can find the middle index (4), and both sorting (1) and</span>
+<span class="c1"># finding the index (4) must happen before you report the value (2).</span>
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1-3-4-2 and 3-1-4-2 and 3-4-1-2 all work
-</pre></div>
 </div>
-</div>
-</div>
-<p>Choose a method and code it up.  You <strong>may NOT</strong> use np.size, <code class="docutils literal notranslate"><span class="pre">len(array)</span></code>, or np.sort. You may use your sorting algorithm from before but you must figure out the size of the array yourself.</p>
-<div class="cell docutils container">
+</section>
+<section id="coding-it-up-core">
+<h2>2. Coding it up (Core)<a class="headerlink" href="#coding-it-up-core" title="Permalink to this headline">#</a></h2>
+<p>Choose an order and turn it into a function <code class="docutils literal notranslate"><span class="pre">my_median(array)</span></code>, which returns the median of an array with an <strong>odd</strong> number of elements. You <strong>may not</strong> use <code class="docutils literal notranslate"><span class="pre">np.size</span></code>, <code class="docutils literal notranslate"><span class="pre">len</span></code>, <code class="docutils literal notranslate"><span class="pre">np.sort</span></code> or <code class="docutils literal notranslate"><span class="pre">np.median</span></code>: you can use your sorting code from Problem A, but you must count the elements yourself.</p>
+<details>
+<summary><b>Hint</b></summary>
+<p>A <code class="docutils literal notranslate"><span class="pre">for</span></code> loop over an array goes through every element once (<code class="docutils literal notranslate"><span class="pre">for</span> <span class="pre">value</span> <span class="pre">in</span> <span class="pre">array:</span></code>). How could you use that to count them? Once you know the number of elements <code class="docutils literal notranslate"><span class="pre">n</span></code>, the middle index of an odd-length array is <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">//</span> <span class="pre">2</span></code> (<code class="docutils literal notranslate"><span class="pre">//</span></code> divides and rounds down).</p>
+</details><div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">array1b</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">])</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">my_median</span><span class="p">(</span><span class="n">array</span><span class="p">):</span>
+    <span class="c1"># 3. Count the number of data points (without len)</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">array</span><span class="p">:</span>
+        <span class="n">n</span> <span class="o">=</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span>
 
-<span class="c1"># Picked 1-3-4-2</span>
-<span class="c1"># Check if array is sorted</span>
-<span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">array1b</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="p">):</span>
-  <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="nb">len</span><span class="p">(</span><span class="n">array1b</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="p">):</span>
-    <span class="n">a</span> <span class="o">=</span> <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
-    <span class="n">b</span> <span class="o">=</span> <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]</span>
-    <span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">:</span>
-      <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">b</span>
-      <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">a</span>
+    <span class="c1"># 1. Sort the array (a bubble sort, from Problem A)</span>
+    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">):</span>
+            <span class="n">a</span> <span class="o">=</span> <span class="n">array</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+            <span class="n">b</span> <span class="o">=</span> <span class="n">array</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span>
+            <span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">:</span>
+                <span class="n">array</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">b</span>
+                <span class="n">array</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">a</span>
 
-<span class="c1"># Count the number of data points</span>
-<span class="n">len_array1b</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">array1b</span><span class="p">:</span>
-  <span class="n">len_array1b</span><span class="o">+=</span><span class="mi">1</span>
-
-<span class="c1"># Find index of middle value</span>
-<span class="n">middle_idx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">floor_divide</span><span class="p">(</span><span class="n">len_array1b</span><span class="p">,</span><span class="mi">2</span><span class="p">)</span>
-
-<span class="c1"># Report value of middle index</span>
-<span class="n">middle_value</span> <span class="o">=</span> <span class="n">array1b</span><span class="p">[</span><span class="n">middle_idx</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Median value is </span><span class="si">%s</span><span class="s1">&#39;</span> <span class="o">%</span> <span class="n">middle_value</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Median value is 2
-</pre></div>
-</div>
-</div>
-</div>
-<p>Verify you method also works for…</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">array1b</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">])</span>
-
-<span class="c1"># Check if array is sorted</span>
-<span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">array1b</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="p">):</span>
-  <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="nb">len</span><span class="p">(</span><span class="n">array1b</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="p">):</span>
-    <span class="n">a</span> <span class="o">=</span> <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
-    <span class="n">b</span> <span class="o">=</span> <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]</span>
-    <span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">:</span>
-      <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">b</span>
-      <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">a</span>
-
-<span class="c1"># Count the number of data points</span>
-<span class="n">len_array1b</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">array1b</span><span class="p">:</span>
-  <span class="n">len_array1b</span><span class="o">+=</span><span class="mi">1</span>
-
-<span class="c1"># Find index of middle value</span>
-<span class="n">middle_idx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">floor_divide</span><span class="p">(</span><span class="n">len_array1b</span><span class="p">,</span><span class="mi">2</span><span class="p">)</span>
-
-<span class="c1"># Report value of middle index</span>
-<span class="n">middle_value</span> <span class="o">=</span> <span class="n">array1b</span><span class="p">[</span><span class="n">middle_idx</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Median value is </span><span class="si">%s</span><span class="s1">&#39;</span> <span class="o">%</span> <span class="n">middle_value</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Median value is 3
-</pre></div>
-</div>
-</div>
-</div>
-<p>If it does not then rewrite it to make it work for arrays with both odd and even valued lengths</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check if array is sorted</span>
-<span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">array1b</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="p">):</span>
-  <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="nb">len</span><span class="p">(</span><span class="n">array1b</span><span class="p">)</span><span class="o">-</span><span class="mi">1</span><span class="p">):</span>
-    <span class="n">a</span> <span class="o">=</span> <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
-    <span class="n">b</span> <span class="o">=</span> <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]</span>
-    <span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">:</span>
-      <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">b</span>
-      <span class="n">array1b</span><span class="p">[</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">a</span>
-
-<span class="c1"># Count the number of data points</span>
-<span class="n">len_array1b</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">array1b</span><span class="p">:</span>
-  <span class="n">len_array1b</span><span class="o">+=</span><span class="mi">1</span>
-
-<span class="c1"># Find index and value of middle value</span>
-<span class="k">if</span> <span class="n">len_array1b</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-  <span class="n">middle_idx</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">len_array1b</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>
-  <span class="n">middle_value</span> <span class="o">=</span> <span class="p">(</span><span class="n">array1b</span><span class="p">[</span><span class="n">middle_idx</span><span class="p">]</span> <span class="o">+</span> <span class="n">array1b</span><span class="p">[</span><span class="n">middle_idx</span><span class="o">-</span><span class="mi">1</span><span class="p">])</span> <span class="o">/</span> <span class="mi">2</span>
-<span class="k">else</span><span class="p">:</span>
-  <span class="n">middle_idx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">floor_divide</span><span class="p">(</span><span class="n">len_array1b</span><span class="p">,</span><span class="mi">2</span><span class="p">)</span>
-  <span class="n">middle_value</span> <span class="o">=</span> <span class="n">array1b</span><span class="p">[</span><span class="n">middle_idx</span><span class="p">]</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Median value is </span><span class="si">%s</span><span class="s1">&#39;</span> <span class="o">%</span> <span class="n">middle_value</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Median value is 2.5
-</pre></div>
-</div>
-</div>
-</div>
-<p>Could your code be more effficient - if you had chosen a different order to your algorthm could you have combined opperations such that fewer calculations were made?</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># The solution above is dominated by the sort. In the case the array is unsorted, this will use a number of</span>
-<span class="c1"># operations equal to the length of the array x log(length of the array) (O(N log N)).</span>
-<span class="c1"># This can be done on an unsorted array using only a number of operations proportional to the length of the</span>
-<span class="c1"># array (O(N)). An example is explained here:</span>
-<span class="c1"># https://brilliant.org/wiki/median-finding-algorithm</span>
-<span class="c1"># and we use that example here</span>
-
-<span class="c1"># WARNING: This would be overcomplicated for most cases. Unless you had really long arrays that with many median</span>
-<span class="c1">#          computations, you probably wouldn&#39;t need this.</span>
-
-<span class="n">array1b</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">,</span><span class="mi">4</span><span class="p">])</span>
-
-<span class="k">def</span> <span class="nf">median_of_medians</span><span class="p">(</span><span class="n">A</span><span class="p">,</span> <span class="n">i</span><span class="p">):</span>
-
-    <span class="c1">#divide A into sublists of len 5</span>
-    <span class="n">sublists</span> <span class="o">=</span> <span class="p">[</span><span class="n">A</span><span class="p">[</span><span class="n">j</span><span class="p">:</span><span class="n">j</span><span class="o">+</span><span class="mi">5</span><span class="p">]</span> <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">A</span><span class="p">),</span> <span class="mi">5</span><span class="p">)]</span>
-    <span class="n">medians</span> <span class="o">=</span> <span class="p">[</span><span class="nb">sorted</span><span class="p">(</span><span class="n">sublist</span><span class="p">)[</span><span class="nb">len</span><span class="p">(</span><span class="n">sublist</span><span class="p">)</span><span class="o">//</span><span class="mi">2</span><span class="p">]</span> <span class="k">for</span> <span class="n">sublist</span> <span class="ow">in</span> <span class="n">sublists</span><span class="p">]</span>
-    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">medians</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">5</span><span class="p">:</span>
-        <span class="n">pivot</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">medians</span><span class="p">)[</span><span class="nb">len</span><span class="p">(</span><span class="n">medians</span><span class="p">)</span><span class="o">//</span><span class="mi">2</span><span class="p">]</span>
-    <span class="k">else</span><span class="p">:</span>
-        <span class="c1">#the pivot is the median of the medians</span>
-        <span class="n">pivot</span> <span class="o">=</span> <span class="n">median_of_medians</span><span class="p">(</span><span class="n">medians</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">medians</span><span class="p">)</span><span class="o">//</span><span class="mi">2</span><span class="p">)</span>
-
-    <span class="c1">#partitioning step</span>
-    <span class="n">low</span> <span class="o">=</span> <span class="p">[</span><span class="n">j</span> <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="n">A</span> <span class="k">if</span> <span class="n">j</span> <span class="o">&lt;</span> <span class="n">pivot</span><span class="p">]</span>
-    <span class="n">high</span> <span class="o">=</span> <span class="p">[</span><span class="n">j</span> <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="n">A</span> <span class="k">if</span> <span class="n">j</span> <span class="o">&gt;</span> <span class="n">pivot</span><span class="p">]</span>
-
-    <span class="n">k</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">low</span><span class="p">)</span>
-    <span class="k">if</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="n">k</span><span class="p">:</span>
-        <span class="k">return</span> <span class="n">median_of_medians</span><span class="p">(</span><span class="n">low</span><span class="p">,</span><span class="n">i</span><span class="p">)</span>
-    <span class="k">elif</span> <span class="n">i</span> <span class="o">&gt;</span> <span class="n">k</span><span class="p">:</span>
-        <span class="k">return</span> <span class="n">median_of_medians</span><span class="p">(</span><span class="n">high</span><span class="p">,</span><span class="n">i</span><span class="o">-</span><span class="n">k</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
-    <span class="k">else</span><span class="p">:</span> <span class="c1">#pivot = k</span>
-        <span class="k">return</span> <span class="n">pivot</span>
-
-<span class="k">def</span> <span class="nf">get_median</span><span class="p">(</span><span class="n">array</span><span class="p">):</span>
-    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">array</span><span class="p">)</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="c1"># even</span>
-        <span class="n">median</span> <span class="o">=</span> <span class="p">(</span><span class="n">median_of_medians</span><span class="p">(</span><span class="n">array</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">array</span><span class="p">)</span><span class="o">//</span><span class="mi">2</span><span class="p">)</span> <span class="o">+</span> <span class="n">median_of_medians</span><span class="p">(</span><span class="n">array</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">array</span><span class="p">)</span><span class="o">//</span><span class="mi">2</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span> <span class="o">/</span> <span class="mf">2.</span>
-    <span class="k">else</span><span class="p">:</span>
-        <span class="c1"># odd</span>
-        <span class="n">median</span> <span class="o">=</span> <span class="p">(</span><span class="n">median_of_medians</span><span class="p">(</span><span class="n">array</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">array</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="p">))</span>
+    <span class="c1"># 4. Find the index of the middle value, and 2. report the value there</span>
+    <span class="n">middle</span> <span class="o">=</span> <span class="n">n</span> <span class="o">//</span> <span class="mi">2</span>
+    <span class="n">median</span> <span class="o">=</span> <span class="n">array</span><span class="p">[</span><span class="n">middle</span><span class="p">]</span>
     <span class="k">return</span> <span class="n">median</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="n">get_median</span><span class="p">(</span><span class="n">array1b</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">my_median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])))</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">my_median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]))</span> <span class="o">==</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;The median of [1, 2, 3] is 2&quot;</span>
+<span class="k">assert</span> <span class="n">my_median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">5</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]))</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;The median of [5, 1, 4, 2, 3] is 3: did you sort the array first?&quot;</span>
+<span class="k">assert</span> <span class="n">my_median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">7</span><span class="p">]))</span> <span class="o">==</span> <span class="mi">7</span><span class="p">,</span> <span class="s2">&quot;The median of a single number is that number&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good for arrays with an odd number of elements!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good for arrays with an odd number of elements!
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="even-numbers-of-elements-core">
+<h2>3. Even numbers of elements (Core)<a class="headerlink" href="#even-numbers-of-elements-core" title="Permalink to this headline">#</a></h2>
+<p>Does your function work for <code class="docutils literal notranslate"><span class="pre">np.array([1,</span> <span class="pre">2,</span> <span class="pre">3,</span> <span class="pre">4])</span></code>? (What <em>should</em> the median be?) If not, rewrite it so that it works for arrays with both odd and even numbers of elements. This is why it’s worth thinking of <em>test cases</em> before you start: inputs whose answers you know, including awkward ones.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># For [1, 2, 3, 4] the version above gives 3, but there is no single middle value: the median is</span>
+<span class="c1"># the average of the two middle values, 2.5.</span>
+<span class="k">def</span> <span class="nf">my_median</span><span class="p">(</span><span class="n">array</span><span class="p">):</span>
+    <span class="c1"># 3. Count the number of data points (without len)</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">array</span><span class="p">:</span>
+        <span class="n">n</span> <span class="o">=</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span>
+
+    <span class="c1"># 1. Sort the array (a bubble sort, from Problem A)</span>
+    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">):</span>
+            <span class="n">a</span> <span class="o">=</span> <span class="n">array</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+            <span class="n">b</span> <span class="o">=</span> <span class="n">array</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span>
+            <span class="k">if</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="n">b</span><span class="p">:</span>
+                <span class="n">array</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">b</span>
+                <span class="n">array</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">a</span>
+
+    <span class="c1"># 4. Find the middle index, and 2. report the value there</span>
+    <span class="n">middle</span> <span class="o">=</span> <span class="n">n</span> <span class="o">//</span> <span class="mi">2</span>
+    <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="n">median</span> <span class="o">=</span> <span class="n">array</span><span class="p">[</span><span class="n">middle</span><span class="p">]</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">median</span> <span class="o">=</span> <span class="p">(</span><span class="n">array</span><span class="p">[</span><span class="n">middle</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">array</span><span class="p">[</span><span class="n">middle</span><span class="p">])</span> <span class="o">/</span> <span class="mi">2</span>
+    <span class="k">return</span> <span class="n">median</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">my_median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">])))</span>
 </pre></div>
 </div>
 </div>
@@ -1772,15 +1713,151 @@ title="Print to PDF"
 </div>
 </div>
 </div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">my_median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]))</span> <span class="o">==</span> <span class="mf">2.5</span><span class="p">,</span> <span class="s2">&quot;The median of [1, 2, 3, 4] is 2.5, the average of the two middle values&quot;</span>
+<span class="k">assert</span> <span class="n">my_median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">7</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">3</span><span class="p">]))</span> <span class="o">==</span> <span class="mi">4</span><span class="p">,</span> <span class="s2">&quot;The median of [7, 1, 5, 3] is 4: sort it first, then average the two middle values&quot;</span>
+<span class="k">assert</span> <span class="n">my_median</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">5</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]))</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;Your function should still work for an odd number of elements&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good! Your function works for odd and even lengths.&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good! Your function works for odd and even lengths.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="outliers-further">
+<h2>4. Outliers (Further)<a class="headerlink" href="#outliers-further" title="Permalink to this headline">#</a></h2>
+<p>Here are nine readings of the brightness of one pixel of a camera, looking at a steady light. One reading was hit by a cosmic ray.</p>
+<p><strong>Exercise 4.1.</strong> Calculate the mean of the readings (you may use <code class="docutils literal notranslate"><span class="pre">np.mean</span></code>) and store it in <code class="docutils literal notranslate"><span class="pre">mean_reading</span></code>, and use your function to find the median and store it in <code class="docutils literal notranslate"><span class="pre">median_reading</span></code>. Which is the better estimate of the true brightness?</p>
+<p><strong>Exercise 4.2.</strong> Print <code class="docutils literal notranslate"><span class="pre">readings</span></code> after you’ve called <code class="docutils literal notranslate"><span class="pre">my_median</span></code> on it. Has it changed? Why? How could you stop your function changing the array you give it?</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Run me: nine readings of one camera pixel. One of them was hit by a cosmic ray.</span>
+<span class="n">readings</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mi">102</span><span class="p">,</span> <span class="mi">98</span><span class="p">,</span> <span class="mi">101</span><span class="p">,</span> <span class="mi">99</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">5000</span><span class="p">,</span> <span class="mi">97</span><span class="p">,</span> <span class="mi">103</span><span class="p">,</span> <span class="mi">100</span><span class="p">])</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">mean_reading</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">readings</span><span class="p">)</span>
+<span class="n">median_reading</span> <span class="o">=</span> <span class="n">my_median</span><span class="p">(</span><span class="n">readings</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Mean:&quot;</span><span class="p">,</span> <span class="n">mean_reading</span><span class="p">,</span> <span class="s2">&quot; Median:&quot;</span><span class="p">,</span> <span class="n">median_reading</span><span class="p">)</span>
+<span class="c1"># The cosmic ray pulls the mean up to about 644, far above every other reading. The median is 100:</span>
+<span class="c1"># one bad value just becomes the largest, and the middle value hardly changes.</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;The readings now:&quot;</span><span class="p">,</span> <span class="n">readings</span><span class="p">)</span>
+<span class="c1"># my_median has sorted the readings! A function can change an array you pass to it (it can&#39;t do</span>
+<span class="c1"># that to a number). To keep the original safe, call my_median(readings.copy()), or better, put</span>
+<span class="c1"># array = array.copy() on the first line of my_median, so it sorts its own copy.</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Mean: 644.4444444444445  Median: 100
+The readings now: [  97   98   99  100  100  101  102  103 5000]
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">median_reading</span> <span class="o">==</span> <span class="mi">100</span><span class="p">,</span> <span class="s2">&quot;median_reading should be the median of the readings, from your my_median function&quot;</span>
+<span class="k">assert</span> <span class="nb">abs</span><span class="p">(</span><span class="n">mean_reading</span> <span class="o">-</span> <span class="mf">644.4</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mf">0.1</span><span class="p">,</span> <span class="s2">&quot;mean_reading should be the mean of the readings (np.mean is fine here)&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good! One cosmic ray moves the mean by more than 500, but doesn&#39;t move the median at all.&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good! One cosmic ray moves the mean by more than 500, but doesn&#39;t move the median at all.
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="faster-challenge">
+<h2>5. Faster (Challenge)<a class="headerlink" href="#faster-challenge" title="Permalink to this headline">#</a></h2>
+<p>Could your code be more efficient? Roughly how many comparisons does it make for an array of <span class="math notranslate nohighlight">\(N\)</span> elements? If you had chosen a different order for your recipe, could you have combined steps so that fewer calculations were needed? Do you really need to sort the <em>whole</em> array to find the middle value?</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Most of the work above is the bubble sort, which makes about N**2 comparisons. A better sorting</span>
+<span class="c1"># algorithm (like Python&#39;s own) takes about N log N. But we don&#39;t need the whole array in order,</span>
+<span class="c1"># just the middle element, and that can be found in a number of steps proportional to N, using</span>
+<span class="c1"># &quot;quickselect&quot; or &quot;median of medians&quot; (https://brilliant.org/wiki/median-finding-algorithm).</span>
+<span class="c1"># The idea: pick a value (the &quot;pivot&quot;), split the array into the values below and above it, and</span>
+<span class="c1"># only carry on in the part that contains the middle element. (This uses a function that calls</span>
+<span class="c1"># itself, which you&#39;ll meet in lecture 4a, and sorted() on groups of 5, which is quick.)</span>
+
+<span class="k">def</span> <span class="nf">select</span><span class="p">(</span><span class="n">values</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&#39;&#39;&#39;Return the k-th smallest value in the list values (k = 0 is the smallest).&#39;&#39;&#39;</span>
+    <span class="c1"># The median of each group of 5 values</span>
+    <span class="n">medians</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">start</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">values</span><span class="p">),</span> <span class="mi">5</span><span class="p">):</span>
+        <span class="n">group</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">values</span><span class="p">[</span><span class="n">start</span><span class="p">:</span><span class="n">start</span> <span class="o">+</span> <span class="mi">5</span><span class="p">])</span>
+        <span class="n">medians</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">group</span><span class="p">[</span><span class="nb">len</span><span class="p">(</span><span class="n">group</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span><span class="p">])</span>
+    <span class="c1"># The pivot is the median of those medians</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">medians</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">5</span><span class="p">:</span>
+        <span class="n">pivot</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">medians</span><span class="p">)[</span><span class="nb">len</span><span class="p">(</span><span class="n">medians</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span><span class="p">]</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">pivot</span> <span class="o">=</span> <span class="n">select</span><span class="p">(</span><span class="n">medians</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">medians</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>
+    <span class="c1"># Split the values into those below, equal to and above the pivot</span>
+    <span class="n">low</span><span class="p">,</span> <span class="n">equal</span><span class="p">,</span> <span class="n">high</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">[],</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">values</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">value</span> <span class="o">&lt;</span> <span class="n">pivot</span><span class="p">:</span>
+            <span class="n">low</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="n">value</span> <span class="o">&gt;</span> <span class="n">pivot</span><span class="p">:</span>
+            <span class="n">high</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">equal</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+    <span class="c1"># Carry on only in the part that contains the k-th smallest value</span>
+    <span class="k">if</span> <span class="n">k</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">low</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">select</span><span class="p">(</span><span class="n">low</span><span class="p">,</span> <span class="n">k</span><span class="p">)</span>
+    <span class="k">elif</span> <span class="n">k</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">low</span><span class="p">)</span> <span class="o">+</span> <span class="nb">len</span><span class="p">(</span><span class="n">equal</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">pivot</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">select</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="n">k</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">low</span><span class="p">)</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">equal</span><span class="p">))</span>
+
+
+<span class="k">def</span> <span class="nf">fast_median</span><span class="p">(</span><span class="n">array</span><span class="p">):</span>
+    <span class="n">values</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">array</span><span class="p">)</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">values</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">select</span><span class="p">(</span><span class="n">values</span><span class="p">,</span> <span class="n">n</span> <span class="o">//</span> <span class="mi">2</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">select</span><span class="p">(</span><span class="n">values</span><span class="p">,</span> <span class="n">n</span> <span class="o">//</span> <span class="mi">2</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">+</span> <span class="n">select</span><span class="p">(</span><span class="n">values</span><span class="p">,</span> <span class="n">n</span> <span class="o">//</span> <span class="mi">2</span><span class="p">))</span> <span class="o">/</span> <span class="mi">2</span>
+
+<span class="n">test_rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">1001</span><span class="p">]:</span>
+    <span class="n">data</span> <span class="o">=</span> <span class="n">test_rng</span><span class="o">.</span><span class="n">integers</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="n">n</span><span class="p">)</span>       <span class="c1"># Small numbers, so there are lots of repeats</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">fast_median</span><span class="p">(</span><span class="n">data</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">median</span><span class="p">(</span><span class="n">data</span><span class="p">))</span>   <span class="c1"># The same answers</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1 23 23.0
+2 31.0 31.0
+9 21 21.0
+100 24.5 24.5
+1001 24 24.0
+</pre></div>
+</div>
+</div>
+</div>
+</section>
 <section id="lessons-learned">
 <h2>Lessons learned<a class="headerlink" href="#lessons-learned" title="Permalink to this headline">#</a></h2>
 <ul class="simple">
-<li><p>There is rarely ‘one way’ to get the correct answer but there may be better ways</p>
+<li><p>There is rarely only one way to get the correct answer, but there may be better ways.</p>
 <ul>
-<li><p>Use Pseudocode as a tool to think about how best to approach the problem before you start to code in python</p></li>
+<li><p>Use pseudocode as a tool to think about how best to approach the problem before you start to code in Python.</p></li>
 </ul>
 </li>
-<li><p>Consider all the properties of your data - could they be even or odd valued, do they have missing values, what ‘data types’ have been used - make sure to define ‘test cases’ for yourself to test your code works in a general way</p></li>
+<li><p>Consider all the properties of your data: could there be an odd or even number of values, are there missing values or outliers, what data types have been used? Make up <em>test cases</em> to check that your code works in general, not just for the first example.</p></li>
 </ul>
 </section>
 </section>
@@ -1816,13 +1893,13 @@ title="Print to PDF"
         <i class="fas fa-angle-left"></i>
         <div class="prev-next-info">
             <p class="prev-next-subtitle">previous</p>
-            <p class="prev-next-title">Problem B</p>
+            <p class="prev-next-title">Problem B: the median</p>
         </div>
     </a>
     <a class='right-next' id="next-link" href="CompPhys_Lect01b_04_Problem_C.html" title="next page">
     <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Problem C</p>
+        <p class="prev-next-title">Problem C: anagrams</p>
     </div>
     <i class="fas fa-angle-right"></i>
     </a>

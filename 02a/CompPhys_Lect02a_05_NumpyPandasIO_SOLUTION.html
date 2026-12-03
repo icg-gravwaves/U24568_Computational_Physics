@@ -6,7 +6,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
 
-    <title>Saving data in numpy/pandas - a recap - SOLVED &#8212; Computational Physics U24568</title>
+    <title>SOLUTIONS: Saving and loading data with numpy and pandas &#8212; Computational Physics U24568</title>
     
   <!-- Loaded before other Sphinx assets -->
   <link href="../_static/styles/theme.css?digest=1999514e3f237ded88cf" rel="stylesheet">
@@ -50,12 +50,14 @@ const thebe_selector_input = "pre"
 const thebe_selector_output = ".output, .cell_output"
 </script>
     <script async="async" src="../_static/sphinx-thebe.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://unpkg.com/@jupyter-widgets/html-manager@^0.20.1/dist/embed-amd.js"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Final exercise and summary" href="CompPhys_Lect02a_06_Summary.html" />
-    <link rel="prev" title="Saving data in numpy/pandas - a recap" href="CompPhys_Lect02a_05_NumpyPandasIO.html" />
+    <link rel="next" title="Final exercise: heating a box of gas" href="CompPhys_Lect02a_06_Summary.html" />
+    <link rel="prev" title="Saving and loading data with numpy and pandas" href="CompPhys_Lect02a_05_NumpyPandasIO.html" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="docsearch:language" content="None">
     
@@ -138,12 +140,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals.html">
-     Loops, Lists and Conditionals
+     Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals_SOLUTIONS.html">
-     Loops, Lists and Conditionals - SOLUTIONS
+     SOLUTIONS: Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
@@ -153,27 +155,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_04_Functions_SOLUTIONS.html">
-     Writing functions - SOLUTIONS
+     SOLUTIONS: Writing functions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy.html">
-     Numpy
+     NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy_SOLUTIONS.html">
-     Numpy - SOLUTIONS
+     SOLUTIONS: NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting.html">
-     Plotting
+     Plotting (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting_SOLUTIONS.html">
-     Plotting - SOLUTIONS
+     SOLUTIONS: Plotting (recap)
     </a>
    </li>
   </ul>
@@ -200,32 +202,32 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B.html">
-     Problem B
+     Problem B: the median
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B_SOLUTIONS.html">
-     Problem B - Solutions
+     SOLUTIONS: Problem B: the median
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C.html">
-     Problem C
+     Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C_SOLUTIONS.html">
-     Problem C - Solutions
+     SOLUTIONS: Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D.html">
-     Problem D - Challenging
+     Problem D: the largest product in a grid
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D_SOLUTIONS.html">
-     Problem D - SOLUTIONS
+     SOLUTIONS: Problem D: the largest product in a grid
     </a>
    </li>
   </ul>
@@ -242,12 +244,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul class="current">
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_01_Review.html">
-     Review
+     Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_01_Review_SOLUTION.html">
-     Review - SOLVED
+     SOLUTIONS: Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
@@ -257,47 +259,47 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_02_BooleanIndexing_SOLUTION.html">
-     Boolean indexing - SOLVED
+     SOLUTIONS: Boolean indexing
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_03_NumpyMethods.html">
-     Methods of numpy arrays.
+     Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_03_NumpyMethods_SOLUTION.html">
-     Methods of numpy arrays - SOLVED
+     SOLUTIONS: Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_04_NumpyMatrices.html">
-     Matrices in numpy
+     Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_04_NumpyMatrices_SOLUTION.html">
-     Matrices in numpy - SOLVED
+     SOLUTIONS: Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_05_NumpyPandasIO.html">
-     Saving data in numpy/pandas - a recap
+     Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2 current active">
     <a class="current reference internal" href="#">
-     Saving data in numpy/pandas - a recap - SOLVED
+     SOLUTIONS: Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_06_Summary.html">
-     Final exercise and summary
+     Final exercise: heating a box of gas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect02a_06_Summary_SOLUTION.html">
-     Final exercise and summary - SOLVED
+     SOLUTIONS: Final exercise: heating a box of gas
     </a>
    </li>
   </ul>
@@ -314,32 +316,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions.html">
-     Statistical distributions and python
+     Statistical distributions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions_SOLUTIONS.html">
-     Statistical distributions and python - SOLVED
+     SOLUTIONS: Statistical distributions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics.html">
-     Acronyms and more exploration
+     More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics_SOLUTIONS.html">
-     Acronyms and more exploration - SOLVED
+     SOLUTIONS: More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge.html">
-     Data challenge…
+     Data challenge: which distribution?
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge_SOLUTIONS.html">
-     Data challenge - SOLVED
+     SOLUTIONS: Data challenge: which distribution?
     </a>
    </li>
   </ul>
@@ -361,7 +363,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_01_GeneratingData_SOLUTIONS.html">
-     SOLUTIONS - Generating mock data by drawing from distributions
+     SOLUTIONS: Generating mock data by drawing from distributions
     </a>
    </li>
    <li class="toctree-l2">
@@ -375,7 +377,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_02_ComputingPi_SOLUTIONS.html">
-     SOLUTIONS - Calculating
+     SOLUTIONS: Calculating
      <span class="math notranslate nohighlight">
       \(\pi\)
      </span>
@@ -389,7 +391,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_03_WhatIsNoise_SOLUTIONS.html">
-     SOLUTIONS - What is noise?
+     SOLUTIONS: What is noise?
     </a>
    </li>
   </ul>
@@ -416,12 +418,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise.html">
-     EXERCISE - Initializing a class
+     Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE - Initializing a class
+     SOLUTIONS: Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
@@ -431,27 +433,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice.html">
-     EXERCISES - Practicing defining classes
+     Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice_SOLUTIONS.html">
-     SOLUTIONS: EXERCISES - Practicing defining classes
+     SOLUTIONS: Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_06_Attributes_and_inheritance.html">
-     Class attributes and inheritence
+     Class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise.html">
-     EXERCISE: Class attributes and inheritence
+     Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE: Class attributes and inheritence
+     SOLUTIONS: Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
@@ -488,119 +490,54 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../04a/CompPhys_Lect04a_01_Introduction.html">
-     Introduction
+     Introduction: more Python techniques
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_List_comprehensions_overview.html">
-     List comprehensions - Overview
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions.html">
+     Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1.html">
-     List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions_SOLUTIONS.html">
+     SOLUTIONS: Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1_SOLUTION.html">
-     SOLUTIONS: List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators.html">
+     Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_List_comprehensions_conditionals.html">
-     List Comprehensions - Including conditionals
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators_SOLUTIONS.html">
+     SOLUTIONS: Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2.html">
-     List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion.html">
+     Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2_SOLUTION.html">
-     SOLUTIONS: List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion_SOLUTIONS.html">
+     SOLUTIONS: Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_06_Set_dictionary_comprehensions.html">
-     Set and Dictionary Comprehensions
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects.html">
+     Functions as objects, and lambda
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_07_Generators_overview.html">
-     Generators - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1.html">
-     Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_09_Generators_more_detail.html">
-     Generators - A bit more complexity
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2.html">
-     Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_11_Recursion_overview.html">
-     Recursion - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises.html">
-     Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises_SOLUTION.html">
-     SOLUTIONS: Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_13_Lambda_overview.html">
-     Function as a value and the lambda operator - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises.html">
-     Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises_SOLUTION.html">
-     SOLUTIONS: Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises.html">
-     Summary Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises_SOLUTION.html">
-     Summary Exercises - SOLUTIONS
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects_SOLUTIONS.html">
+     SOLUTIONS: Functions as objects, and lambda
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../04b/overview.html">
-   Lecture 4b: Data Cleaning
+   Lecture 4b: Model Fitting
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" type="checkbox"/>
   <label for="toctree-checkbox-8">
@@ -620,12 +557,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2.html">
-     Data from a Periodic Star
+     Data from a periodic star
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2_SOLUTIONS.html">
-     SOLUTIONS: Data from a Periodic Star
+     SOLUTIONS: Data from a periodic star
     </a>
    </li>
   </ul>
@@ -642,12 +579,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod.html">
-     The Euler Method
+     The Euler method
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod_SOLUTIONS.html">
-     SOLUTIONS: The Euler Method
+     SOLUTIONS: The Euler method
     </a>
    </li>
    <li class="toctree-l2">
@@ -662,39 +599,39 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid.html">
-     The Sinusoid
+     The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid_SOLUTIONS.html">
-     SOLUTIONS: The Sinusoid
+     SOLUTIONS: The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations.html">
-     Coupled Equations
+     Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations_SOLUTIONS.html">
-     SOLUTIONS: Coupled Equations
+     SOLUTIONS: Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation.html">
-     Nonlinear Equation
+     A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation_SOLUTIONS.html">
-     SOLUTIONS: Nonlinear Equation
+     SOLUTIONS: A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../05b/overview.html">
-   Lecture 5b: Ordinary differential equations II
+   Lecture 5b: Midpoint Review
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" type="checkbox"/>
   <label for="toctree-checkbox-10">
@@ -703,43 +640,83 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity.html">
-     Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review.html">
+     Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity_SOLUTION.html">
-     SOLUTIONS: Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth.html">
-     Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review.html">
+     Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth_SOLUTION.html">
-     SOLUTIONS: Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission.html">
-     Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review.html">
+     Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission_SOLUTION.html">
-     SOLUTIONS: Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_BlackHoleMergers.html">
-     Merging black holes
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review.html">
+     Question 4: binomial coefficients
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Challenges.html">
-     Challenges
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 4: binomial coefficients
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review.html">
+     Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review.html">
+     Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review.html">
+     Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review.html">
+     Question 8
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 8
     </a>
    </li>
   </ul>
@@ -756,32 +733,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review.html">
-     Plotting: Review
+     Plotting: review
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Plotting: Review
+     SOLUTIONS: Plotting: review
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter.html">
-     Advanced Plotting: Scatter plots
+     Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_02_Scatter_SOLUTIONS.html">
-     SOLUTIONS - Advanced Plotting: Scatter plots
+     SOLUTIONS: Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps.html">
-     Advanced Plotting: Heatmaps
+     Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_03_Heatmaps_SOLUTIONS.html">
-     SOLUTIONS- Advanced Plotting: Heatmaps
+     SOLUTIONS: Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
@@ -791,14 +768,34 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../06a/CompPhys_Lect06a_04_Subplots_SOLUTIONS.html">
-     SOLUTIONS- Advanced plotting: subplots
+     SOLUTIONS: Advanced plotting: subplots
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots.html">
+     Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_05_InteractivePlots_SOLUTIONS.html">
+     SOLUTIONS: Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments.html">
+     Installing packages and using environments
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../06a/CompPhys_Lect06a_06_PackagesAndEnvironments_SOLUTIONS.html">
+     SOLUTIONS: Installing packages and using environments
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../06b/overview.html">
-   Lecture 6b: Midpoint Review
+   Lecture 6b: Ordinary differential equations II
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" type="checkbox"/>
   <label for="toctree-checkbox-12">
@@ -807,70 +804,50 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review.html">
-     Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity.html">
+     Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity_SOLUTION.html">
+     SOLUTIONS: Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review.html">
-     Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth.html">
+     Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth_SOLUTION.html">
+     SOLUTIONS: Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review.html">
-     Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission.html">
+     Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission_SOLUTION.html">
+     SOLUTIONS: Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review.html">
-     Question 4
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_BlackHoleMergers.html">
+     Merging black holes
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 4
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review.html">
-     Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review.html">
-     Question 6
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 6
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Challenges.html">
+     Challenges
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../07a/overview.html">
-   Lecture 7a: Ordinary differential equations III - N-body simulations and more
+   Lecture 7a: LaTeX
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" type="checkbox"/>
   <label for="toctree-checkbox-13">
@@ -879,25 +856,15 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody.html">
-     N-body Simulations and More
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody_SOLUTIONS.html">
-     N-body Simulations and More - SOLUTIONS
+    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_LaTeX_quickstart.html">
+     LaTeX quick-start
     </a>
    </li>
   </ul>
  </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="../07b/overview.html">
-   Lecture 7b: LaTeX
-  </a>
- </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08a/overview.html">
-   Lecture 8a: Signal processing 1, Discrete Fourier Transforms
+  <a class="reference internal" href="../07b/overview.html">
+   Lecture 7b: Signal processing 1, Discrete Fourier Transforms
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" type="checkbox"/>
   <label for="toctree-checkbox-14">
@@ -906,75 +873,75 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_DFT_overview.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_01_DFT_overview.html">
      Discrete Fourier Transforms - What is a Fourier transform?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_DFT_coding_help.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_02_DFT_coding_help.html">
      Discrete Fourier Transforms - What we need to remember for coding
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard.html">
      Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard_SOLUTION.html">
-     Coding up a Fourier transform - HARD VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy.html">
      Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy_SOLUTION.html">
-     Coding up a Fourier transform - EASY(IER) VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises.html">
+     Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises_SOLUTION.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.html">
+     SOLUTIONS: Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_06_DFT_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_06_DFT_summary.html">
      Discrete Fourier Transforms - SUMMARY
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_07_Aliasing_introduction.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_07_Aliasing_introduction.html">
      Aliasing
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises.html">
      Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises_SOLUTION.html">
-     Aliasing exercises - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises_SOLUTION.html">
+     SOLUTIONS: Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_09_Aliasing_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_09_Aliasing_summary.html">
      Aliasing Summary
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08b/overview.html">
-   Lecture 8b: Signal processing 2, Manipulating data in the frequency domain
+  <a class="reference internal" href="../08a/overview.html">
+   Lecture 8a: Signal processing 2, Manipulating data in the frequency domain
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" type="checkbox"/>
   <label for="toctree-checkbox-15">
@@ -983,50 +950,60 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter.html">
      A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter_SOLUTION.html">
-     A naive implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.html">
+     SOLUTIONS: A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter.html">
      An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter_SOLUTION.html">
-     An improved implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter_SOLUTION.html">
+     SOLUTIONS: An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_LongConvolutionExample.html">
-     A long example of applying a high-pass filter through convolution
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample.html">
+     A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_Scipy.html">
-     High pass filtering with scipy
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample_SOLUTION.html">
+     SOLUTIONS: A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy.html">
+     High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy_SOLUTION.html">
+     SOLUTIONS: High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises.html">
      Exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises_SOLUTION.html">
-     Exercises - SOLUTIONS
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises_SOLUTION.html">
+     SOLUTIONS: Exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09a/overview.html">
-   Lecture 9a: Code Optimization in Python (I)
+  <a class="reference internal" href="../08b/overview.html">
+   Lecture 8b: Code Optimization in Python
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" type="checkbox"/>
   <label for="toctree-checkbox-16">
@@ -1035,80 +1012,80 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_Introduction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_Introduction.html">
      Introduction to optimization
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_InstallingProfilers.html">
-     Importing needed profilers
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_InstallingProfilers.html">
+     Installing the profilers
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_OptimizationExample.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_OptimizationExample.html">
      A long(ish) example showing how to optimize a numerical integration code
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises.html">
-     Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises.html">
+     Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises_SOLUTIONS.html">
-     SOLUTIONS: Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.html">
+     SOLUTIONS: Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt.html">
-     Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt.html">
+     Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt_SOLUTIONS.html">
-     SOLUTIONS: Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.html">
+     SOLUTIONS: Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool.html">
-     Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool.html">
+     Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool_SOLUTIONS.html">
-     SOLUTIONS: Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.html">
+     SOLUTIONS: Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction.html">
      Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.html">
      SOLUTIONS: Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions.html">
      Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions_SOLUTIONS.html">
      SOLUTIONS: Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_09_Acknowledgements.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_09_Acknowledgements.html">
      Acknowledgements
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09b/overview.html">
-   Lecture 9b: Signal processing 3, Cross-correlation, convolution and matched-filtering
+  <a class="reference internal" href="../09a/overview.html">
+   Lecture 9a: Signal processing 3, Cross-correlation, convolution and matched-filtering
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" type="checkbox"/>
   <label for="toctree-checkbox-17">
@@ -1117,30 +1094,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CrossCorrelation1.html">
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_CrossCorrelation1.html">
      Cross-correlation to find a known signal in noise
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_CrossCorrelationExercises.html">
-     Cross correlation exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_CrossCorrelationExercises.html">
+     Cross-correlation exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_FreqDomainCrossCorrelation.html">
-     Using Fourier transforms to do cross-correlation quicker (convolution)
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_FreqDomainCrossCorrelation.html">
+     Using Fourier transforms to do cross-correlation quicker
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_04_SignalExercises.html">
-     Exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_SignalExercises.html">
+     Signal-finding exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10a/overview.html">
-   Lecture 10a: Monte Carlo Techniques
+  <a class="reference internal" href="../09b/overview.html">
+   Lecture 9b: Monte Carlo Techniques
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" type="checkbox"/>
   <label for="toctree-checkbox-18">
@@ -1149,40 +1126,40 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG.html">
      Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG_SOLUTIONS.html">
      SOLUTIONS: Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino.html">
      Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino_SOLUTIONS.html">
      SOLUTIONS: Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties.html">
-     Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties.html">
+     Parameter uncertainties with Monte Carlo
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties_SOLUTIONS.html">
-     SOLUTIONS: Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties_SOLUTIONS.html">
+     SOLUTIONS: Parameter uncertainties with Monte Carlo
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10b/overview.html">
-   Lecture 10b: Significance
+  <a class="reference internal" href="../10a/overview.html">
+   Lecture 10a: Significance
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" type="checkbox"/>
   <label for="toctree-checkbox-19">
@@ -1191,30 +1168,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_Introduction.html">
-     Significance - why does it matter?
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_Introduction.html">
+     Significance: why does it matter?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_Demonstration_of_FAR.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_Demonstration_of_FAR.html">
      Computing the significance of a weak signal
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_differing_signals.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_differing_signals.html">
      Computing significance for different signals
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_extrapolating.html">
-     Assessing significance of very loud signals
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_04_extrapolating.html">
+     Assessing the significance of very loud signals
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11a/overview.html">
-   Lecture 11a: Markov Chain Monte Carlo
+  <a class="reference internal" href="../10b/overview.html">
+   Lecture 10b: Markov Chain Monte Carlo
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" type="checkbox"/>
   <label for="toctree-checkbox-20">
@@ -1223,60 +1200,28 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_01_TheGoldfishBowlDescription.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_TheGoldfishBowlDescription.html">
      The Goldfish Bowl - Description
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_02_TheGoldfishBowlDemonstration.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_TheGoldfishBowlDemonstration.html">
      The Goldfish Bowl - Interactive Demonstration
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_03_BayesTheorem.html">
-     Bayes Theorem
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_BayesTheorem.html">
+     Bayes’ theorem
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_04_NoisyDataFittingRevisited.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_NoisyDataFittingRevisited.html">
      Fitting noisy data revisited
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_05_FittingSignals.html">
-     Finding parameters of signals in noise - CHALLENGING
-    </a>
-   </li>
-  </ul>
- </li>
- <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11b/overview.html">
-   Lecture 11b: Using Cython to get the speed of C in Python
-  </a>
-  <input class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" type="checkbox"/>
-  <label for="toctree-checkbox-21">
-   <i class="fas fa-chevron-down">
-   </i>
-  </label>
-  <ul>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_1_CythonDemonstration.html">
-     Cython demonstrated
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_2_CythonDemonstration2.html">
-     A longer Cython example
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_3_Examples1.html">
-     Exercise Set 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_4_Examples2.html">
-     Exercise Set 2
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_05_FittingSignals.html">
+     Finding the parameters of signals in noise (Challenge)
     </a>
    </li>
   </ul>
@@ -1524,23 +1469,28 @@ title="Print to PDF"
     <nav id="bd-toc-nav" aria-label="Page">
         <ul class="visible nav section-nav flex-column">
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#storing-numpy-data">
-   Storing numpy data
+  <a class="reference internal nav-link" href="#text-files-with-numpy-core">
+   1. Text files with numpy (Core)
   </a>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#exercise">
-   EXERCISE
+  <a class="reference internal nav-link" href="#several-arrays-in-one-file-core">
+   2. Several arrays in one file (Core)
   </a>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#reading-writing-data-to-file-with-pandas">
-   Reading/Writing data to file with pandas
+  <a class="reference internal nav-link" href="#tables-with-pandas-core">
+   3. Tables with pandas (Core)
   </a>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#id1">
-   EXERCISE
+  <a class="reference internal nav-link" href="#several-tables-in-one-file-further">
+   4. Several tables in one file (Further)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#which-format-challenge">
+   5. Which format? (Challenge)
   </a>
  </li>
 </ul>
@@ -1552,7 +1502,7 @@ title="Print to PDF"
         <div class="col pl-md-3 pl-lg-5 content-container">
             <!-- Table of contents that is only displayed when printing the page -->
             <div id="jb-print-docs-body" class="onlyprint">
-                <h1>Saving data in numpy/pandas - a recap - SOLVED</h1>
+                <h1>SOLUTIONS: Saving and loading data with numpy and pandas</h1>
                 <!-- Table of contents -->
                 <div id="print-main-content">
                     <div id="jb-print-toc">
@@ -1563,23 +1513,28 @@ title="Print to PDF"
                         <nav aria-label="Page">
                             <ul class="visible nav section-nav flex-column">
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#storing-numpy-data">
-   Storing numpy data
+  <a class="reference internal nav-link" href="#text-files-with-numpy-core">
+   1. Text files with numpy (Core)
   </a>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#exercise">
-   EXERCISE
+  <a class="reference internal nav-link" href="#several-arrays-in-one-file-core">
+   2. Several arrays in one file (Core)
   </a>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#reading-writing-data-to-file-with-pandas">
-   Reading/Writing data to file with pandas
+  <a class="reference internal nav-link" href="#tables-with-pandas-core">
+   3. Tables with pandas (Core)
   </a>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#id1">
-   EXERCISE
+  <a class="reference internal nav-link" href="#several-tables-in-one-file-further">
+   4. Several tables in one file (Further)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#which-format-challenge">
+   5. Which format? (Challenge)
   </a>
  </li>
 </ul>
@@ -1592,1040 +1547,593 @@ title="Print to PDF"
                 
               <div>
                 
-  <section class="tex2jax_ignore mathjax_ignore" id="saving-data-in-numpy-pandas-a-recap-solved">
-<h1>Saving data in numpy/pandas - a recap - SOLVED<a class="headerlink" href="#saving-data-in-numpy-pandas-a-recap-solved" title="Permalink to this headline">#</a></h1>
-<p>Last year we covered how to store data to disk. Let’s recap that, as it will be useful in this module later!</p>
-<section id="storing-numpy-data">
-<h2>Storing numpy data<a class="headerlink" href="#storing-numpy-data" title="Permalink to this headline">#</a></h2>
-<p>Let’s create four arrays (aa, x1, y1 and z1) which we might want to store.</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
-<span class="k">def</span> <span class="nf">func_makedata</span><span class="p">(</span><span class="n">a</span><span class="p">):</span>
-    <span class="n">x1</span> <span class="o">=</span> <span class="n">a</span><span class="o">**</span><span class="mi">2</span>
-    <span class="n">y1</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
-    <span class="n">z1</span> <span class="o">=</span> <span class="mi">3</span><span class="o">*</span><span class="n">a</span><span class="o">**</span><span class="mi">2</span> 
-    <span class="k">return</span> <span class="n">x1</span><span class="p">,</span> <span class="n">y1</span><span class="p">,</span> <span class="n">z1</span>
-
-<span class="n">aa</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.</span><span class="p">,</span><span class="mf">10.</span><span class="p">,</span><span class="mi">50</span><span class="p">)</span>
-<span class="n">x1</span><span class="p">,</span> <span class="n">y1</span><span class="p">,</span> <span class="n">z1</span> <span class="o">=</span> <span class="n">func_makedata</span><span class="p">(</span><span class="n">aa</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-<p>Let’s start with storing a single array to disk.</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="s1">&#39;data_array_aa.dat&#39;</span><span class="p">,</span> <span class="n">aa</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-<p>This stores the contents of the array “aa” to the file <code class="docutils literal notranslate"><span class="pre">data_array_aa.dat</span></code>. You can open this file in the Colab/Drive window, check what is in it.</p>
-<p>However, we might want to store all 4 of the arrays, to do this we need to <em>arrange</em> the data in such a way that this will work nicely. We can do</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="s1">&#39;data_array_aa2.dat&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">aa</span><span class="p">,</span> <span class="n">x1</span><span class="p">,</span> <span class="n">y1</span><span class="p">,</span> <span class="n">z1</span><span class="p">]))</span>
-</pre></div>
-</div>
-</div>
-</div>
-<p>Again, you can see this in the Colab/Drive window. In this case we have 4 rows, each containing N columns (where N is the length of aa and the other arrays). If we want to swap this to 4 columns and N rows we can do:</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="s1">&#39;data_array_aa3.dat&#39;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">aa</span><span class="p">,</span> <span class="n">x1</span><span class="p">,</span> <span class="n">y1</span><span class="p">,</span> <span class="n">z1</span><span class="p">])</span><span class="o">.</span><span class="n">T</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-<p>which will transpose the array and store it nicely.</p>
-<p>In all these cases the operation to read the corresponding array back from disk is</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">file_data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="s1">&#39;data_array_aa3.dat&#39;</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-<p><code class="docutils literal notranslate"><span class="pre">file_data</span></code> now stores the arrays we read from disk. To recover the y1 array (which was stored in the 3rd column) we would need to use <em>slicing</em> to recover this array as demonstrated previously:</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">y1_from_file</span> <span class="o">=</span> <span class="n">file_data</span><span class="p">[:,</span><span class="mi">2</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">y1</span> <span class="o">-</span> <span class="n">y1_from_file</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
- 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
- 0. 0.]
-</pre></div>
-</div>
-</div>
-</div>
-<p>An alternative to the <code class="docutils literal notranslate"><span class="pre">savetxt</span></code> command is the <code class="docutils literal notranslate"><span class="pre">savez</span></code> command. The advantages to <code class="docutils literal notranslate"><span class="pre">savez</span></code> are:</p>
+  <section class="tex2jax_ignore mathjax_ignore" id="solutions-saving-and-loading-data-with-numpy-and-pandas">
+<h1>SOLUTIONS: Saving and loading data with numpy and pandas<a class="headerlink" href="#solutions-saving-and-loading-data-with-numpy-and-pandas" title="Permalink to this headline">#</a></h1>
+<p>In your first year you saw how to save data to files and read it back. This notebook is a recap, using some lab data, with a few things that will be useful later in this module: headers, several arrays in one file, tables with named columns, and which format to choose.</p>
+<blockquote>
+<div><p><strong>How this notebook is organised</strong></p>
 <ul class="simple">
-<li><p>You can easily save and read back in numerous arrays</p></li>
-<li><p>The arrays do not have to do the same length (or need to be shaped into a N x M 2D format)</p></li>
-<li><p>It’s much faster to read/save data using this command.</p></li>
+<li><p><strong>Core</strong> sections are the important part. If you finish the Core sections, you have done what you need to.</p></li>
+<li><p><strong>Further</strong> sections give more practice and more physics. Try them if you have time.</p></li>
+<li><p><strong>Challenge</strong> sections are open-ended and harder. Nobody is expected to finish them.</p></li>
 </ul>
-<p>But the one major disadvantage is:</p>
-<ul class="simple">
-<li><p>These files are not human readable, are not easily readable by anything other than numpy and may not be the same on machines with different CPU architecture (e.g. a file generated on a windows machine (x86_64) may not be readable on a raspberry pi (ARM))</p></li>
-</ul>
-<p>Here’s how this works with our datasets above</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">savez</span><span class="p">(</span><span class="s1">&#39;data_array_aa.npz&#39;</span><span class="p">,</span> <span class="n">aa</span><span class="o">=</span><span class="n">aa</span><span class="p">,</span> <span class="n">x1</span><span class="o">=</span><span class="n">x1</span><span class="p">,</span> <span class="n">y1</span><span class="o">=</span><span class="n">y1</span><span class="p">,</span> <span class="n">z1</span><span class="o">=</span><span class="n">z1</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-<p>Try reading this file in Colab/Drive!</p>
-<p>To read this file back in with numpy you use:</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">file_data</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s1">&#39;data_array_aa.npz&#39;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">file_data</span><span class="p">))</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;aa&#39;, &#39;x1&#39;, &#39;y1&#39;, &#39;z1&#39;]
-</pre></div>
-</div>
-</div>
-</div>
-<p><code class="docutils literal notranslate"><span class="pre">file_data</span></code> is implemented basically as a sub-class of python’s dictionary. To access each of the arrays we do so as we would access entries in a python dictionary</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">y1_from_file</span> <span class="o">=</span> <span class="n">file_data</span><span class="p">[</span><span class="s1">&#39;y1&#39;</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">y1_from_file</span> <span class="o">-</span> <span class="n">y1</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
- 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
- 0. 0.]
-</pre></div>
-</div>
-</div>
-</div>
-</section>
-<section id="exercise">
-<h2>EXERCISE<a class="headerlink" href="#exercise" title="Permalink to this headline">#</a></h2>
-<p>Let’s practice using this functionality. Write a function to do the following:</p>
-<ul class="simple">
-<li><p>Create an array containing 1000 numbers uniformly distributed between 0 and <span class="math notranslate nohighlight">\(\pi\)</span>. Both 0 and <span class="math notranslate nohighlight">\(\pi\)</span> should be in the array as the 1st and 1000th entries.</p></li>
-<li><p>Create a second array storing <span class="math notranslate nohighlight">\(\sin(x)\)</span></p></li>
-<li><p>Create a third array storing <span class="math notranslate nohighlight">\(\cos^2(x) +1\)</span></p></li>
-<li><p>Create a fourth array storing <span class="math notranslate nohighlight">\(\mathrm{cosech}(x)\)</span></p></li>
-</ul>
-<p>Then write these 4 arrays to a file, read them back in, and check that you can recover the original arrays. Try using the different options illustrated above.</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">trig_save</span><span class="p">(</span><span class="n">min_in</span><span class="p">,</span> <span class="n">max_in</span><span class="p">,</span> <span class="n">n_values</span><span class="p">):</span>
-    <span class="n">arr1</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="n">min_in</span><span class="p">,</span> <span class="n">max_in</span><span class="p">,</span> <span class="n">n_values</span><span class="p">)</span>
-    <span class="n">arr2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">arr1</span><span class="p">)</span>
-    <span class="n">arr3</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">arr1</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">+</span> <span class="mi">1</span>
-    <span class="n">arr4</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cosh</span><span class="p">(</span><span class="n">arr1</span><span class="p">)</span>
-
-    <span class="k">return</span> <span class="n">arr1</span><span class="p">,</span> <span class="n">arr2</span><span class="p">,</span> <span class="n">arr3</span><span class="p">,</span> <span class="n">arr4</span>
-</pre></div>
-</div>
-</div>
-</div>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">arr1</span><span class="p">,</span> <span class="n">arr2</span><span class="p">,</span> <span class="n">arr3</span><span class="p">,</span> <span class="n">arr4</span> <span class="o">=</span> <span class="n">trig_save</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
-
-<span class="n">np</span><span class="o">.</span><span class="n">savez</span><span class="p">(</span><span class="s1">&#39;trig_save.npz&#39;</span><span class="p">,</span> <span class="n">arr1</span><span class="o">=</span><span class="n">arr1</span><span class="p">,</span> <span class="n">arr2</span><span class="o">=</span><span class="n">arr2</span><span class="p">,</span> <span class="n">arr3</span><span class="o">=</span><span class="n">arr3</span><span class="p">,</span> <span class="n">arr4</span><span class="o">=</span><span class="n">arr4</span><span class="p">)</span>
-<span class="n">trig_load</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s1">&#39;trig_save.npz&#39;</span><span class="p">)</span>
-
-<span class="nb">print</span><span class="p">((</span><span class="n">trig_load</span><span class="p">[</span><span class="s1">&#39;arr1&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">arr1</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">trig_load</span><span class="p">[</span><span class="s1">&#39;arr2&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">arr2</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">trig_load</span><span class="p">[</span><span class="s1">&#39;arr3&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">arr3</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">trig_load</span><span class="p">[</span><span class="s1">&#39;arr4&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">arr4</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>True
-True
-True
-True
-</pre></div>
-</div>
-</div>
-</div>
-</section>
-<section id="reading-writing-data-to-file-with-pandas">
-<h2>Reading/Writing data to file with pandas<a class="headerlink" href="#reading-writing-data-to-file-with-pandas" title="Permalink to this headline">#</a></h2>
-<p>pandas is very nice for reading/writing and manipulating tables of data. Let’s illustrate some of the basic functionality here, first let’s generate our data arrays again:</p>
+<p>Cells marked <strong>Check</strong> test your answers. Run them and they will tell you if something looks wrong.</p>
+</div></blockquote>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
 <span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
-<span class="k">def</span> <span class="nf">func_makedata</span><span class="p">(</span><span class="n">a</span><span class="p">):</span>
-    <span class="n">x1</span> <span class="o">=</span> <span class="n">a</span><span class="o">**</span><span class="mi">2</span>
-    <span class="n">y1</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
-    <span class="n">z1</span> <span class="o">=</span> <span class="mi">3</span><span class="o">*</span><span class="n">a</span><span class="o">**</span><span class="mi">2</span> 
-    <span class="k">return</span> <span class="n">x1</span><span class="p">,</span> <span class="n">y1</span><span class="p">,</span> <span class="n">z1</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Run me: measured periods of a pendulum for six different lengths</span>
+<span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">lengths</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.2</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">,</span> <span class="mf">0.8</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.2</span><span class="p">])</span>                                    <span class="c1"># m</span>
+<span class="n">periods</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">lengths</span> <span class="o">/</span> <span class="mf">9.81</span><span class="p">)</span> <span class="o">+</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">lengths</span><span class="p">))</span>    <span class="c1"># s</span>
 
-<span class="n">aa</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.</span><span class="p">,</span><span class="mf">10.</span><span class="p">,</span><span class="mi">50</span><span class="p">)</span>
-<span class="n">x1</span><span class="p">,</span> <span class="n">y1</span><span class="p">,</span> <span class="n">z1</span> <span class="o">=</span> <span class="n">func_makedata</span><span class="p">(</span><span class="n">aa</span><span class="p">)</span>
+<span class="c1"># and periods of a mass on a spring for five different masses</span>
+<span class="n">masses</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">])</span>                                          <span class="c1"># kg</span>
+<span class="n">spring_periods</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">masses</span> <span class="o">/</span> <span class="mf">25.0</span><span class="p">)</span> <span class="o">+</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.005</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">masses</span><span class="p">))</span>  <span class="c1"># s</span>
 </pre></div>
 </div>
 </div>
 </div>
-<p>Then we create a pandas <code class="docutils literal notranslate"><span class="pre">DataFrame</span></code> object to store our data. This is initialized from a dictionary, so we first put our data into a dictionary and then initialize the <code class="docutils literal notranslate"><span class="pre">DataFrame</span></code> object.</p>
+<section id="text-files-with-numpy-core">
+<h2>1. Text files with numpy (Core)<a class="headerlink" href="#text-files-with-numpy-core" title="Permalink to this headline">#</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">np.savetxt</span></code> writes an array to a <em>text</em> file, which you (or any other program) can read. Each row of a 2D array becomes a line of the file. We want one row per measurement, with the length and the period as columns, so we stack the arrays as rows and then transpose (<code class="docutils literal notranslate"><span class="pre">.T</span></code>) to turn them into columns. A <code class="docutils literal notranslate"><span class="pre">header</span></code> explains what the columns are, and <code class="docutils literal notranslate"><span class="pre">delimiter=&quot;,&quot;</span></code> separates the columns with commas.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">data_dict</span> <span class="o">=</span> <span class="p">{}</span>
-<span class="n">data_dict</span><span class="p">[</span><span class="s1">&#39;aa&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">aa</span>
-<span class="n">data_dict</span><span class="p">[</span><span class="s1">&#39;x1&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">x1</span>
-<span class="n">data_dict</span><span class="p">[</span><span class="s1">&#39;y1&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">y1</span>
-<span class="n">data_dict</span><span class="p">[</span><span class="s1">&#39;z1&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">z1</span>
-<span class="n">pd_dataframe</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">data_dict</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-<p>Note that if we print the dataframe it looks much nicer than numpy arrays! (For this to look nice don’t use the <code class="docutils literal notranslate"><span class="pre">print</span></code> function, as this is stuff integrated with Jupyter to make it look nice in the notebook)</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">pd_dataframe</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="s2">&quot;my_pendulum.csv&quot;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">lengths</span><span class="p">,</span> <span class="n">periods</span><span class="p">])</span><span class="o">.</span><span class="n">T</span><span class="p">,</span> <span class="n">delimiter</span><span class="o">=</span><span class="s2">&quot;,&quot;</span><span class="p">,</span>
+           <span class="n">header</span><span class="o">=</span><span class="s2">&quot;length (m), period (s)&quot;</span><span class="p">)</span>
+
+<span class="c1"># Let&#39;s look inside the file</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s2">&quot;my_pendulum.csv&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>aa</th>
-      <th>x1</th>
-      <th>y1</th>
-      <th>z1</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>0.000000</td>
-      <td>0.000000</td>
-      <td>1.000000</td>
-      <td>0.000000</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td>0.204082</td>
-      <td>0.041649</td>
-      <td>0.979248</td>
-      <td>0.124948</td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td>0.408163</td>
-      <td>0.166597</td>
-      <td>0.917851</td>
-      <td>0.499792</td>
-    </tr>
-    <tr>
-      <th>3</th>
-      <td>0.612245</td>
-      <td>0.374844</td>
-      <td>0.818360</td>
-      <td>1.124531</td>
-    </tr>
-    <tr>
-      <th>4</th>
-      <td>0.816327</td>
-      <td>0.666389</td>
-      <td>0.684902</td>
-      <td>1.999167</td>
-    </tr>
-    <tr>
-      <th>5</th>
-      <td>1.020408</td>
-      <td>1.041233</td>
-      <td>0.523018</td>
-      <td>3.123698</td>
-    </tr>
-    <tr>
-      <th>6</th>
-      <td>1.224490</td>
-      <td>1.499375</td>
-      <td>0.339426</td>
-      <td>4.498126</td>
-    </tr>
-    <tr>
-      <th>7</th>
-      <td>1.428571</td>
-      <td>2.040816</td>
-      <td>0.141746</td>
-      <td>6.122449</td>
-    </tr>
-    <tr>
-      <th>8</th>
-      <td>1.632653</td>
-      <td>2.665556</td>
-      <td>-0.061817</td>
-      <td>7.996668</td>
-    </tr>
-    <tr>
-      <th>9</th>
-      <td>1.836735</td>
-      <td>3.373594</td>
-      <td>-0.262815</td>
-      <td>10.120783</td>
-    </tr>
-    <tr>
-      <th>10</th>
-      <td>2.040816</td>
-      <td>4.164931</td>
-      <td>-0.452904</td>
-      <td>12.494794</td>
-    </tr>
-    <tr>
-      <th>11</th>
-      <td>2.244898</td>
-      <td>5.039567</td>
-      <td>-0.624196</td>
-      <td>15.118701</td>
-    </tr>
-    <tr>
-      <th>12</th>
-      <td>2.448980</td>
-      <td>5.997501</td>
-      <td>-0.769580</td>
-      <td>17.992503</td>
-    </tr>
-    <tr>
-      <th>13</th>
-      <td>2.653061</td>
-      <td>7.038734</td>
-      <td>-0.883023</td>
-      <td>21.116202</td>
-    </tr>
-    <tr>
-      <th>14</th>
-      <td>2.857143</td>
-      <td>8.163265</td>
-      <td>-0.959816</td>
-      <td>24.489796</td>
-    </tr>
-    <tr>
-      <th>15</th>
-      <td>3.061224</td>
-      <td>9.371095</td>
-      <td>-0.996772</td>
-      <td>28.113286</td>
-    </tr>
-    <tr>
-      <th>16</th>
-      <td>3.265306</td>
-      <td>10.662224</td>
-      <td>-0.992357</td>
-      <td>31.986672</td>
-    </tr>
-    <tr>
-      <th>17</th>
-      <td>3.469388</td>
-      <td>12.036651</td>
-      <td>-0.946755</td>
-      <td>36.109954</td>
-    </tr>
-    <tr>
-      <th>18</th>
-      <td>3.673469</td>
-      <td>13.494377</td>
-      <td>-0.861857</td>
-      <td>40.483132</td>
-    </tr>
-    <tr>
-      <th>19</th>
-      <td>3.877551</td>
-      <td>15.035402</td>
-      <td>-0.741188</td>
-      <td>45.106206</td>
-    </tr>
-    <tr>
-      <th>20</th>
-      <td>4.081633</td>
-      <td>16.659725</td>
-      <td>-0.589756</td>
-      <td>49.979175</td>
-    </tr>
-    <tr>
-      <th>21</th>
-      <td>4.285714</td>
-      <td>18.367347</td>
-      <td>-0.413846</td>
-      <td>55.102041</td>
-    </tr>
-    <tr>
-      <th>22</th>
-      <td>4.489796</td>
-      <td>20.158267</td>
-      <td>-0.220759</td>
-      <td>60.474802</td>
-    </tr>
-    <tr>
-      <th>23</th>
-      <td>4.693878</td>
-      <td>22.032486</td>
-      <td>-0.018510</td>
-      <td>66.097459</td>
-    </tr>
-    <tr>
-      <th>24</th>
-      <td>4.897959</td>
-      <td>23.990004</td>
-      <td>0.184507</td>
-      <td>71.970012</td>
-    </tr>
-    <tr>
-      <th>25</th>
-      <td>5.102041</td>
-      <td>26.030820</td>
-      <td>0.379866</td>
-      <td>78.092461</td>
-    </tr>
-    <tr>
-      <th>26</th>
-      <td>5.306122</td>
-      <td>28.154935</td>
-      <td>0.559459</td>
-      <td>84.464806</td>
-    </tr>
-    <tr>
-      <th>27</th>
-      <td>5.510204</td>
-      <td>30.362349</td>
-      <td>0.715832</td>
-      <td>91.087047</td>
-    </tr>
-    <tr>
-      <th>28</th>
-      <td>5.714286</td>
-      <td>32.653061</td>
-      <td>0.842494</td>
-      <td>97.959184</td>
-    </tr>
-    <tr>
-      <th>29</th>
-      <td>5.918367</td>
-      <td>35.027072</td>
-      <td>0.934189</td>
-      <td>105.081216</td>
-    </tr>
-    <tr>
-      <th>30</th>
-      <td>6.122449</td>
-      <td>37.484382</td>
-      <td>0.987110</td>
-      <td>112.453145</td>
-    </tr>
-    <tr>
-      <th>31</th>
-      <td>6.326531</td>
-      <td>40.024990</td>
-      <td>0.999061</td>
-      <td>120.074969</td>
-    </tr>
-    <tr>
-      <th>32</th>
-      <td>6.530612</td>
-      <td>42.648896</td>
-      <td>0.969546</td>
-      <td>127.946689</td>
-    </tr>
-    <tr>
-      <th>33</th>
-      <td>6.734694</td>
-      <td>45.356102</td>
-      <td>0.899790</td>
-      <td>136.068305</td>
-    </tr>
-    <tr>
-      <th>34</th>
-      <td>6.938776</td>
-      <td>48.146606</td>
-      <td>0.792688</td>
-      <td>144.439817</td>
-    </tr>
-    <tr>
-      <th>35</th>
-      <td>7.142857</td>
-      <td>51.020408</td>
-      <td>0.652686</td>
-      <td>153.061224</td>
-    </tr>
-    <tr>
-      <th>36</th>
-      <td>7.346939</td>
-      <td>53.977509</td>
-      <td>0.485594</td>
-      <td>161.932528</td>
-    </tr>
-    <tr>
-      <th>37</th>
-      <td>7.551020</td>
-      <td>57.017909</td>
-      <td>0.298348</td>
-      <td>171.053728</td>
-    </tr>
-    <tr>
-      <th>38</th>
-      <td>7.755102</td>
-      <td>60.141608</td>
-      <td>0.098719</td>
-      <td>180.424823</td>
-    </tr>
-    <tr>
-      <th>39</th>
-      <td>7.959184</td>
-      <td>63.348605</td>
-      <td>-0.105008</td>
-      <td>190.045814</td>
-    </tr>
-    <tr>
-      <th>40</th>
-      <td>8.163265</td>
-      <td>66.638900</td>
-      <td>-0.304376</td>
-      <td>199.916701</td>
-    </tr>
-    <tr>
-      <th>41</th>
-      <td>8.367347</td>
-      <td>70.012495</td>
-      <td>-0.491112</td>
-      <td>210.037484</td>
-    </tr>
-    <tr>
-      <th>42</th>
-      <td>8.571429</td>
-      <td>73.469388</td>
-      <td>-0.657463</td>
-      <td>220.408163</td>
-    </tr>
-    <tr>
-      <th>43</th>
-      <td>8.775510</td>
-      <td>77.009579</td>
-      <td>-0.796527</td>
-      <td>231.028738</td>
-    </tr>
-    <tr>
-      <th>44</th>
-      <td>8.979592</td>
-      <td>80.633070</td>
-      <td>-0.902531</td>
-      <td>241.899209</td>
-    </tr>
-    <tr>
-      <th>45</th>
-      <td>9.183673</td>
-      <td>84.339858</td>
-      <td>-0.971075</td>
-      <td>253.019575</td>
-    </tr>
-    <tr>
-      <th>46</th>
-      <td>9.387755</td>
-      <td>88.129946</td>
-      <td>-0.999315</td>
-      <td>264.389838</td>
-    </tr>
-    <tr>
-      <th>47</th>
-      <td>9.591837</td>
-      <td>92.003332</td>
-      <td>-0.986078</td>
-      <td>276.009996</td>
-    </tr>
-    <tr>
-      <th>48</th>
-      <td>9.795918</td>
-      <td>95.960017</td>
-      <td>-0.931914</td>
-      <td>287.880050</td>
-    </tr>
-    <tr>
-      <th>49</th>
-      <td>10.000000</td>
-      <td>100.000000</td>
-      <td>-0.839072</td>
-      <td>300.000000</td>
-    </tr>
-  </tbody>
-</table>
-</div></div></div>
-</div>
-<p>We can save this to file using built in methods to this <code class="docutils literal notranslate"><span class="pre">DataFrame</span></code> class. There’s a few options here, but let’s just show two <code class="docutils literal notranslate"><span class="pre">to_csv</span></code> which writes a human readable file, and <code class="docutils literal notranslate"><span class="pre">to_hdf</span></code> which writes an encoded file (but in a standard that is much more portable than numpy’s binary files):</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">pd_dataframe</span><span class="o">.</span><span class="n">to_hdf</span><span class="p">(</span><span class="s1">&#39;data_array_pandas.hdf&#39;</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">&#39;mydata&#39;</span><span class="p">)</span>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span># length (m), period (s)
+2.000000000000000111e-01,8.891209788407402614e-01
+4.000000000000000222e-01,1.255504379887601107e+00
+5.999999999999999778e-01,1.551408952933833074e+00
+8.000000000000000444e-01,1.798485038567204652e+00
+1.000000000000000000e+00,2.017427146035543739e+00
+1.199999999999999956e+00,2.198633009762688495e+00
 </pre></div>
 </div>
 </div>
 </div>
+<p>The header line starts with <code class="docutils literal notranslate"><span class="pre">#</span></code>, so <code class="docutils literal notranslate"><span class="pre">np.loadtxt</span></code> skips it. With <code class="docutils literal notranslate"><span class="pre">unpack=True</span></code>, <code class="docutils literal notranslate"><span class="pre">np.loadtxt</span></code> gives back the columns as separate arrays, instead of one 2D array:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">pd_dataframe</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s1">&#39;data_array_pandas.csv&#39;</span><span class="p">)</span>
-<span class="c1"># to_hdf can be used to store *multiple* DataFrames in a single file!</span>
-<span class="n">pd_dataframe</span><span class="o">.</span><span class="n">to_hdf</span><span class="p">(</span><span class="s1">&#39;data_array_pandas.hdf&#39;</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">&#39;mydata&#39;</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-<p>To read this back in we can use pandas’ <code class="docutils literal notranslate"><span class="pre">read_csv</span></code> and <code class="docutils literal notranslate"><span class="pre">read_hdf</span></code> functions:</p>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># NOTE: As to_csv adds an index column in the output file, we have to not use this as a data column when reading</span>
-<span class="c1"># the file back in. So we set index_col=0. See what happens when this argument is removed.</span>
-<span class="n">data_from_csv</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">&#39;data_array_pandas.csv&#39;</span><span class="p">,</span> <span class="n">index_col</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
-<span class="n">data_from_hdf</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_hdf</span><span class="p">(</span><span class="s1">&#39;data_array_pandas.hdf&#39;</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">&#39;mydata&#39;</span><span class="p">)</span>
-<span class="n">data_from_csv</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">lengths_in</span><span class="p">,</span> <span class="n">periods_in</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="s2">&quot;my_pendulum.csv&quot;</span><span class="p">,</span> <span class="n">delimiter</span><span class="o">=</span><span class="s2">&quot;,&quot;</span><span class="p">,</span> <span class="n">unpack</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">lengths_in</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">periods_in</span> <span class="o">-</span> <span class="n">periods</span><span class="p">)</span>  <span class="c1"># Did we get back exactly what we saved?</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>aa</th>
-      <th>x1</th>
-      <th>y1</th>
-      <th>z1</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>0.000000</td>
-      <td>0.000000</td>
-      <td>1.000000</td>
-      <td>0.000000</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td>0.204082</td>
-      <td>0.041649</td>
-      <td>0.979248</td>
-      <td>0.124948</td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td>0.408163</td>
-      <td>0.166597</td>
-      <td>0.917851</td>
-      <td>0.499792</td>
-    </tr>
-    <tr>
-      <th>3</th>
-      <td>0.612245</td>
-      <td>0.374844</td>
-      <td>0.818360</td>
-      <td>1.124531</td>
-    </tr>
-    <tr>
-      <th>4</th>
-      <td>0.816327</td>
-      <td>0.666389</td>
-      <td>0.684902</td>
-      <td>1.999167</td>
-    </tr>
-    <tr>
-      <th>5</th>
-      <td>1.020408</td>
-      <td>1.041233</td>
-      <td>0.523018</td>
-      <td>3.123698</td>
-    </tr>
-    <tr>
-      <th>6</th>
-      <td>1.224490</td>
-      <td>1.499375</td>
-      <td>0.339426</td>
-      <td>4.498126</td>
-    </tr>
-    <tr>
-      <th>7</th>
-      <td>1.428571</td>
-      <td>2.040816</td>
-      <td>0.141746</td>
-      <td>6.122449</td>
-    </tr>
-    <tr>
-      <th>8</th>
-      <td>1.632653</td>
-      <td>2.665556</td>
-      <td>-0.061817</td>
-      <td>7.996668</td>
-    </tr>
-    <tr>
-      <th>9</th>
-      <td>1.836735</td>
-      <td>3.373594</td>
-      <td>-0.262815</td>
-      <td>10.120783</td>
-    </tr>
-    <tr>
-      <th>10</th>
-      <td>2.040816</td>
-      <td>4.164931</td>
-      <td>-0.452904</td>
-      <td>12.494794</td>
-    </tr>
-    <tr>
-      <th>11</th>
-      <td>2.244898</td>
-      <td>5.039567</td>
-      <td>-0.624196</td>
-      <td>15.118701</td>
-    </tr>
-    <tr>
-      <th>12</th>
-      <td>2.448980</td>
-      <td>5.997501</td>
-      <td>-0.769580</td>
-      <td>17.992503</td>
-    </tr>
-    <tr>
-      <th>13</th>
-      <td>2.653061</td>
-      <td>7.038734</td>
-      <td>-0.883023</td>
-      <td>21.116202</td>
-    </tr>
-    <tr>
-      <th>14</th>
-      <td>2.857143</td>
-      <td>8.163265</td>
-      <td>-0.959816</td>
-      <td>24.489796</td>
-    </tr>
-    <tr>
-      <th>15</th>
-      <td>3.061224</td>
-      <td>9.371095</td>
-      <td>-0.996772</td>
-      <td>28.113286</td>
-    </tr>
-    <tr>
-      <th>16</th>
-      <td>3.265306</td>
-      <td>10.662224</td>
-      <td>-0.992357</td>
-      <td>31.986672</td>
-    </tr>
-    <tr>
-      <th>17</th>
-      <td>3.469388</td>
-      <td>12.036651</td>
-      <td>-0.946755</td>
-      <td>36.109954</td>
-    </tr>
-    <tr>
-      <th>18</th>
-      <td>3.673469</td>
-      <td>13.494377</td>
-      <td>-0.861857</td>
-      <td>40.483132</td>
-    </tr>
-    <tr>
-      <th>19</th>
-      <td>3.877551</td>
-      <td>15.035402</td>
-      <td>-0.741188</td>
-      <td>45.106206</td>
-    </tr>
-    <tr>
-      <th>20</th>
-      <td>4.081633</td>
-      <td>16.659725</td>
-      <td>-0.589756</td>
-      <td>49.979175</td>
-    </tr>
-    <tr>
-      <th>21</th>
-      <td>4.285714</td>
-      <td>18.367347</td>
-      <td>-0.413846</td>
-      <td>55.102041</td>
-    </tr>
-    <tr>
-      <th>22</th>
-      <td>4.489796</td>
-      <td>20.158267</td>
-      <td>-0.220759</td>
-      <td>60.474802</td>
-    </tr>
-    <tr>
-      <th>23</th>
-      <td>4.693878</td>
-      <td>22.032486</td>
-      <td>-0.018510</td>
-      <td>66.097459</td>
-    </tr>
-    <tr>
-      <th>24</th>
-      <td>4.897959</td>
-      <td>23.990004</td>
-      <td>0.184507</td>
-      <td>71.970012</td>
-    </tr>
-    <tr>
-      <th>25</th>
-      <td>5.102041</td>
-      <td>26.030820</td>
-      <td>0.379866</td>
-      <td>78.092461</td>
-    </tr>
-    <tr>
-      <th>26</th>
-      <td>5.306122</td>
-      <td>28.154935</td>
-      <td>0.559459</td>
-      <td>84.464806</td>
-    </tr>
-    <tr>
-      <th>27</th>
-      <td>5.510204</td>
-      <td>30.362349</td>
-      <td>0.715832</td>
-      <td>91.087047</td>
-    </tr>
-    <tr>
-      <th>28</th>
-      <td>5.714286</td>
-      <td>32.653061</td>
-      <td>0.842494</td>
-      <td>97.959184</td>
-    </tr>
-    <tr>
-      <th>29</th>
-      <td>5.918367</td>
-      <td>35.027072</td>
-      <td>0.934189</td>
-      <td>105.081216</td>
-    </tr>
-    <tr>
-      <th>30</th>
-      <td>6.122449</td>
-      <td>37.484382</td>
-      <td>0.987110</td>
-      <td>112.453145</td>
-    </tr>
-    <tr>
-      <th>31</th>
-      <td>6.326531</td>
-      <td>40.024990</td>
-      <td>0.999061</td>
-      <td>120.074969</td>
-    </tr>
-    <tr>
-      <th>32</th>
-      <td>6.530612</td>
-      <td>42.648896</td>
-      <td>0.969546</td>
-      <td>127.946689</td>
-    </tr>
-    <tr>
-      <th>33</th>
-      <td>6.734694</td>
-      <td>45.356102</td>
-      <td>0.899790</td>
-      <td>136.068305</td>
-    </tr>
-    <tr>
-      <th>34</th>
-      <td>6.938776</td>
-      <td>48.146606</td>
-      <td>0.792688</td>
-      <td>144.439817</td>
-    </tr>
-    <tr>
-      <th>35</th>
-      <td>7.142857</td>
-      <td>51.020408</td>
-      <td>0.652686</td>
-      <td>153.061224</td>
-    </tr>
-    <tr>
-      <th>36</th>
-      <td>7.346939</td>
-      <td>53.977509</td>
-      <td>0.485594</td>
-      <td>161.932528</td>
-    </tr>
-    <tr>
-      <th>37</th>
-      <td>7.551020</td>
-      <td>57.017909</td>
-      <td>0.298348</td>
-      <td>171.053728</td>
-    </tr>
-    <tr>
-      <th>38</th>
-      <td>7.755102</td>
-      <td>60.141608</td>
-      <td>0.098719</td>
-      <td>180.424823</td>
-    </tr>
-    <tr>
-      <th>39</th>
-      <td>7.959184</td>
-      <td>63.348605</td>
-      <td>-0.105008</td>
-      <td>190.045814</td>
-    </tr>
-    <tr>
-      <th>40</th>
-      <td>8.163265</td>
-      <td>66.638900</td>
-      <td>-0.304376</td>
-      <td>199.916701</td>
-    </tr>
-    <tr>
-      <th>41</th>
-      <td>8.367347</td>
-      <td>70.012495</td>
-      <td>-0.491112</td>
-      <td>210.037484</td>
-    </tr>
-    <tr>
-      <th>42</th>
-      <td>8.571429</td>
-      <td>73.469388</td>
-      <td>-0.657463</td>
-      <td>220.408163</td>
-    </tr>
-    <tr>
-      <th>43</th>
-      <td>8.775510</td>
-      <td>77.009579</td>
-      <td>-0.796527</td>
-      <td>231.028738</td>
-    </tr>
-    <tr>
-      <th>44</th>
-      <td>8.979592</td>
-      <td>80.633070</td>
-      <td>-0.902531</td>
-      <td>241.899209</td>
-    </tr>
-    <tr>
-      <th>45</th>
-      <td>9.183673</td>
-      <td>84.339858</td>
-      <td>-0.971075</td>
-      <td>253.019575</td>
-    </tr>
-    <tr>
-      <th>46</th>
-      <td>9.387755</td>
-      <td>88.129946</td>
-      <td>-0.999315</td>
-      <td>264.389838</td>
-    </tr>
-    <tr>
-      <th>47</th>
-      <td>9.591837</td>
-      <td>92.003332</td>
-      <td>-0.986078</td>
-      <td>276.009996</td>
-    </tr>
-    <tr>
-      <th>48</th>
-      <td>9.795918</td>
-      <td>95.960017</td>
-      <td>-0.931914</td>
-      <td>287.880050</td>
-    </tr>
-    <tr>
-      <th>49</th>
-      <td>10.000000</td>
-      <td>100.000000</td>
-      <td>-0.839072</td>
-      <td>300.000000</td>
-    </tr>
-  </tbody>
-</table>
-</div></div></div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[0.2 0.4 0.6 0.8 1.  1.2]
+[0. 0. 0. 0. 0. 0.]
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Exercise 1.1.</strong> For a mass <span class="math notranslate nohighlight">\(m\)</span> on a spring of stiffness <span class="math notranslate nohighlight">\(k\)</span>, the period is <span class="math notranslate nohighlight">\(T = 2\pi\sqrt{m/k}\)</span>, so each measurement gives an estimate <span class="math notranslate nohighlight">\(k = 4\pi^2 m / T^2\)</span>.</p>
+<ol class="simple">
+<li><p>Calculate an array <code class="docutils literal notranslate"><span class="pre">k_estimates</span></code> from <code class="docutils literal notranslate"><span class="pre">masses</span></code> and <code class="docutils literal notranslate"><span class="pre">spring_periods</span></code>.</p></li>
+<li><p>Save the masses, periods and <code class="docutils literal notranslate"><span class="pre">k_estimates</span></code> as three columns of a text file called <code class="docutils literal notranslate"><span class="pre">my_spring.dat</span></code>, with a header saying what each column is (and its units). Separate the columns with spaces, which is the default.</p></li>
+<li><p>Read the file back into three arrays, <code class="docutils literal notranslate"><span class="pre">masses_in</span></code>, <code class="docutils literal notranslate"><span class="pre">periods_in</span></code> and <code class="docutils literal notranslate"><span class="pre">k_in</span></code>, and print the contents of the file.</p></li>
+</ol>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">k_estimates</span> <span class="o">=</span> <span class="mi">4</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">masses</span> <span class="o">/</span> <span class="n">spring_periods</span><span class="o">**</span><span class="mi">2</span>
+<span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="s2">&quot;my_spring.dat&quot;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">masses</span><span class="p">,</span> <span class="n">spring_periods</span><span class="p">,</span> <span class="n">k_estimates</span><span class="p">])</span><span class="o">.</span><span class="n">T</span><span class="p">,</span>
+           <span class="n">header</span><span class="o">=</span><span class="s2">&quot;mass (kg), period (s), k (N/m)&quot;</span><span class="p">)</span>
+<span class="n">masses_in</span><span class="p">,</span> <span class="n">periods_in</span><span class="p">,</span> <span class="n">k_in</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="s2">&quot;my_spring.dat&quot;</span><span class="p">,</span> <span class="n">unpack</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s2">&quot;my_spring.dat&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span># mass (kg), period (s), k (N/m)
+1.000000000000000056e-01 3.946202940291628214e-01 2.535133913595752020e+01
+2.000000000000000111e-01 5.580612767065367130e-01 2.535280147770279413e+01
+2.999999999999999889e-01 6.920321939991300741e-01 2.473024358211518958e+01
+4.000000000000000222e-01 8.029409764784809500e-01 2.449359228471575634e+01
+5.000000000000000000e-01 8.899404315108968566e-01 2.492343314351128924e+01
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">k_estimates</span><span class="p">,</span> <span class="mi">4</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">masses</span> <span class="o">/</span> <span class="n">spring_periods</span><span class="o">**</span><span class="mi">2</span><span class="p">),</span> <span class="s2">&quot;k_estimates should be 4 pi^2 m / T^2&quot;</span>
+<span class="k">assert</span> <span class="nb">open</span><span class="p">(</span><span class="s2">&quot;my_spring.dat&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">readline</span><span class="p">()</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;#&quot;</span><span class="p">),</span> <span class="s2">&quot;my_spring.dat should start with a header line&quot;</span>
+<span class="k">assert</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">masses_in</span><span class="p">,</span> <span class="n">masses</span><span class="p">)</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">periods_in</span><span class="p">,</span> <span class="n">spring_periods</span><span class="p">)</span> <span class="ow">and</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">k_in</span><span class="p">,</span> <span class="n">k_estimates</span><span class="p">),</span> \
+    <span class="s2">&quot;Reading my_spring.dat should give back masses, spring_periods and k_estimates&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good! Mean k =&quot;</span><span class="p">,</span> <span class="n">k_in</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="s2">&quot;N/m&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good! Mean k = 24.97028192480051 N/m
+</pre></div>
+</div>
+</div>
 </div>
 </section>
-<section id="id1">
-<h2>EXERCISE<a class="headerlink" href="#id1" title="Permalink to this headline">#</a></h2>
-<p>Let’s repeat the exercise above but now use pandas to read/write the arrays: Write a function to do the following:</p>
-<ul class="simple">
-<li><p>Create an array containing 1000 numbers uniformly distributed between 0 and <span class="math notranslate nohighlight">\(\pi\)</span>. Both 0 and <span class="math notranslate nohighlight">\(\pi\)</span> should be in the array as the 1st and 1000th entries.</p></li>
-<li><p>Create a second array storing <span class="math notranslate nohighlight">\(\sin(x)\)</span></p></li>
-<li><p>Create a third array storing <span class="math notranslate nohighlight">\(\cos^2(x) +1\)</span></p></li>
-<li><p>Create a fourth array storing <span class="math notranslate nohighlight">\(\mathrm{cosech}(x)\)</span></p></li>
-</ul>
-<p>Then write these 4 arrays to a file, read them back in, and check that you can recover the original arrays. Use the different pandas options illustrated above.</p>
+<section id="several-arrays-in-one-file-core">
+<h2>2. Several arrays in one file (Core)<a class="headerlink" href="#several-arrays-in-one-file-core" title="Permalink to this headline">#</a></h2>
+<p>A text file is great for a table, but awkward when the arrays have different lengths. <code class="docutils literal notranslate"><span class="pre">np.savez</span></code> saves several arrays, each with a name, into one <code class="docutils literal notranslate"><span class="pre">.npz</span></code> file. It is also faster and more compact than text. The catch is that the file isn’t human-readable: you need numpy to read it.</p>
+<p>Say that for the 1 m pendulum we also recorded its angle 100 times a second for 10 seconds:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">arr1</span><span class="p">,</span> <span class="n">arr2</span><span class="p">,</span> <span class="n">arr3</span><span class="p">,</span> <span class="n">arr4</span> <span class="o">=</span> <span class="n">trig_save</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">times</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">)</span>
+<span class="n">angles</span> <span class="o">=</span> <span class="mf">0.1</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">cos</span><span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span> <span class="o">*</span> <span class="n">times</span> <span class="o">/</span> <span class="n">periods</span><span class="p">[</span><span class="mi">4</span><span class="p">])</span>
 
-<span class="n">data_dict</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s1">&#39;arr1&#39;</span><span class="p">:</span> <span class="n">arr1</span><span class="p">,</span>
-    <span class="s1">&#39;arr2&#39;</span><span class="p">:</span> <span class="n">arr2</span><span class="p">,</span>
-    <span class="s1">&#39;arr3&#39;</span><span class="p">:</span> <span class="n">arr3</span><span class="p">,</span>
-    <span class="s1">&#39;arr4&#39;</span><span class="p">:</span> <span class="n">arr4</span><span class="p">,</span>
-<span class="p">}</span>
+<span class="n">np</span><span class="o">.</span><span class="n">savez</span><span class="p">(</span><span class="s2">&quot;my_pendulum_run.npz&quot;</span><span class="p">,</span> <span class="n">lengths</span><span class="o">=</span><span class="n">lengths</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="n">periods</span><span class="p">,</span> <span class="n">times</span><span class="o">=</span><span class="n">times</span><span class="p">,</span> <span class="n">angles</span><span class="o">=</span><span class="n">angles</span><span class="p">)</span>
 
-<span class="n">pd_dataframe</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">data_dict</span><span class="p">)</span>
-<span class="n">pd_dataframe</span><span class="o">.</span><span class="n">to_hdf</span><span class="p">(</span><span class="s1">&#39;data_array_pandas_exercise.hdf&#39;</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">&#39;data&#39;</span><span class="p">)</span>
-
-<span class="n">data_from_hdf</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_hdf</span><span class="p">(</span><span class="s1">&#39;data_array_pandas_exercise.hdf&#39;</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s1">&#39;data&#39;</span><span class="p">)</span>
-
-<span class="nb">print</span><span class="p">((</span><span class="n">data_from_hdf</span><span class="p">[</span><span class="s1">&#39;arr1&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">arr1</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">data_from_hdf</span><span class="p">[</span><span class="s1">&#39;arr2&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">arr2</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">data_from_hdf</span><span class="p">[</span><span class="s1">&#39;arr3&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">arr3</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">((</span><span class="n">data_from_hdf</span><span class="p">[</span><span class="s1">&#39;arr4&#39;</span><span class="p">]</span> <span class="o">==</span> <span class="n">arr4</span><span class="p">)</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
+<span class="n">run</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">&quot;my_pendulum_run.npz&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">run</span><span class="o">.</span><span class="n">files</span><span class="p">)</span>          <span class="c1"># The names of the arrays in the file</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">run</span><span class="p">[</span><span class="s2">&quot;angles&quot;</span><span class="p">][:</span><span class="mi">5</span><span class="p">])</span>  <span class="c1"># Get one array by its name, like a dictionary</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>True
-True
-True
-True
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;lengths&#39;, &#39;periods&#39;, &#39;times&#39;, &#39;angles&#39;]
+[0.1        0.0999515  0.09980607 0.09956383 0.09922502]
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Exercise 2.1.</strong> Save <code class="docutils literal notranslate"><span class="pre">masses</span></code>, <code class="docutils literal notranslate"><span class="pre">spring_periods</span></code> and <code class="docutils literal notranslate"><span class="pre">k_estimates</span></code>, with those names, <em>and</em> a long array <code class="docutils literal notranslate"><span class="pre">noise</span></code> of 10,000 random numbers (from <code class="docutils literal notranslate"><span class="pre">rng.normal</span></code>), into one file called <code class="docutils literal notranslate"><span class="pre">my_spring_run.npz</span></code>. Load it back into a variable called <code class="docutils literal notranslate"><span class="pre">spring_run</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">noise</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="mi">10000</span><span class="p">)</span>
+<span class="n">np</span><span class="o">.</span><span class="n">savez</span><span class="p">(</span><span class="s2">&quot;my_spring_run.npz&quot;</span><span class="p">,</span> <span class="n">masses</span><span class="o">=</span><span class="n">masses</span><span class="p">,</span> <span class="n">spring_periods</span><span class="o">=</span><span class="n">spring_periods</span><span class="p">,</span>
+         <span class="n">k_estimates</span><span class="o">=</span><span class="n">k_estimates</span><span class="p">,</span> <span class="n">noise</span><span class="o">=</span><span class="n">noise</span><span class="p">)</span>
+<span class="n">spring_run</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">&quot;my_spring_run.npz&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">spring_run</span><span class="o">.</span><span class="n">files</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;masses&#39;, &#39;spring_periods&#39;, &#39;k_estimates&#39;, &#39;noise&#39;]
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">spring_run</span><span class="o">.</span><span class="n">files</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;k_estimates&quot;</span><span class="p">,</span> <span class="s2">&quot;masses&quot;</span><span class="p">,</span> <span class="s2">&quot;noise&quot;</span><span class="p">,</span> <span class="s2">&quot;spring_periods&quot;</span><span class="p">],</span> <span class="sa">f</span><span class="s2">&quot;The file contains </span><span class="si">{</span><span class="n">spring_run</span><span class="o">.</span><span class="n">files</span><span class="si">}</span><span class="s2">&quot;</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">spring_run</span><span class="p">[</span><span class="s2">&quot;noise&quot;</span><span class="p">])</span> <span class="o">==</span> <span class="mi">10000</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">spring_run</span><span class="p">[</span><span class="s2">&quot;masses&quot;</span><span class="p">])</span> <span class="o">==</span> <span class="mi">5</span><span class="p">,</span> <span class="s2">&quot;noise should have 10000 values, masses 5&quot;</span>
+<span class="k">assert</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">spring_run</span><span class="p">[</span><span class="s2">&quot;k_estimates&quot;</span><span class="p">],</span> <span class="n">k_estimates</span><span class="p">),</span> <span class="s2">&quot;k_estimates didn&#39;t come back the same&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="tables-with-pandas-core">
+<h2>3. Tables with pandas (Core)<a class="headerlink" href="#tables-with-pandas-core" title="Permalink to this headline">#</a></h2>
+<p>pandas is very good for tables of data, with a name for each column. A <code class="docutils literal notranslate"><span class="pre">DataFrame</span></code> can be made from a dictionary, whose keys become the column names. Columns can be used like numpy arrays, so we can make new columns from old ones:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">pendulum_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">&quot;length (m)&quot;</span><span class="p">:</span> <span class="n">lengths</span><span class="p">,</span> <span class="s2">&quot;period (s)&quot;</span><span class="p">:</span> <span class="n">periods</span><span class="p">})</span>
+<span class="n">pendulum_df</span><span class="p">[</span><span class="s2">&quot;g (m/s^2)&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">4</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">pendulum_df</span><span class="p">[</span><span class="s2">&quot;length (m)&quot;</span><span class="p">]</span> <span class="o">/</span> <span class="n">pendulum_df</span><span class="p">[</span><span class="s2">&quot;period (s)&quot;</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span>
+
+<span class="c1"># Don&#39;t use print here: Jupyter shows a DataFrame as a nice table if it&#39;s the last thing in a cell</span>
+<span class="n">pendulum_df</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>length (m)</th>
+      <th>period (s)</th>
+      <th>g (m/s^2)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>0.2</td>
+      <td>0.889121</td>
+      <td>9.987758</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>0.4</td>
+      <td>1.255504</td>
+      <td>10.018052</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>0.6</td>
+      <td>1.551409</td>
+      <td>9.841434</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>0.8</td>
+      <td>1.798485</td>
+      <td>9.764186</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>1.0</td>
+      <td>2.017427</td>
+      <td>9.699828</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>1.2</td>
+      <td>2.198633</td>
+      <td>9.800213</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">to_csv</span></code> writes a DataFrame to a text file, with the column names as the first line, and <code class="docutils literal notranslate"><span class="pre">pd.read_csv</span></code> reads it back. By default, <code class="docutils literal notranslate"><span class="pre">to_csv</span></code> also writes the row numbers (the <em>index</em>) as an extra first column. Either don’t write it (<code class="docutils literal notranslate"><span class="pre">index=False</span></code>), or tell <code class="docutils literal notranslate"><span class="pre">read_csv</span></code> that the first column is the index (<code class="docutils literal notranslate"><span class="pre">index_col=0</span></code>). Try removing <code class="docutils literal notranslate"><span class="pre">index=False</span></code> below to see what happens.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">pendulum_df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s2">&quot;my_pendulum_table.csv&quot;</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s2">&quot;my_pendulum_table.csv&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
+
+<span class="n">pendulum_from_file</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">&quot;my_pendulum_table.csv&quot;</span><span class="p">)</span>
+<span class="n">pendulum_from_file</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>length (m),period (s),g (m/s^2)
+0.2,0.8891209788407403,9.987758144009025
+0.4,1.255504379887601,10.018051589521338
+0.6,1.551408952933833,9.841434364479543
+0.8,1.7984850385672047,9.76418647870319
+1.0,2.0174271460355437,9.699827616150639
+1.2,2.1986330097626885,9.800212543258276
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>length (m)</th>
+      <th>period (s)</th>
+      <th>g (m/s^2)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>0.2</td>
+      <td>0.889121</td>
+      <td>9.987758</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>0.4</td>
+      <td>1.255504</td>
+      <td>10.018052</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>0.6</td>
+      <td>1.551409</td>
+      <td>9.841434</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>0.8</td>
+      <td>1.798485</td>
+      <td>9.764186</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>1.0</td>
+      <td>2.017427</td>
+      <td>9.699828</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>1.2</td>
+      <td>2.198633</td>
+      <td>9.800213</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<p><strong>Exercise 3.1.</strong> Make a DataFrame called <code class="docutils literal notranslate"><span class="pre">spring_df</span></code> with columns <code class="docutils literal notranslate"><span class="pre">&quot;mass</span> <span class="pre">(kg)&quot;</span></code> and <code class="docutils literal notranslate"><span class="pre">&quot;period</span> <span class="pre">(s)&quot;</span></code>, from <code class="docutils literal notranslate"><span class="pre">masses</span></code> and <code class="docutils literal notranslate"><span class="pre">spring_periods</span></code>. Add a column <code class="docutils literal notranslate"><span class="pre">&quot;k</span> <span class="pre">(N/m)&quot;</span></code>, calculated from the other two columns. Save it to <code class="docutils literal notranslate"><span class="pre">my_spring_table.csv</span></code> without the index, and read it back into <code class="docutils literal notranslate"><span class="pre">spring_from_file</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">spring_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">&quot;mass (kg)&quot;</span><span class="p">:</span> <span class="n">masses</span><span class="p">,</span> <span class="s2">&quot;period (s)&quot;</span><span class="p">:</span> <span class="n">spring_periods</span><span class="p">})</span>
+<span class="n">spring_df</span><span class="p">[</span><span class="s2">&quot;k (N/m)&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">4</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="o">**</span><span class="mi">2</span> <span class="o">*</span> <span class="n">spring_df</span><span class="p">[</span><span class="s2">&quot;mass (kg)&quot;</span><span class="p">]</span> <span class="o">/</span> <span class="n">spring_df</span><span class="p">[</span><span class="s2">&quot;period (s)&quot;</span><span class="p">]</span><span class="o">**</span><span class="mi">2</span>
+<span class="n">spring_df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s2">&quot;my_spring_table.csv&quot;</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="n">spring_from_file</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">&quot;my_spring_table.csv&quot;</span><span class="p">)</span>
+<span class="n">spring_from_file</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>mass (kg)</th>
+      <th>period (s)</th>
+      <th>k (N/m)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>0.1</td>
+      <td>0.394620</td>
+      <td>25.351339</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>0.2</td>
+      <td>0.558061</td>
+      <td>25.352801</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>0.3</td>
+      <td>0.692032</td>
+      <td>24.730244</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>0.4</td>
+      <td>0.802941</td>
+      <td>24.493592</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>0.5</td>
+      <td>0.889940</td>
+      <td>24.923433</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="nb">list</span><span class="p">(</span><span class="n">spring_from_file</span><span class="o">.</span><span class="n">columns</span><span class="p">)</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;mass (kg)&quot;</span><span class="p">,</span> <span class="s2">&quot;period (s)&quot;</span><span class="p">,</span> <span class="s2">&quot;k (N/m)&quot;</span><span class="p">],</span> \
+    <span class="sa">f</span><span class="s2">&quot;The columns are </span><span class="si">{</span><span class="nb">list</span><span class="p">(</span><span class="n">spring_from_file</span><span class="o">.</span><span class="n">columns</span><span class="p">)</span><span class="si">}</span><span class="s2">. Did you save without the index?&quot;</span>
+<span class="k">assert</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">spring_from_file</span><span class="p">[</span><span class="s2">&quot;k (N/m)&quot;</span><span class="p">],</span> <span class="n">k_estimates</span><span class="p">),</span> <span class="s2">&quot;The k column doesn&#39;t match 4 pi^2 m / T^2&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="several-tables-in-one-file-further">
+<h2>4. Several tables in one file (Further)<a class="headerlink" href="#several-tables-in-one-file-further" title="Permalink to this headline">#</a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">to_hdf</span></code> writes a DataFrame to an HDF5 file. HDF5 is a standard binary format, used widely in physics (the LIGO gravitational-wave data, for example, is distributed in it). Unlike numpy’s <code class="docutils literal notranslate"><span class="pre">.npz</span></code>, it can be read by almost any language. One file can hold several tables, each stored under its own <code class="docutils literal notranslate"><span class="pre">key</span></code>, and <code class="docutils literal notranslate"><span class="pre">pd.read_hdf</span></code> reads them back by key. You’ll use <code class="docutils literal notranslate"><span class="pre">read_hdf</span></code> in the next notebook.</p>
+<p><strong>Exercise 4.1.</strong> Save <code class="docutils literal notranslate"><span class="pre">pendulum_df</span></code> and <code class="docutils literal notranslate"><span class="pre">spring_df</span></code> into <em>one</em> file, <code class="docutils literal notranslate"><span class="pre">my_lab_book.hdf</span></code>, under the keys <code class="docutils literal notranslate"><span class="pre">&quot;pendulum&quot;</span></code> and <code class="docutils literal notranslate"><span class="pre">&quot;spring&quot;</span></code>. Then read the spring table back into <code class="docutils literal notranslate"><span class="pre">spring_from_hdf</span></code>.</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">pendulum_df</span><span class="o">.</span><span class="n">to_hdf</span><span class="p">(</span><span class="s2">&quot;my_lab_book.hdf&quot;</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s2">&quot;pendulum&quot;</span><span class="p">)</span>
+<span class="n">spring_df</span><span class="o">.</span><span class="n">to_hdf</span><span class="p">(</span><span class="s2">&quot;my_lab_book.hdf&quot;</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s2">&quot;spring&quot;</span><span class="p">)</span>
+<span class="n">spring_from_hdf</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_hdf</span><span class="p">(</span><span class="s2">&quot;my_lab_book.hdf&quot;</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s2">&quot;spring&quot;</span><span class="p">)</span>
+<span class="n">spring_from_hdf</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>mass (kg)</th>
+      <th>period (s)</th>
+      <th>k (N/m)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>0.1</td>
+      <td>0.394620</td>
+      <td>25.351339</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>0.2</td>
+      <td>0.558061</td>
+      <td>25.352801</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>0.3</td>
+      <td>0.692032</td>
+      <td>24.730244</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>0.4</td>
+      <td>0.802941</td>
+      <td>24.493592</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>0.5</td>
+      <td>0.889940</td>
+      <td>24.923433</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_hdf</span><span class="p">(</span><span class="s2">&quot;my_lab_book.hdf&quot;</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s2">&quot;pendulum&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">shape</span> <span class="o">==</span> <span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">&quot;The pendulum table should be in my_lab_book.hdf, under the key &#39;pendulum&#39;&quot;</span>
+<span class="k">assert</span> <span class="n">spring_from_hdf</span><span class="o">.</span><span class="n">equals</span><span class="p">(</span><span class="n">spring_df</span><span class="p">),</span> <span class="s2">&quot;spring_from_hdf should be exactly the same as spring_df&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good!
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="which-format-challenge">
+<h2>5. Which format? (Challenge)<a class="headerlink" href="#which-format-challenge" title="Permalink to this headline">#</a></h2>
+<p>Make an array of 100,000 random numbers. Save it in as many ways as you can: <code class="docutils literal notranslate"><span class="pre">np.savetxt</span></code> (default format), <code class="docutils literal notranslate"><span class="pre">np.savetxt</span></code> with <code class="docutils literal notranslate"><span class="pre">fmt=&quot;%.3f&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">np.savez</span></code>, and pandas <code class="docutils literal notranslate"><span class="pre">to_csv</span></code> and <code class="docutils literal notranslate"><span class="pre">to_hdf</span></code>. For each one, measure:</p>
+<ul class="simple">
+<li><p>the size of the file (<code class="docutils literal notranslate"><span class="pre">os.path.getsize(filename)</span></code> gives it in bytes);</p></li>
+<li><p>how long it takes to save and load (use <code class="docutils literal notranslate"><span class="pre">time.perf_counter()</span></code> before and after);</p></li>
+<li><p>the biggest difference between what you saved and what you read back.</p></li>
+</ul>
+<p>Which format would you choose for a quick table to look at? For a large simulation output? Which one loses information, and why? (Delete the files afterwards with <code class="docutils literal notranslate"><span class="pre">os.remove</span></code>: some of them are big.)</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">os</span>
+<span class="kn">import</span> <span class="nn">time</span>
+
+<span class="n">big</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="mi">100000</span><span class="p">)</span>
+
+
+<span class="k">def</span> <span class="nf">savetxt_default</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">big</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+
+
+<span class="k">def</span> <span class="nf">savetxt_3dp</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">savetxt</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">big</span><span class="p">,</span> <span class="n">fmt</span><span class="o">=</span><span class="s2">&quot;</span><span class="si">%.3f</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">loadtxt</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+
+
+<span class="k">def</span> <span class="nf">savez</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
+    <span class="n">np</span><span class="o">.</span><span class="n">savez</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">big</span><span class="o">=</span><span class="n">big</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">name</span><span class="p">)[</span><span class="s2">&quot;big&quot;</span><span class="p">]</span>
+
+
+<span class="k">def</span> <span class="nf">pandas_csv</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
+    <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">&quot;big&quot;</span><span class="p">:</span> <span class="n">big</span><span class="p">})</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">name</span><span class="p">)[</span><span class="s2">&quot;big&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+
+
+<span class="k">def</span> <span class="nf">pandas_hdf</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
+    <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">&quot;big&quot;</span><span class="p">:</span> <span class="n">big</span><span class="p">})</span><span class="o">.</span><span class="n">to_hdf</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s2">&quot;big&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_hdf</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="s2">&quot;big&quot;</span><span class="p">)[</span><span class="s2">&quot;big&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+
+
+<span class="n">methods</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">&quot;savetxt&quot;</span><span class="p">,</span> <span class="n">savetxt_default</span><span class="p">,</span> <span class="s2">&quot;my_big.dat&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;savetxt </span><span class="si">%.3f</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">savetxt_3dp</span><span class="p">,</span> <span class="s2">&quot;my_big3.dat&quot;</span><span class="p">),</span>
+           <span class="p">(</span><span class="s2">&quot;savez&quot;</span><span class="p">,</span> <span class="n">savez</span><span class="p">,</span> <span class="s2">&quot;my_big.npz&quot;</span><span class="p">),</span> <span class="p">(</span><span class="s2">&quot;pandas csv&quot;</span><span class="p">,</span> <span class="n">pandas_csv</span><span class="p">,</span> <span class="s2">&quot;my_big.csv&quot;</span><span class="p">),</span>
+           <span class="p">(</span><span class="s2">&quot;pandas hdf&quot;</span><span class="p">,</span> <span class="n">pandas_hdf</span><span class="p">,</span> <span class="s2">&quot;my_big.hdf&quot;</span><span class="p">)]</span>
+<span class="k">for</span> <span class="n">label</span><span class="p">,</span> <span class="n">method</span><span class="p">,</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">methods</span><span class="p">:</span>
+    <span class="n">start</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span>
+    <span class="n">back</span> <span class="o">=</span> <span class="n">method</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+    <span class="n">elapsed</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">perf_counter</span><span class="p">()</span> <span class="o">-</span> <span class="n">start</span>
+    <span class="n">size</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">getsize</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">label</span><span class="si">:</span><span class="s2">13</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">size</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mf">1e6</span><span class="si">:</span><span class="s2">6.2f</span><span class="si">}</span><span class="s2"> MB  </span><span class="si">{</span><span class="n">elapsed</span><span class="si">:</span><span class="s2">6.3f</span><span class="si">}</span><span class="s2"> s  max error </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">back</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">big</span><span class="p">)</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="si">:</span><span class="s2">.1e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="n">os</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+<span class="c1"># The binary formats are fastest and exact. npz uses 8 bytes per number (0.8 MB); the pandas hdf</span>
+<span class="c1"># file is twice that because it also stores the index (the row numbers).</span>
+<span class="c1"># Default savetxt writes 25 characters per number (2.5 MB), keeps full precision, and is slowest.</span>
+<span class="c1"># fmt=&quot;%.3f&quot; gives the smallest file, but throws away everything after the 3rd decimal place</span>
+<span class="c1"># (errors up to 5e-4).</span>
+<span class="c1"># pandas csv writes fewer digits, but read_csv&#39;s fast number parser can be out in the last digit</span>
+<span class="c1"># (about 1e-16); pd.read_csv(..., float_precision=&quot;round_trip&quot;) avoids that.</span>
+<span class="c1"># A quick table to look at: text/csv. Large outputs: npz or hdf (hdf if other programs need them).</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>savetxt         2.55 MB   0.088 s  max error 0.0e+00
+savetxt %.3f    0.65 MB   0.052 s  max error 5.0e-04
+savez           0.80 MB   0.007 s  max error 0.0e+00
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>pandas csv      1.96 MB   0.065 s  max error 4.4e-16
+pandas hdf      1.61 MB   0.009 s  max error 0.0e+00
 </pre></div>
 </div>
 </div>
@@ -2664,13 +2172,13 @@ True
         <i class="fas fa-angle-left"></i>
         <div class="prev-next-info">
             <p class="prev-next-subtitle">previous</p>
-            <p class="prev-next-title">Saving data in numpy/pandas - a recap</p>
+            <p class="prev-next-title">Saving and loading data with numpy and pandas</p>
         </div>
     </a>
     <a class='right-next' id="next-link" href="CompPhys_Lect02a_06_Summary.html" title="next page">
     <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Final exercise and summary</p>
+        <p class="prev-next-title">Final exercise: heating a box of gas</p>
     </div>
     <i class="fas fa-angle-right"></i>
     </a>

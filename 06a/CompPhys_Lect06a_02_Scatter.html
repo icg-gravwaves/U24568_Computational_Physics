@@ -6,7 +6,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
 
-    <title>Advanced Plotting: Scatter plots &#8212; Computational Physics U24568</title>
+    <title>Advanced plotting: scatter plots &#8212; Computational Physics U24568</title>
     
   <!-- Loaded before other Sphinx assets -->
   <link href="../_static/styles/theme.css?digest=1999514e3f237ded88cf" rel="stylesheet">
@@ -50,12 +50,14 @@ const thebe_selector_input = "pre"
 const thebe_selector_output = ".output, .cell_output"
 </script>
     <script async="async" src="../_static/sphinx-thebe.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
+    <script src="https://unpkg.com/@jupyter-widgets/html-manager@^0.20.1/dist/embed-amd.js"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="SOLUTIONS - Advanced Plotting: Scatter plots" href="CompPhys_Lect06a_02_Scatter_SOLUTIONS.html" />
-    <link rel="prev" title="SOLUTIONS - Plotting: Review" href="CompPhys_Lect06a_01_Review_SOLUTIONS.html" />
+    <link rel="next" title="SOLUTIONS: Advanced plotting: scatter plots" href="CompPhys_Lect06a_02_Scatter_SOLUTIONS.html" />
+    <link rel="prev" title="SOLUTIONS: Plotting: review" href="CompPhys_Lect06a_01_Review_SOLUTIONS.html" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="docsearch:language" content="None">
     
@@ -138,12 +140,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals.html">
-     Loops, Lists and Conditionals
+     Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_03_Loops_Conditionals_SOLUTIONS.html">
-     Loops, Lists and Conditionals - SOLUTIONS
+     SOLUTIONS: Lists, loops and conditionals (recap)
     </a>
    </li>
    <li class="toctree-l2">
@@ -153,27 +155,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_04_Functions_SOLUTIONS.html">
-     Writing functions - SOLUTIONS
+     SOLUTIONS: Writing functions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy.html">
-     Numpy
+     NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_05_Numpy_SOLUTIONS.html">
-     Numpy - SOLUTIONS
+     SOLUTIONS: NumPy arrays (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting.html">
-     Plotting
+     Plotting (recap)
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01a/CompPhys_Lect01a_06_Plotting_SOLUTIONS.html">
-     Plotting - SOLUTIONS
+     SOLUTIONS: Plotting (recap)
     </a>
    </li>
   </ul>
@@ -200,32 +202,32 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B.html">
-     Problem B
+     Problem B: the median
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_03_Problem_B_SOLUTIONS.html">
-     Problem B - Solutions
+     SOLUTIONS: Problem B: the median
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C.html">
-     Problem C
+     Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_04_Problem_C_SOLUTIONS.html">
-     Problem C - Solutions
+     SOLUTIONS: Problem C: anagrams
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D.html">
-     Problem D - Challenging
+     Problem D: the largest product in a grid
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../01b/CompPhys_Lect01b_05_Problem_D_SOLUTIONS.html">
-     Problem D - SOLUTIONS
+     SOLUTIONS: Problem D: the largest product in a grid
     </a>
    </li>
   </ul>
@@ -242,12 +244,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review.html">
-     Review
+     Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_01_Review_SOLUTION.html">
-     Review - SOLVED
+     SOLUTIONS: Review: slicing a sensor map
     </a>
    </li>
    <li class="toctree-l2">
@@ -257,47 +259,47 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_02_BooleanIndexing_SOLUTION.html">
-     Boolean indexing - SOLVED
+     SOLUTIONS: Boolean indexing
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods.html">
-     Methods of numpy arrays.
+     Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_03_NumpyMethods_SOLUTION.html">
-     Methods of numpy arrays - SOLVED
+     SOLUTIONS: Methods of numpy arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices.html">
-     Matrices in numpy
+     Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_04_NumpyMatrices_SOLUTION.html">
-     Matrices in numpy - SOLVED
+     SOLUTIONS: Matrices and multi-dimensional arrays
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO.html">
-     Saving data in numpy/pandas - a recap
+     Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_05_NumpyPandasIO_SOLUTION.html">
-     Saving data in numpy/pandas - a recap - SOLVED
+     SOLUTIONS: Saving and loading data with numpy and pandas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary.html">
-     Final exercise and summary
+     Final exercise: heating a box of gas
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02a/CompPhys_Lect02a_06_Summary_SOLUTION.html">
-     Final exercise and summary - SOLVED
+     SOLUTIONS: Final exercise: heating a box of gas
     </a>
    </li>
   </ul>
@@ -314,32 +316,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions.html">
-     Statistical distributions and python
+     Statistical distributions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_01_Distributions_SOLUTIONS.html">
-     Statistical distributions and python - SOLVED
+     SOLUTIONS: Statistical distributions
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics.html">
-     Acronyms and more exploration
+     More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_02_MoreStatistics_SOLUTIONS.html">
-     Acronyms and more exploration - SOLVED
+     SOLUTIONS: More statistics: PDFs, CDFs and large numbers
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge.html">
-     Data challenge…
+     Data challenge: which distribution?
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../02b/CompPhys_Lect02b_03_Challenge_SOLUTIONS.html">
-     Data challenge - SOLVED
+     SOLUTIONS: Data challenge: which distribution?
     </a>
    </li>
   </ul>
@@ -361,7 +363,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_01_GeneratingData_SOLUTIONS.html">
-     SOLUTIONS - Generating mock data by drawing from distributions
+     SOLUTIONS: Generating mock data by drawing from distributions
     </a>
    </li>
    <li class="toctree-l2">
@@ -375,7 +377,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_02_ComputingPi_SOLUTIONS.html">
-     SOLUTIONS - Calculating
+     SOLUTIONS: Calculating
      <span class="math notranslate nohighlight">
       \(\pi\)
      </span>
@@ -389,7 +391,7 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03a/CompPhys_Lect03a_03_WhatIsNoise_SOLUTIONS.html">
-     SOLUTIONS - What is noise?
+     SOLUTIONS: What is noise?
     </a>
    </li>
   </ul>
@@ -416,12 +418,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise.html">
-     EXERCISE - Initializing a class
+     Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_03_Initializing_a_class_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE - Initializing a class
+     SOLUTIONS: Exercise: initializing a class
     </a>
    </li>
    <li class="toctree-l2">
@@ -431,27 +433,27 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice.html">
-     EXERCISES - Practicing defining classes
+     Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_05_Class_defining_practice_SOLUTIONS.html">
-     SOLUTIONS: EXERCISES - Practicing defining classes
+     SOLUTIONS: Exercises: practising defining classes
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_06_Attributes_and_inheritance.html">
-     Class attributes and inheritence
+     Class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise.html">
-     EXERCISE: Class attributes and inheritence
+     Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../03b/CompPhys_Lect03b_07_Attributes_and_inheritance_exercise_SOLUTIONS.html">
-     SOLUTIONS: EXERCISE: Class attributes and inheritence
+     SOLUTIONS: Exercise: class attributes and inheritance
     </a>
    </li>
    <li class="toctree-l2">
@@ -488,119 +490,54 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../04a/CompPhys_Lect04a_01_Introduction.html">
-     Introduction
+     Introduction: more Python techniques
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_List_comprehensions_overview.html">
-     List comprehensions - Overview
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions.html">
+     Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1.html">
-     List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_02_Comprehensions_SOLUTIONS.html">
+     SOLUTIONS: Comprehensions: building lists in one line
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_List_comprehensions_exercises1_SOLUTION.html">
-     SOLUTIONS: List comprehensions - Exercises 1
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators.html">
+     Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_List_comprehensions_conditionals.html">
-     List Comprehensions - Including conditionals
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_03_Generators_SOLUTIONS.html">
+     SOLUTIONS: Generators: values on demand
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2.html">
-     List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion.html">
+     Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_List_comprehensions_exercises2_SOLUTION.html">
-     SOLUTIONS: List Comprehensions - Exercises 2
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_04_Recursion_SOLUTIONS.html">
+     SOLUTIONS: Recursion: functions that call themselves
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_06_Set_dictionary_comprehensions.html">
-     Set and Dictionary Comprehensions
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects.html">
+     Functions as objects, and lambda
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_07_Generators_overview.html">
-     Generators - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1.html">
-     Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_08_Generators_exercises1_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_09_Generators_more_detail.html">
-     Generators - A bit more complexity
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2.html">
-     Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_10_Generators_exercises2_SOLUTION.html">
-     SOLUTIONS: Generators - Exercises 2
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_11_Recursion_overview.html">
-     Recursion - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises.html">
-     Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_12_Recursion_exercises_SOLUTION.html">
-     SOLUTIONS: Recursion - Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_13_Lambda_overview.html">
-     Function as a value and the lambda operator - Overview
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises.html">
-     Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_14_Lambda_exercises_SOLUTION.html">
-     SOLUTIONS: Function as a value and the lambda operator - Exercise
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises.html">
-     Summary Exercises
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../04a/CompPhys_Lect04a_15_Summary_exercises_SOLUTION.html">
-     Summary Exercises - SOLUTIONS
+    <a class="reference internal" href="../04a/CompPhys_Lect04a_05_FunctionsAsObjects_SOLUTIONS.html">
+     SOLUTIONS: Functions as objects, and lambda
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../04b/overview.html">
-   Lecture 4b: Data Cleaning
+   Lecture 4b: Model Fitting
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" type="checkbox"/>
   <label for="toctree-checkbox-8">
@@ -620,12 +557,12 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2.html">
-     Data from a Periodic Star
+     Data from a periodic star
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../04b/CompPhys_Lect04b_02_ModelFitting_Part2_SOLUTIONS.html">
-     SOLUTIONS: Data from a Periodic Star
+     SOLUTIONS: Data from a periodic star
     </a>
    </li>
   </ul>
@@ -642,12 +579,12 @@ const thebe_selector_output = ".output, .cell_output"
   <ul>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod.html">
-     The Euler Method
+     The Euler method
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_01_EulerMethod_SOLUTIONS.html">
-     SOLUTIONS: The Euler Method
+     SOLUTIONS: The Euler method
     </a>
    </li>
    <li class="toctree-l2">
@@ -662,39 +599,39 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid.html">
-     The Sinusoid
+     The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_03_Sinusoid_SOLUTIONS.html">
-     SOLUTIONS: The Sinusoid
+     SOLUTIONS: The sinusoid: oscillators
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations.html">
-     Coupled Equations
+     Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_04_CoupledEquations_SOLUTIONS.html">
-     SOLUTIONS: Coupled Equations
+     SOLUTIONS: Coupled equations
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation.html">
-     Nonlinear Equation
+     A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="../05a/CompPhys_Lect05a_05_NonlinearEquation_SOLUTIONS.html">
-     SOLUTIONS: Nonlinear Equation
+     SOLUTIONS: A nonlinear equation: the van der Pol oscillator
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../05b/overview.html">
-   Lecture 5b: Ordinary differential equations II
+   Lecture 5b: Midpoint Review
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" type="checkbox"/>
   <label for="toctree-checkbox-10">
@@ -703,43 +640,83 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity.html">
-     Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review.html">
+     Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Gravity_SOLUTION.html">
-     SOLUTIONS: Gravity!
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_01_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 1: lists and loops
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth.html">
-     Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review.html">
+     Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Earth_SOLUTION.html">
-     SOLUTIONS: Earth’s Orbit
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_02_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 2: Pythagorean triples
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission.html">
-     Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review.html">
+     Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_MarsMission_SOLUTION.html">
-     SOLUTIONS: Mission to Mars
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_03_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 3: a Line class
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_BlackHoleMergers.html">
-     Merging black holes
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review.html">
+     Question 4: binomial coefficients
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Challenges.html">
-     Challenges
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_04_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 4: binomial coefficients
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review.html">
+     Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_05_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 5: pandas
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review.html">
+     Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_06_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 6
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review.html">
+     Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_07_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 7
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review.html">
+     Question 8
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../05b/CompPhys_Lect05b_08_Review_SOLUTIONS.html">
+     SOLUTIONS: Question 8
     </a>
    </li>
   </ul>
@@ -756,32 +733,32 @@ const thebe_selector_output = ".output, .cell_output"
   <ul class="current">
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect06a_01_Review.html">
-     Plotting: Review
+     Plotting: review
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect06a_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Plotting: Review
+     SOLUTIONS: Plotting: review
     </a>
    </li>
    <li class="toctree-l2 current active">
     <a class="current reference internal" href="#">
-     Advanced Plotting: Scatter plots
+     Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect06a_02_Scatter_SOLUTIONS.html">
-     SOLUTIONS - Advanced Plotting: Scatter plots
+     SOLUTIONS: Advanced plotting: scatter plots
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect06a_03_Heatmaps.html">
-     Advanced Plotting: Heatmaps
+     Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect06a_03_Heatmaps_SOLUTIONS.html">
-     SOLUTIONS- Advanced Plotting: Heatmaps
+     SOLUTIONS: Advanced plotting: heatmaps
     </a>
    </li>
    <li class="toctree-l2">
@@ -791,14 +768,34 @@ const thebe_selector_output = ".output, .cell_output"
    </li>
    <li class="toctree-l2">
     <a class="reference internal" href="CompPhys_Lect06a_04_Subplots_SOLUTIONS.html">
-     SOLUTIONS- Advanced plotting: subplots
+     SOLUTIONS: Advanced plotting: subplots
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="CompPhys_Lect06a_05_InteractivePlots.html">
+     Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="CompPhys_Lect06a_05_InteractivePlots_SOLUTIONS.html">
+     SOLUTIONS: Interactive plots and animations
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="CompPhys_Lect06a_06_PackagesAndEnvironments.html">
+     Installing packages and using environments
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="CompPhys_Lect06a_06_PackagesAndEnvironments_SOLUTIONS.html">
+     SOLUTIONS: Installing packages and using environments
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../06b/overview.html">
-   Lecture 6b: Midpoint Review
+   Lecture 6b: Ordinary differential equations II
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" type="checkbox"/>
   <label for="toctree-checkbox-12">
@@ -807,70 +804,50 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review.html">
-     Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity.html">
+     Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 1
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_01_Gravity_SOLUTION.html">
+     SOLUTIONS: Gravity!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review.html">
-     Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth.html">
+     Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 2
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_02_Earth_SOLUTION.html">
+     SOLUTIONS: Earth’s Orbit
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review.html">
-     Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission.html">
+     Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 3
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_03_MarsMission_SOLUTION.html">
+     SOLUTIONS: Mission to Mars
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review.html">
-     Question 4
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_BlackHoleMergers.html">
+     Merging black holes
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_04_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 4
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review.html">
-     Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 5
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review.html">
-     Question 6
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../06b/CompPhys_Lect06b_06_Review_SOLUTIONS.html">
-     SOLUTIONS - Question 6
+    <a class="reference internal" href="../06b/CompPhys_Lect06b_05_Challenges.html">
+     Challenges
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
   <a class="reference internal" href="../07a/overview.html">
-   Lecture 7a: Ordinary differential equations III - N-body simulations and more
+   Lecture 7a: LaTeX
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" type="checkbox"/>
   <label for="toctree-checkbox-13">
@@ -879,25 +856,15 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody.html">
-     N-body Simulations and More
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_NBody_SOLUTIONS.html">
-     N-body Simulations and More - SOLUTIONS
+    <a class="reference internal" href="../07a/CompPhys_Lect07a_01_LaTeX_quickstart.html">
+     LaTeX quick-start
     </a>
    </li>
   </ul>
  </li>
- <li class="toctree-l1">
-  <a class="reference internal" href="../07b/overview.html">
-   Lecture 7b: LaTeX
-  </a>
- </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08a/overview.html">
-   Lecture 8a: Signal processing 1, Discrete Fourier Transforms
+  <a class="reference internal" href="../07b/overview.html">
+   Lecture 7b: Signal processing 1, Discrete Fourier Transforms
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" type="checkbox"/>
   <label for="toctree-checkbox-14">
@@ -906,75 +873,75 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_DFT_overview.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_01_DFT_overview.html">
      Discrete Fourier Transforms - What is a Fourier transform?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_DFT_coding_help.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_02_DFT_coding_help.html">
      Discrete Fourier Transforms - What we need to remember for coding
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard.html">
      Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_DFT_coding_hard_SOLUTION.html">
-     Coding up a Fourier transform - HARD VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_03_DFT_coding_hard_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - HARD VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy.html">
      Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_DFT_coding_easy_SOLUTION.html">
-     Coding up a Fourier transform - EASY(IER) VERSION - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_04_DFT_coding_easy_SOLUTION.html">
+     SOLUTIONS: Coding up a Fourier transform - EASY(IER) VERSION
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises.html">
+     Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_DFT_more_exercises_SOLUTION.html">
-     Discrete Fourier Transforms - Further Exercises
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.html">
+     SOLUTIONS: Discrete Fourier Transforms: further exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_06_DFT_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_06_DFT_summary.html">
      Discrete Fourier Transforms - SUMMARY
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_07_Aliasing_introduction.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_07_Aliasing_introduction.html">
      Aliasing
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises.html">
      Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_08_Aliasing_exercises_SOLUTION.html">
-     Aliasing exercises - SOLUTION
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_08_Aliasing_exercises_SOLUTION.html">
+     SOLUTIONS: Aliasing exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08a/CompPhys_Lect08a_09_Aliasing_summary.html">
+    <a class="reference internal" href="../07b/CompPhys_Lect07b_09_Aliasing_summary.html">
      Aliasing Summary
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../08b/overview.html">
-   Lecture 8b: Signal processing 2, Manipulating data in the frequency domain
+  <a class="reference internal" href="../08a/overview.html">
+   Lecture 8a: Signal processing 2, Manipulating data in the frequency domain
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" type="checkbox"/>
   <label for="toctree-checkbox-15">
@@ -983,50 +950,60 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter.html">
      A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_NaiveHighPassFilter_SOLUTION.html">
-     A naive implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.html">
+     SOLUTIONS: A naive implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter.html">
      An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_BetterHighPassFilter_SOLUTION.html">
-     An improved implementation of a high-pass filter - SOLUTION
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_02_BetterHighPassFilter_SOLUTION.html">
+     SOLUTIONS: An improved implementation of a high-pass filter
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_LongConvolutionExample.html">
-     A long example of applying a high-pass filter through convolution
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample.html">
+     A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_Scipy.html">
-     High pass filtering with scipy
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_03_LongConvolutionExample_SOLUTION.html">
+     SOLUTIONS: A long example: high-pass filtering by convolution
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises.html">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy.html">
+     High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_04_Scipy_SOLUTION.html">
+     SOLUTIONS: High-pass filtering with scipy
+    </a>
+   </li>
+   <li class="toctree-l2">
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises.html">
      Exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_Exercises_SOLUTION.html">
-     Exercises - SOLUTIONS
+    <a class="reference internal" href="../08a/CompPhys_Lect08a_05_Exercises_SOLUTION.html">
+     SOLUTIONS: Exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09a/overview.html">
-   Lecture 9a: Code Optimization in Python (I)
+  <a class="reference internal" href="../08b/overview.html">
+   Lecture 8b: Code Optimization in Python
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" type="checkbox"/>
   <label for="toctree-checkbox-16">
@@ -1035,80 +1012,80 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_Introduction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_01_Introduction.html">
      Introduction to optimization
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_InstallingProfilers.html">
-     Importing needed profilers
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_02_InstallingProfilers.html">
+     Installing the profilers
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_OptimizationExample.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_03_OptimizationExample.html">
      A long(ish) example showing how to optimize a numerical integration code
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises.html">
-     Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises.html">
+     Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_OptimizationExercises_SOLUTIONS.html">
-     SOLUTIONS: Optimization exercises - Removing for loops!
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.html">
+     SOLUTIONS: Optimization exercises: removing for loops!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt.html">
-     Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt.html">
+     Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_05_SquareDigitsOpt_SOLUTIONS.html">
-     SOLUTIONS: Interactive example of non numpy-able code optimization
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.html">
+     SOLUTIONS: Optimising code that numpy can’t help with
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool.html">
-     Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool.html">
+     Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_06_UsingTheRightTool_SOLUTIONS.html">
-     SOLUTIONS: Identifying common elements in two large lists
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.html">
+     SOLUTIONS: Using the right tool
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction.html">
      Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_07_SortFunction_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.html">
      SOLUTIONS: Writing a function to sort an array
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions.html">
      Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_08_ExampleSortFunctions_SOLUTIONS.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_08_ExampleSortFunctions_SOLUTIONS.html">
      SOLUTIONS: Some sort methods to compare against
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09a/CompPhys_Lect09a_09_Acknowledgements.html">
+    <a class="reference internal" href="../08b/CompPhys_Lect08b_09_Acknowledgements.html">
      Acknowledgements
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../09b/overview.html">
-   Lecture 9b: Signal processing 3, Cross-correlation, convolution and matched-filtering
+  <a class="reference internal" href="../09a/overview.html">
+   Lecture 9a: Signal processing 3, Cross-correlation, convolution and matched-filtering
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" type="checkbox"/>
   <label for="toctree-checkbox-17">
@@ -1117,30 +1094,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CrossCorrelation1.html">
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_01_CrossCorrelation1.html">
      Cross-correlation to find a known signal in noise
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_CrossCorrelationExercises.html">
-     Cross correlation exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_02_CrossCorrelationExercises.html">
+     Cross-correlation exercises
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_FreqDomainCrossCorrelation.html">
-     Using Fourier transforms to do cross-correlation quicker (convolution)
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_03_FreqDomainCrossCorrelation.html">
+     Using Fourier transforms to do cross-correlation quicker
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../09b/CompPhys_Lect09b_04_SignalExercises.html">
-     Exercises
+    <a class="reference internal" href="../09a/CompPhys_Lect09a_04_SignalExercises.html">
+     Signal-finding exercises
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10a/overview.html">
-   Lecture 10a: Monte Carlo Techniques
+  <a class="reference internal" href="../09b/overview.html">
+   Lecture 9b: Monte Carlo Techniques
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" type="checkbox"/>
   <label for="toctree-checkbox-18">
@@ -1149,40 +1126,40 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG.html">
      Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_CalculatingG_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_01_CalculatingG_SOLUTIONS.html">
      SOLUTIONS: Calculating g with errors
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino.html">
      Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_BeatTheCasino_SOLUTIONS.html">
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_02_BeatTheCasino_SOLUTIONS.html">
      SOLUTIONS: Beat the casino!
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties.html">
-     Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties.html">
+     Parameter uncertainties with Monte Carlo
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_ParameterUncertainties_SOLUTIONS.html">
-     SOLUTIONS: Parameter Uncertainty
+    <a class="reference internal" href="../09b/CompPhys_Lect09b_03_ParameterUncertainties_SOLUTIONS.html">
+     SOLUTIONS: Parameter uncertainties with Monte Carlo
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../10b/overview.html">
-   Lecture 10b: Significance
+  <a class="reference internal" href="../10a/overview.html">
+   Lecture 10a: Significance
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" type="checkbox"/>
   <label for="toctree-checkbox-19">
@@ -1191,30 +1168,30 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_Introduction.html">
-     Significance - why does it matter?
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_01_Introduction.html">
+     Significance: why does it matter?
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_Demonstration_of_FAR.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_02_Demonstration_of_FAR.html">
      Computing the significance of a weak signal
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_differing_signals.html">
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_03_differing_signals.html">
      Computing significance for different signals
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_extrapolating.html">
-     Assessing significance of very loud signals
+    <a class="reference internal" href="../10a/CompPhys_Lect10a_04_extrapolating.html">
+     Assessing the significance of very loud signals
     </a>
    </li>
   </ul>
  </li>
  <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11a/overview.html">
-   Lecture 11a: Markov Chain Monte Carlo
+  <a class="reference internal" href="../10b/overview.html">
+   Lecture 10b: Markov Chain Monte Carlo
   </a>
   <input class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" type="checkbox"/>
   <label for="toctree-checkbox-20">
@@ -1223,60 +1200,28 @@ const thebe_selector_output = ".output, .cell_output"
   </label>
   <ul>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_01_TheGoldfishBowlDescription.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_01_TheGoldfishBowlDescription.html">
      The Goldfish Bowl - Description
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_02_TheGoldfishBowlDemonstration.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_02_TheGoldfishBowlDemonstration.html">
      The Goldfish Bowl - Interactive Demonstration
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_03_BayesTheorem.html">
-     Bayes Theorem
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_03_BayesTheorem.html">
+     Bayes’ theorem
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_04_NoisyDataFittingRevisited.html">
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_04_NoisyDataFittingRevisited.html">
      Fitting noisy data revisited
     </a>
    </li>
    <li class="toctree-l2">
-    <a class="reference internal" href="../11a/CompPhys_Lect11a_05_FittingSignals.html">
-     Finding parameters of signals in noise - CHALLENGING
-    </a>
-   </li>
-  </ul>
- </li>
- <li class="toctree-l1 has-children">
-  <a class="reference internal" href="../11b/overview.html">
-   Lecture 11b: Using Cython to get the speed of C in Python
-  </a>
-  <input class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" type="checkbox"/>
-  <label for="toctree-checkbox-21">
-   <i class="fas fa-chevron-down">
-   </i>
-  </label>
-  <ul>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_1_CythonDemonstration.html">
-     Cython demonstrated
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_2_CythonDemonstration2.html">
-     A longer Cython example
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_3_Examples1.html">
-     Exercise Set 1
-    </a>
-   </li>
-   <li class="toctree-l2">
-    <a class="reference internal" href="../11b/CompPhys_Lect11b_4_Examples2.html">
-     Exercise Set 2
+    <a class="reference internal" href="../10b/CompPhys_Lect10b_05_FittingSignals.html">
+     Finding the parameters of signals in noise (Challenge)
     </a>
    </li>
   </ul>
@@ -1524,13 +1469,18 @@ title="Print to PDF"
     <nav id="bd-toc-nav" aria-label="Page">
         <ul class="visible nav section-nav flex-column">
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#errors">
-   Errors
+  <a class="reference internal nav-link" href="#scatter-plots-core">
+   1. Scatter plots (Core)
   </a>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#exercise">
-   Exercise
+  <a class="reference internal nav-link" href="#comparing-with-a-model-further">
+   2. Comparing with a model (Further)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#too-many-points-challenge">
+   3. Too many points (Challenge)
   </a>
  </li>
 </ul>
@@ -1542,7 +1492,7 @@ title="Print to PDF"
         <div class="col pl-md-3 pl-lg-5 content-container">
             <!-- Table of contents that is only displayed when printing the page -->
             <div id="jb-print-docs-body" class="onlyprint">
-                <h1>Advanced Plotting: Scatter plots</h1>
+                <h1>Advanced plotting: scatter plots</h1>
                 <!-- Table of contents -->
                 <div id="print-main-content">
                     <div id="jb-print-toc">
@@ -1553,13 +1503,18 @@ title="Print to PDF"
                         <nav aria-label="Page">
                             <ul class="visible nav section-nav flex-column">
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#errors">
-   Errors
+  <a class="reference internal nav-link" href="#scatter-plots-core">
+   1. Scatter plots (Core)
   </a>
  </li>
  <li class="toc-h2 nav-item toc-entry">
-  <a class="reference internal nav-link" href="#exercise">
-   Exercise
+  <a class="reference internal nav-link" href="#comparing-with-a-model-further">
+   2. Comparing with a model (Further)
+  </a>
+ </li>
+ <li class="toc-h2 nav-item toc-entry">
+  <a class="reference internal nav-link" href="#too-many-points-challenge">
+   3. Too many points (Challenge)
   </a>
  </li>
 </ul>
@@ -1573,85 +1528,95 @@ title="Print to PDF"
               <div>
                 
   <section class="tex2jax_ignore mathjax_ignore" id="advanced-plotting-scatter-plots">
-<h1>Advanced Plotting: Scatter plots<a class="headerlink" href="#advanced-plotting-scatter-plots" title="Permalink to this headline">#</a></h1>
+<h1>Advanced plotting: scatter plots<a class="headerlink" href="#advanced-plotting-scatter-plots" title="Permalink to this headline">#</a></h1>
+<p>Scatter plots show individual measurements. In this notebook you’ll use them, with colour, transparency and error bars, to look for a pattern in measurements of the gravitational acceleration on Mars.</p>
+<blockquote>
+<div><p><strong>How this notebook is organised</strong></p>
+<ul class="simple">
+<li><p><strong>Core</strong> sections are the important part. If you finish the Core sections, you have done what you need to.</p></li>
+<li><p><strong>Further</strong> sections give more practice and more physics. Try them if you have time.</p></li>
+<li><p><strong>Challenge</strong> sections are open-ended and harder. Nobody is expected to finish them.</p></li>
+</ul>
+<p>Cells marked <strong>Check</strong> test your answers. Run them and they will tell you if something looks wrong.</p>
+</div></blockquote>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">matplotlib</span> inline
+<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
 <span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
 </pre></div>
 </div>
 </div>
 </div>
-<p>Basic scatter plots are fairly straightforward.</p>
-<p>Say we want to show that we have measured the gravitational acceleration at sea level for different positions on the a planet</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">l</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">3.98850818</span><span class="p">,</span> <span class="mf">0.49816757</span><span class="p">,</span> <span class="mf">5.6971237</span><span class="p">,</span>  <span class="mf">1.51783996</span><span class="p">,</span> <span class="mf">4.05110474</span><span class="p">,</span> <span class="mf">3.29440836</span><span class="p">,</span>
- <span class="mf">1.70522641</span><span class="p">,</span> <span class="mf">3.82721614</span><span class="p">,</span> <span class="mf">0.48209645</span><span class="p">,</span> <span class="mf">5.56109713</span><span class="p">])</span>
-<span class="n">g</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">3.79690656</span><span class="p">,</span> <span class="mf">3.78591154</span><span class="p">,</span> <span class="mf">3.91298875</span><span class="p">,</span> <span class="mf">3.79202157</span><span class="p">,</span> <span class="mf">3.77546206</span><span class="p">,</span> <span class="mf">3.80090224</span><span class="p">,</span>
- <span class="mf">3.81505039</span><span class="p">,</span> <span class="mf">3.72326755</span><span class="p">,</span> <span class="mf">3.67813356</span><span class="p">,</span> <span class="mf">3.79541003</span><span class="p">])</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Run me: gravitational acceleration measured at points on the surface of Mars</span>
+<span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
 
-<span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l</span><span class="p">,</span> <span class="n">g</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;Longitude, $\lambda$ [radians]&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;Gravitational acceleration, $g$ [ms$^{-1}$]&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">grid</span><span class="p">()</span>
+
+<span class="k">def</span> <span class="nf">g_model</span><span class="p">(</span><span class="n">latitude</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;A simple model of g (m/s^2) at a given latitude (radians): slightly bigger towards the poles,</span>
+<span class="sd">    because the planet spins and is slightly flattened.&quot;&quot;&quot;</span>
+    <span class="k">return</span> <span class="mf">3.711</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="mf">0.006</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">latitude</span><span class="p">)</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
+
+
+<span class="c1"># Ten measurements near the equator, at random longitudes</span>
+<span class="n">l</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>                              <span class="c1"># longitude (radians)</span>
+<span class="n">g</span> <span class="o">=</span> <span class="n">g_model</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">+</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.004</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>                      <span class="c1"># m/s^2</span>
+<span class="n">e</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mf">0.003</span><span class="p">,</span> <span class="mf">0.005</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>                              <span class="c1"># measurement errors (m/s^2)</span>
+
+<span class="c1"># The same with a second, less precise method</span>
+<span class="n">l2</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
+<span class="n">g2</span> <span class="o">=</span> <span class="n">g_model</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">+</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+<section id="scatter-plots-core">
+<h2>1. Scatter plots (Core)<a class="headerlink" href="#scatter-plots-core" title="Permalink to this headline">#</a></h2>
+<p>Basic scatter plots are straightforward. Here are the ten measurements of <span class="math notranslate nohighlight">\(g\)</span> near Mars’ equator, against longitude:</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">()</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l</span><span class="p">,</span> <span class="n">g</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;Longitude, $</span><span class="se">\\</span><span class="s2">lambda$ (radians)&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;Gravitational acceleration, $g$ (m s$^{-2}$)&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../_images/CompPhys_Lect06a_02_Scatter_3_0.png" src="../_images/CompPhys_Lect06a_02_Scatter_3_0.png" />
+<img alt="../_images/CompPhys_Lect06a_02_Scatter_5_0.png" src="../_images/CompPhys_Lect06a_02_Scatter_5_0.png" />
 </div>
 </div>
-<p>We can add different scatters to the same plot for different data series, say you take measurements using different methods and want to display that they are consistent.</p>
+<p>We can put several data series on the same plot, for example to show that measurements made with two different methods agree:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">l2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">1.78304202</span><span class="p">,</span> <span class="mf">4.18965029</span><span class="p">,</span> <span class="mf">1.81093636</span><span class="p">,</span> <span class="mf">2.39791122</span><span class="p">,</span> <span class="mf">2.54620499</span><span class="p">,</span> <span class="mf">6.27186422</span><span class="p">,</span> <span class="mf">1.77541179</span><span class="p">,</span> <span class="mf">0.32513906</span><span class="p">,</span> <span class="mf">5.85135491</span><span class="p">,</span> <span class="mf">2.44024172</span><span class="p">])</span>
-<span class="n">g2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">3.65079601</span><span class="p">,</span> <span class="mf">3.78076687</span><span class="p">,</span> <span class="mf">3.61996603</span><span class="p">,</span> <span class="mf">3.83169851</span><span class="p">,</span> <span class="mf">3.85492977</span><span class="p">,</span> <span class="mf">3.80159036</span><span class="p">,</span> <span class="mf">3.67007362</span><span class="p">,</span> <span class="mf">3.66771254</span><span class="p">,</span> <span class="mf">3.74172093</span><span class="p">,</span> <span class="mf">3.39304574</span><span class="p">])</span>
-
-<span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Method 1&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l2</span><span class="p">,</span> <span class="n">g2</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Method 2&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">()</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Method 1&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l2</span><span class="p">,</span> <span class="n">g2</span><span class="p">,</span> <span class="n">marker</span><span class="o">=</span><span class="s2">&quot;s&quot;</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Method 2&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;Longitude, $</span><span class="se">\\</span><span class="s2">lambda$ (radians)&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;Gravitational acceleration, $g$ (m s$^{-2}$)&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">()</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;matplotlib.collections.PathCollection at 0x10d443c10&gt;
-</pre></div>
-</div>
-<img alt="../_images/CompPhys_Lect06a_02_Scatter_5_1.png" src="../_images/CompPhys_Lect06a_02_Scatter_5_1.png" />
+<img alt="../_images/CompPhys_Lect06a_02_Scatter_7_0.png" src="../_images/CompPhys_Lect06a_02_Scatter_7_0.png" />
 </div>
 </div>
-<p>Things can get difficult when, for example, you have lots of scatter points, and you can’t see the structure</p>
+<p>Things get difficult when there are lots of points, and you can’t see the structure:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">l_lots</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="mi">20000</span><span class="p">)</span> <span class="o">*</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span>
-<span class="n">g_lots</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">loc</span><span class="o">=</span><span class="mf">3.76</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">20000</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">l_lots</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">20000</span><span class="p">)</span>
+<span class="n">g_lots</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">loc</span><span class="o">=</span><span class="mf">3.711</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">20000</span><span class="p">)</span>
 
-<span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l_lots</span><span class="p">,</span> <span class="n">g_lots</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;matplotlib.collections.PathCollection at 0x10d3a3910&gt;
-</pre></div>
-</div>
-<img alt="../_images/CompPhys_Lect06a_02_Scatter_7_1.png" src="../_images/CompPhys_Lect06a_02_Scatter_7_1.png" />
-</div>
-</div>
-<p>We can combat this in a few ways</p>
-<ul class="simple">
-<li><p>color of the datapoints</p></li>
-<li><p>how see-through the points are</p></li>
-<li><p>size of the data points</p></li>
-</ul>
-<div class="cell docutils container">
-<div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Add a colour parameter of how far away from the mean parameter the data points are</span>
-<span class="n">z</span> <span class="o">=</span> <span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">g_lots</span> <span class="o">-</span> <span class="n">g_lots</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span> <span class="o">/</span> <span class="n">g_lots</span><span class="o">.</span><span class="n">std</span><span class="p">())</span>
-
-<span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l_lots</span><span class="p">,</span> <span class="n">g_lots</span><span class="p">,</span> <span class="n">c</span><span class="o">=</span><span class="n">z</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">&#39;viridis_r&#39;</span><span class="p">)</span>
-
-<span class="c1"># Don&#39;t forget to include details of what the color means!</span>
-<span class="n">cb</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">colorbar</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s2">&quot;Distance from mean, standard deviations&quot;</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">()</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l_lots</span><span class="p">,</span> <span class="n">g_lots</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
@@ -1659,35 +1624,43 @@ title="Print to PDF"
 <img alt="../_images/CompPhys_Lect06a_02_Scatter_9_0.png" src="../_images/CompPhys_Lect06a_02_Scatter_9_0.png" />
 </div>
 </div>
-<p>We may not have any information to plot on the z-axis though, so we can use the transparency of the datapoints to provide more information.
-This acts as a proxy for the density of datapoints, as the more overlapping points there are, the darker the plot is. We also make the data points smaller for this</p>
+<p>There are several ways to fix this:</p>
+<ul class="simple">
+<li><p>the <strong>colour</strong> of each point can show a third quantity (<code class="docutils literal notranslate"><span class="pre">c=...</span></code>, with a colour map, <code class="docutils literal notranslate"><span class="pre">cmap=...</span></code>, and a colour bar to say what the colours mean);</p></li>
+<li><p>making the points partly see-through (<code class="docutils literal notranslate"><span class="pre">alpha=...</span></code>) shows where points pile up;</p></li>
+<li><p>making the points smaller (<code class="docutils literal notranslate"><span class="pre">s=...</span></code>).</p></li>
+</ul>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l_lots</span><span class="p">,</span> <span class="n">g_lots</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Colour each point by how far it is from the mean, in standard deviations</span>
+<span class="n">z</span> <span class="o">=</span> <span class="nb">abs</span><span class="p">(</span><span class="n">g_lots</span> <span class="o">-</span> <span class="n">g_lots</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span> <span class="o">/</span> <span class="n">g_lots</span><span class="o">.</span><span class="n">std</span><span class="p">()</span>
+
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">()</span>
+<span class="n">points</span> <span class="o">=</span> <span class="n">ax</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l_lots</span><span class="p">,</span> <span class="n">g_lots</span><span class="p">,</span> <span class="n">c</span><span class="o">=</span><span class="n">z</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s2">&quot;viridis_r&quot;</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">fig</span><span class="o">.</span><span class="n">colorbar</span><span class="p">(</span><span class="n">points</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;Distance from mean (standard deviations)&quot;</span><span class="p">)</span>  <span class="c1"># Always say what colours mean!</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+
+<span class="c1"># Or: small, see-through points. The darker an area, the more points overlap there.</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">()</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">l_lots</span><span class="p">,</span> <span class="n">g_lots</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&lt;matplotlib.collections.PathCollection at 0x10d399520&gt;
-</pre></div>
-</div>
+<img alt="../_images/CompPhys_Lect06a_02_Scatter_11_0.png" src="../_images/CompPhys_Lect06a_02_Scatter_11_0.png" />
 <img alt="../_images/CompPhys_Lect06a_02_Scatter_11_1.png" src="../_images/CompPhys_Lect06a_02_Scatter_11_1.png" />
 </div>
 </div>
-<section id="errors">
-<h2>Errors<a class="headerlink" href="#errors" title="Permalink to this headline">#</a></h2>
-<p>Usually, we will have known errors on our measurements, and so we can include that information.</p>
-<p>For this, we use the <code class="docutils literal notranslate"><span class="pre">errorbar</span></code> plot; this is</p>
+<p>Measurements usually come with errors, which we show with <code class="docutils literal notranslate"><span class="pre">errorbar</span></code>. <code class="docutils literal notranslate"><span class="pre">fmt=&quot;o&quot;</span></code> draws the points as circles without joining them up:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Some random errors on our datapoints</span>
-<span class="n">e</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">0.04632176</span><span class="p">,</span> <span class="mf">0.04313373</span><span class="p">,</span> <span class="mf">0.04390741</span><span class="p">,</span> <span class="mf">0.04097481</span><span class="p">,</span> <span class="mf">0.04216593</span><span class="p">,</span>
-       <span class="mf">0.04320637</span><span class="p">,</span> <span class="mf">0.04559787</span><span class="p">,</span> <span class="mf">0.04212081</span><span class="p">,</span> <span class="mf">0.04648771</span><span class="p">,</span> <span class="mf">0.04708792</span><span class="p">])</span>
-
-<span class="n">plt</span><span class="o">.</span><span class="n">errorbar</span><span class="p">(</span><span class="n">l</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">yerr</span><span class="o">=</span><span class="n">e</span><span class="p">,</span> <span class="n">fmt</span><span class="o">=</span><span class="s1">&#39;o&#39;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;Longitude, $\lambda$ [radians]&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;Gravitational acceleration, $g$ [ms$^{-1}$]&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">grid</span><span class="p">()</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">()</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">errorbar</span><span class="p">(</span><span class="n">l</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">yerr</span><span class="o">=</span><span class="n">e</span><span class="p">,</span> <span class="n">fmt</span><span class="o">=</span><span class="s2">&quot;o&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;Longitude, $</span><span class="se">\\</span><span class="s2">lambda$ (radians)&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;Gravitational acceleration, $g$ (m s$^{-2}$)&quot;</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">()</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
 </div>
@@ -1695,102 +1668,110 @@ This acts as a proxy for the density of datapoints, as the more overlapping poin
 <img alt="../_images/CompPhys_Lect06a_02_Scatter_13_0.png" src="../_images/CompPhys_Lect06a_02_Scatter_13_0.png" />
 </div>
 </div>
-</section>
-<section id="exercise">
-<h2>Exercise<a class="headerlink" href="#exercise" title="Permalink to this headline">#</a></h2>
-<p>You have been given information about the latitude (radians), longitude (radians) and gravitational acceleration (g in ms<span class="math notranslate nohighlight">\(^{-1}\)</span>) for a number of points below. You will notice that these points are separated into two groups.</p>
-<ul class="simple">
-<li><p>Make a scatter plot to represent the three dimensions of these two groups, be sure to include legend, grid, colorbar, axis limits and labels as appropriate.</p></li>
-</ul>
-<p>You can ignore errors for this exercise</p>
+<p><strong>Exercise 1.1.</strong> Two rovers have surveyed <span class="math notranslate nohighlight">\(g\)</span> in different regions of Mars. Run the cell below to load their measurements of longitude, latitude (both in radians) and <span class="math notranslate nohighlight">\(g\)</span>. Make <em>one</em> scatter plot that shows all three quantities for both rovers: longitude on the x-axis, latitude on the y-axis, and <span class="math notranslate nohighlight">\(g\)</span> as the colour. Use a different marker for each rover, and include axis labels, a legend, a grid and a labelled colour bar.</p>
+<details>
+<summary><b>Hint</b></summary>
+<p>Both rovers should use the <em>same</em> colour scale, or the colours can’t be compared. Give both <code class="docutils literal notranslate"><span class="pre">scatter</span></code> calls the same <code class="docutils literal notranslate"><span class="pre">vmin</span></code> and <code class="docutils literal notranslate"><span class="pre">vmax</span></code> (for example the smallest and largest <span class="math notranslate nohighlight">\(g\)</span> of either rover). <code class="docutils literal notranslate"><span class="pre">ax.scatter</span></code> returns an object you can pass to <code class="docutils literal notranslate"><span class="pre">fig.colorbar</span></code>.</p>
+</details><div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Run me: two rovers&#39; surveys, each a set of (longitude, latitude, g) measurements</span>
+<span class="n">long_a</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">60</span><span class="p">)</span>
+<span class="n">lat_a</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="o">-</span><span class="mf">1.3</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.2</span><span class="p">,</span> <span class="mi">60</span><span class="p">)</span>
+<span class="n">grav_a</span> <span class="o">=</span> <span class="n">g_model</span><span class="p">(</span><span class="n">lat_a</span><span class="p">)</span> <span class="o">+</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.003</span><span class="p">,</span> <span class="mi">60</span><span class="p">)</span>
+<span class="n">long_b</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span> <span class="mi">40</span><span class="p">)</span>
+<span class="n">lat_b</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">1.4</span><span class="p">,</span> <span class="mi">40</span><span class="p">)</span>
+<span class="n">grav_b</span> <span class="o">=</span> <span class="n">g_model</span><span class="p">(</span><span class="n">lat_b</span><span class="p">)</span> <span class="o">+</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.003</span><span class="p">,</span> <span class="mi">40</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">long</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">1.22169709</span><span class="p">,</span> <span class="mf">4.73804176</span><span class="p">,</span> <span class="mf">3.9390926</span> <span class="p">,</span> <span class="mf">0.36619535</span><span class="p">,</span> <span class="mf">4.71956248</span><span class="p">,</span>
-       <span class="mf">0.61347125</span><span class="p">,</span> <span class="mf">4.39783895</span><span class="p">,</span> <span class="mf">4.07825989</span><span class="p">,</span> <span class="mf">1.0342818</span> <span class="p">,</span> <span class="mf">0.51078361</span><span class="p">,</span>
-       <span class="mf">0.66454626</span><span class="p">,</span> <span class="mf">2.55087414</span><span class="p">,</span> <span class="mf">0.64413387</span><span class="p">,</span> <span class="mf">2.98197538</span><span class="p">,</span> <span class="mf">2.30366248</span><span class="p">,</span>
-       <span class="mf">0.05010827</span><span class="p">,</span> <span class="mf">1.61316442</span><span class="p">,</span> <span class="mf">5.99966575</span><span class="p">,</span> <span class="mf">1.08832715</span><span class="p">,</span> <span class="mf">1.88609377</span><span class="p">,</span>
-       <span class="mf">1.00761108</span><span class="p">,</span> <span class="mf">3.63982441</span><span class="p">,</span> <span class="mf">5.49096105</span><span class="p">,</span> <span class="mf">0.02336406</span><span class="p">,</span> <span class="mf">0.38284932</span><span class="p">,</span>
-       <span class="mf">3.16863043</span><span class="p">,</span> <span class="mf">3.86126734</span><span class="p">,</span> <span class="mf">4.79393379</span><span class="p">,</span> <span class="mf">1.69575038</span><span class="p">,</span> <span class="mf">1.31127574</span><span class="p">,</span>
-       <span class="mf">1.01911749</span><span class="p">,</span> <span class="mf">0.73130589</span><span class="p">,</span> <span class="mf">5.79886385</span><span class="p">,</span> <span class="mf">6.22354429</span><span class="p">,</span> <span class="mf">2.5151249</span> <span class="p">,</span>
-       <span class="mf">4.84561182</span><span class="p">,</span> <span class="mf">2.00186536</span><span class="p">,</span> <span class="mf">3.89898027</span><span class="p">,</span> <span class="mf">0.70226125</span><span class="p">,</span> <span class="mf">4.08224037</span><span class="p">,</span>
-       <span class="mf">5.50101087</span><span class="p">,</span> <span class="mf">1.87573509</span><span class="p">,</span> <span class="mf">5.44677516</span><span class="p">,</span> <span class="mf">3.28868745</span><span class="p">,</span> <span class="mf">3.01733536</span><span class="p">,</span>
-       <span class="mf">4.10556516</span><span class="p">,</span> <span class="mf">2.26139961</span><span class="p">,</span> <span class="mf">0.9300871</span> <span class="p">,</span> <span class="mf">3.35456168</span><span class="p">,</span> <span class="mf">1.28595488</span><span class="p">,</span>
-       <span class="mf">0.58639873</span><span class="p">,</span> <span class="mf">2.95451349</span><span class="p">,</span> <span class="mf">4.00388121</span><span class="p">,</span> <span class="mf">6.14697433</span><span class="p">,</span> <span class="mf">4.13911297</span><span class="p">,</span>
-       <span class="mf">1.77924174</span><span class="p">,</span> <span class="mf">4.15689809</span><span class="p">,</span> <span class="mf">4.61888592</span><span class="p">,</span> <span class="mf">5.84961861</span><span class="p">,</span> <span class="mf">1.06761379</span><span class="p">,</span>
-       <span class="mf">2.617944</span>  <span class="p">,</span> <span class="mf">0.97050512</span><span class="p">,</span> <span class="mf">0.46625328</span><span class="p">,</span> <span class="mf">3.3959218</span> <span class="p">,</span> <span class="mf">0.67800272</span><span class="p">,</span>
-       <span class="mf">1.74858304</span><span class="p">,</span> <span class="mf">4.53135293</span><span class="p">,</span> <span class="mf">2.06013352</span><span class="p">,</span> <span class="mf">5.13447518</span><span class="p">,</span> <span class="mf">3.25680393</span><span class="p">])</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">collections</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;Plot both rovers&#39; measurements on ax&quot;</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">fig</span><span class="o">.</span><span class="n">axes</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;Add a colour bar (fig.colorbar)&quot;</span>
+<span class="k">assert</span> <span class="n">fig</span><span class="o">.</span><span class="n">axes</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">get_ylabel</span><span class="p">(),</span> <span class="s2">&quot;Label the colour bar: what do the colours mean?&quot;</span>
+<span class="k">assert</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_xlabel</span><span class="p">()</span> <span class="ow">and</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_ylabel</span><span class="p">()</span> <span class="ow">and</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_legend</span><span class="p">()</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;Add axis labels and a legend&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
+<span class="ne">AssertionError</span><span class="g g-Whitespace">                            </span>Traceback (most recent call last)
+<span class="n">Input</span> <span class="n">In</span> <span class="p">[</span><span class="mi">10</span><span class="p">],</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
+<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="c1"># Check: run me</span>
+<span class="ne">----&gt; </span><span class="mi">2</span> <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">collections</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;Plot both rovers&#39; measurements on ax&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">fig</span><span class="o">.</span><span class="n">axes</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;Add a colour bar (fig.colorbar)&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">4</span> <span class="k">assert</span> <span class="n">fig</span><span class="o">.</span><span class="n">axes</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">get_ylabel</span><span class="p">(),</span> <span class="s2">&quot;Label the colour bar: what do the colours mean?&quot;</span>
 
-<span class="n">grav</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">3.82230641</span><span class="p">,</span> <span class="mf">3.67297295</span><span class="p">,</span> <span class="mf">3.76272891</span><span class="p">,</span> <span class="mf">3.73788815</span><span class="p">,</span> <span class="mf">3.75901909</span><span class="p">,</span>
-       <span class="mf">3.66308596</span><span class="p">,</span> <span class="mf">3.82533333</span><span class="p">,</span> <span class="mf">3.96822414</span><span class="p">,</span> <span class="mf">3.72590203</span><span class="p">,</span> <span class="mf">3.79317554</span><span class="p">,</span>
-       <span class="mf">3.72887206</span><span class="p">,</span> <span class="mf">3.6826802</span> <span class="p">,</span> <span class="mf">3.69577237</span><span class="p">,</span> <span class="mf">3.81525789</span><span class="p">,</span> <span class="mf">3.88423604</span><span class="p">,</span>
-       <span class="mf">3.77218827</span><span class="p">,</span> <span class="mf">3.77707094</span><span class="p">,</span> <span class="mf">3.82585611</span><span class="p">,</span> <span class="mf">3.66475187</span><span class="p">,</span> <span class="mf">3.89483442</span><span class="p">,</span>
-       <span class="mf">3.78303714</span><span class="p">,</span> <span class="mf">3.85408889</span><span class="p">,</span> <span class="mf">3.79875396</span><span class="p">,</span> <span class="mf">3.7495668</span> <span class="p">,</span> <span class="mf">3.80266103</span><span class="p">,</span>
-       <span class="mf">3.71021406</span><span class="p">,</span> <span class="mf">3.84916001</span><span class="p">,</span> <span class="mf">3.9151375</span> <span class="p">,</span> <span class="mf">3.88039091</span><span class="p">,</span> <span class="mf">3.55490717</span><span class="p">,</span>
-       <span class="mf">3.79611433</span><span class="p">,</span> <span class="mf">3.91199414</span><span class="p">,</span> <span class="mf">3.79575279</span><span class="p">,</span> <span class="mf">3.68566562</span><span class="p">,</span> <span class="mf">3.69709526</span><span class="p">,</span>
-       <span class="mf">3.64703654</span><span class="p">,</span> <span class="mf">3.85945752</span><span class="p">,</span> <span class="mf">3.77407462</span><span class="p">,</span> <span class="mf">3.65652857</span><span class="p">,</span> <span class="mf">3.7696839</span> <span class="p">,</span>
-       <span class="mf">3.91185641</span><span class="p">,</span> <span class="mf">3.67768363</span><span class="p">,</span> <span class="mf">3.78461314</span><span class="p">,</span> <span class="mf">3.86896357</span><span class="p">,</span> <span class="mf">3.65923941</span><span class="p">,</span>
-       <span class="mf">3.85914615</span><span class="p">,</span> <span class="mf">3.71500862</span><span class="p">,</span> <span class="mf">3.7970115</span> <span class="p">,</span> <span class="mf">3.69050487</span><span class="p">,</span> <span class="mf">4.01042739</span><span class="p">,</span>
-       <span class="mf">3.71494856</span><span class="p">,</span> <span class="mf">3.79146088</span><span class="p">,</span> <span class="mf">3.85228854</span><span class="p">,</span> <span class="mf">3.74659591</span><span class="p">,</span> <span class="mf">3.85194717</span><span class="p">,</span>
-       <span class="mf">3.69728396</span><span class="p">,</span> <span class="mf">3.79987406</span><span class="p">,</span> <span class="mf">3.7387001</span> <span class="p">,</span> <span class="mf">3.73300769</span><span class="p">,</span> <span class="mf">3.68837159</span><span class="p">,</span>
-       <span class="mf">3.72734112</span><span class="p">,</span> <span class="mf">3.74736701</span><span class="p">,</span> <span class="mf">3.83563069</span><span class="p">,</span> <span class="mf">3.81100072</span><span class="p">,</span> <span class="mf">3.96363762</span><span class="p">,</span>
-       <span class="mf">3.72418022</span><span class="p">,</span> <span class="mf">3.70244401</span><span class="p">,</span> <span class="mf">3.77139033</span><span class="p">,</span> <span class="mf">3.65081451</span><span class="p">,</span> <span class="mf">3.70434167</span><span class="p">])</span>
+<span class="ne">AssertionError</span>: Plot both rovers&#39; measurements on ax
+</pre></div>
+</div>
+</div>
+</div>
+<p><strong>Exercise 1.2.</strong> Look at your plot. Does <span class="math notranslate nohighlight">\(g\)</span> depend on longitude? On latitude? How?</p>
+<details>
+<summary><b>Show answer</b></summary>
+<p>There’s no pattern from left to right, so <span class="math notranslate nohighlight">\(g\)</span> doesn’t depend on longitude. But the colours change from top to bottom: <span class="math notranslate nohighlight">\(g\)</span> is smallest near the equator (latitude 0) and biggest towards the poles, in both hemispheres. Mars spins, so at the equator part of gravity goes into keeping you moving in a circle, and Mars is slightly flattened, so the poles are closer to its centre.</p>
+</details><div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here (in words, as comments)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="comparing-with-a-model-further">
+<h2>2. Comparing with a model (Further)<a class="headerlink" href="#comparing-with-a-model-further" title="Permalink to this headline">#</a></h2>
+<p><strong>Exercise 2.1.</strong> Make an error-bar plot of <span class="math notranslate nohighlight">\(g\)</span> against <em>latitude</em> for both rovers (assume each measurement has an error of 0.003 m/s²), and add the curve <code class="docutils literal notranslate"><span class="pre">g_model(latitude)</span></code> for latitudes from <span class="math notranslate nohighlight">\(-\pi/2\)</span> to <span class="math notranslate nohighlight">\(\pi/2\)</span>. Do the measurements agree with the model?</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Answer here</span>
+</pre></div>
+</div>
+</div>
+</div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: run me</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">containers</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;Use ax.errorbar for both rovers&quot;</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">get_lines</span><span class="p">())</span> <span class="o">&gt;=</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;Add the model curve&quot;</span>
+<span class="k">assert</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_xlabel</span><span class="p">()</span> <span class="ow">and</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_ylabel</span><span class="p">()</span> <span class="ow">and</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_legend</span><span class="p">()</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;Add axis labels and a legend&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Looks good!&quot;</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
+<span class="ne">AssertionError</span><span class="g g-Whitespace">                            </span>Traceback (most recent call last)
+<span class="n">Input</span> <span class="n">In</span> <span class="p">[</span><span class="mi">13</span><span class="p">],</span> <span class="ow">in</span> <span class="o">&lt;</span><span class="n">module</span><span class="o">&gt;</span>
+<span class="g g-Whitespace">      </span><span class="mi">1</span> <span class="c1"># Check: run me</span>
+<span class="ne">----&gt; </span><span class="mi">2</span> <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">containers</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;Use ax.errorbar for both rovers&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">get_lines</span><span class="p">())</span> <span class="o">&gt;=</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;Add the model curve&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">4</span> <span class="k">assert</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_xlabel</span><span class="p">()</span> <span class="ow">and</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_ylabel</span><span class="p">()</span> <span class="ow">and</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_legend</span><span class="p">()</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;Add axis labels and a legend&quot;</span>
 
-<span class="n">phi</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span> <span class="mf">1.45073897</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.15697332</span><span class="p">,</span>  <span class="mf">1.37606004</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.99632373</span><span class="p">,</span>  <span class="mf">0.75742094</span><span class="p">,</span>
-        <span class="mf">0.18250506</span><span class="p">,</span>  <span class="mf">0.85744531</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.03820296</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.90078123</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.23376699</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">1.20111808</span><span class="p">,</span>  <span class="mf">1.24536087</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.34976007</span><span class="p">,</span>  <span class="mf">0.57931516</span><span class="p">,</span>  <span class="mf">1.43310429</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">0.99555392</span><span class="p">,</span>  <span class="mf">1.24461027</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.2041035</span> <span class="p">,</span>  <span class="mf">1.0876275</span> <span class="p">,</span> <span class="o">-</span><span class="mf">1.15071417</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">1.24878327</span><span class="p">,</span>  <span class="mf">1.26348502</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.34043653</span><span class="p">,</span>  <span class="mf">0.9347176</span> <span class="p">,</span>  <span class="mf">0.71358617</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">0.86334338</span><span class="p">,</span>  <span class="mf">1.04539479</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.3397272</span> <span class="p">,</span> <span class="o">-</span><span class="mf">0.74118664</span><span class="p">,</span>  <span class="mf">1.38777402</span><span class="p">,</span>
-        <span class="mf">1.45363475</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.20713248</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.33233868</span><span class="p">,</span>  <span class="mf">1.56511989</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.25788075</span><span class="p">,</span>
-        <span class="mf">0.88327991</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.86847646</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.49112889</span><span class="p">,</span>  <span class="mf">1.30022545</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.09375927</span><span class="p">,</span>
-        <span class="mf">0.28018538</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.70726545</span><span class="p">,</span>  <span class="mf">1.20914336</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.94696686</span><span class="p">,</span>  <span class="mf">1.25874519</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">1.42167654</span><span class="p">,</span>  <span class="mf">1.05502785</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.00879634</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.47516652</span><span class="p">,</span>  <span class="mf">1.46573293</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">0.8007588</span> <span class="p">,</span>  <span class="mf">1.27542512</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.46916301</span><span class="p">,</span>  <span class="mf">1.38020298</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.15389755</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">1.15789044</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.2895042</span> <span class="p">,</span>  <span class="mf">1.47327141</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.50020965</span><span class="p">,</span>  <span class="mf">0.69692098</span><span class="p">,</span>
-        <span class="mf">1.08242746</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.47855546</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.54495416</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.67430207</span><span class="p">,</span>  <span class="mf">1.51917628</span><span class="p">,</span>
-        <span class="mf">0.79985025</span><span class="p">,</span>  <span class="mf">0.91459688</span><span class="p">,</span>  <span class="mf">1.18674242</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.98447612</span><span class="p">,</span>  <span class="mf">1.26148352</span><span class="p">])</span>
-
-<span class="n">long2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">3.40589931</span><span class="p">,</span> <span class="mf">4.90443206</span><span class="p">,</span> <span class="mf">4.52048928</span><span class="p">,</span> <span class="mf">6.0920839</span> <span class="p">,</span> <span class="mf">0.8358754</span> <span class="p">,</span>
-       <span class="mf">0.80860452</span><span class="p">,</span> <span class="mf">5.72510686</span><span class="p">,</span> <span class="mf">1.87612573</span><span class="p">,</span> <span class="mf">4.30472611</span><span class="p">,</span> <span class="mf">0.18022061</span><span class="p">,</span>
-       <span class="mf">5.44467491</span><span class="p">,</span> <span class="mf">1.14137832</span><span class="p">,</span> <span class="mf">1.44498597</span><span class="p">,</span> <span class="mf">2.69503523</span><span class="p">,</span> <span class="mf">2.42416437</span><span class="p">,</span>
-       <span class="mf">4.11662874</span><span class="p">,</span> <span class="mf">0.18296391</span><span class="p">,</span> <span class="mf">5.95050509</span><span class="p">,</span> <span class="mf">5.42484787</span><span class="p">,</span> <span class="mf">4.40482751</span><span class="p">,</span>
-       <span class="mf">1.60335105</span><span class="p">,</span> <span class="mf">2.31388618</span><span class="p">,</span> <span class="mf">0.25325197</span><span class="p">,</span> <span class="mf">2.85099242</span><span class="p">,</span> <span class="mf">0.95445108</span><span class="p">,</span>
-       <span class="mf">4.07870922</span><span class="p">,</span> <span class="mf">3.92800163</span><span class="p">,</span> <span class="mf">5.29889181</span><span class="p">,</span> <span class="mf">2.77960275</span><span class="p">,</span> <span class="mf">3.90902499</span><span class="p">,</span>
-       <span class="mf">3.49513865</span><span class="p">,</span> <span class="mf">1.88115368</span><span class="p">,</span> <span class="mf">2.54692223</span><span class="p">,</span> <span class="mf">1.08448573</span><span class="p">,</span> <span class="mf">1.72611217</span><span class="p">,</span>
-       <span class="mf">5.51049147</span><span class="p">,</span> <span class="mf">4.38841939</span><span class="p">,</span> <span class="mf">3.93788395</span><span class="p">,</span> <span class="mf">5.59451785</span><span class="p">,</span> <span class="mf">1.94213645</span><span class="p">,</span>
-       <span class="mf">6.21708601</span><span class="p">,</span> <span class="mf">2.65361593</span><span class="p">,</span> <span class="mf">2.5685404</span> <span class="p">,</span> <span class="mf">2.15866947</span><span class="p">,</span> <span class="mf">3.28550715</span><span class="p">,</span>
-       <span class="mf">1.70427778</span><span class="p">,</span> <span class="mf">0.06031119</span><span class="p">,</span> <span class="mf">2.91698321</span><span class="p">,</span> <span class="mf">3.40757027</span><span class="p">,</span> <span class="mf">5.27810114</span><span class="p">,</span>
-       <span class="mf">1.20510292</span><span class="p">,</span> <span class="mf">3.17319096</span><span class="p">,</span> <span class="mf">3.45767547</span><span class="p">,</span> <span class="mf">0.85418561</span><span class="p">,</span> <span class="mf">1.21383708</span><span class="p">,</span>
-       <span class="mf">3.35702606</span><span class="p">,</span> <span class="mf">5.17250067</span><span class="p">,</span> <span class="mf">0.30084193</span><span class="p">,</span> <span class="mf">0.87901197</span><span class="p">,</span> <span class="mf">5.22617663</span><span class="p">,</span>
-       <span class="mf">4.8960385</span> <span class="p">,</span> <span class="mf">3.79612174</span><span class="p">,</span> <span class="mf">4.33391049</span><span class="p">,</span> <span class="mf">5.17467475</span><span class="p">,</span> <span class="mf">0.67820193</span><span class="p">])</span>
-
-<span class="n">grav2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">3.73118945</span><span class="p">,</span> <span class="mf">3.73096103</span><span class="p">,</span> <span class="mf">3.73113737</span><span class="p">,</span> <span class="mf">3.74191498</span><span class="p">,</span> <span class="mf">3.68619503</span><span class="p">,</span>
-       <span class="mf">3.81699327</span><span class="p">,</span> <span class="mf">3.72366597</span><span class="p">,</span> <span class="mf">3.89230551</span><span class="p">,</span> <span class="mf">3.84651909</span><span class="p">,</span> <span class="mf">3.8524536</span> <span class="p">,</span>
-       <span class="mf">3.7554055</span> <span class="p">,</span> <span class="mf">3.78106841</span><span class="p">,</span> <span class="mf">3.83848284</span><span class="p">,</span> <span class="mf">3.76680704</span><span class="p">,</span> <span class="mf">3.88414176</span><span class="p">,</span>
-       <span class="mf">3.83952733</span><span class="p">,</span> <span class="mf">3.74779767</span><span class="p">,</span> <span class="mf">3.75062168</span><span class="p">,</span> <span class="mf">3.80714986</span><span class="p">,</span> <span class="mf">3.72374442</span><span class="p">,</span>
-       <span class="mf">3.78359435</span><span class="p">,</span> <span class="mf">3.83013861</span><span class="p">,</span> <span class="mf">3.8346595</span> <span class="p">,</span> <span class="mf">3.73991992</span><span class="p">,</span> <span class="mf">3.79014221</span><span class="p">,</span>
-       <span class="mf">3.69509128</span><span class="p">,</span> <span class="mf">3.72258986</span><span class="p">,</span> <span class="mf">3.79151917</span><span class="p">,</span> <span class="mf">3.77135452</span><span class="p">,</span> <span class="mf">3.70157168</span><span class="p">,</span>
-       <span class="mf">3.73198943</span><span class="p">,</span> <span class="mf">3.67859215</span><span class="p">,</span> <span class="mf">3.6845866</span> <span class="p">,</span> <span class="mf">3.710526</span>  <span class="p">,</span> <span class="mf">3.8280117</span> <span class="p">,</span>
-       <span class="mf">3.72519733</span><span class="p">,</span> <span class="mf">3.75715682</span><span class="p">,</span> <span class="mf">3.85364204</span><span class="p">,</span> <span class="mf">3.77982088</span><span class="p">,</span> <span class="mf">3.83838471</span><span class="p">,</span>
-       <span class="mf">3.81308665</span><span class="p">,</span> <span class="mf">3.80010148</span><span class="p">,</span> <span class="mf">3.80130834</span><span class="p">,</span> <span class="mf">3.85175057</span><span class="p">,</span> <span class="mf">3.70241209</span><span class="p">,</span>
-       <span class="mf">3.85229495</span><span class="p">,</span> <span class="mf">3.73874503</span><span class="p">,</span> <span class="mf">3.70274308</span><span class="p">,</span> <span class="mf">3.74575798</span><span class="p">,</span> <span class="mf">3.76454659</span><span class="p">,</span>
-       <span class="mf">3.74508617</span><span class="p">,</span> <span class="mf">3.73807094</span><span class="p">,</span> <span class="mf">3.83893068</span><span class="p">,</span> <span class="mf">3.88582689</span><span class="p">,</span> <span class="mf">3.8798432</span> <span class="p">,</span>
-       <span class="mf">3.78732261</span><span class="p">,</span> <span class="mf">3.72290088</span><span class="p">,</span> <span class="mf">3.89129999</span><span class="p">,</span> <span class="mf">3.77540287</span><span class="p">,</span> <span class="mf">3.94516487</span><span class="p">,</span>
-       <span class="mf">3.79603149</span><span class="p">,</span> <span class="mf">3.76113156</span><span class="p">,</span> <span class="mf">3.7558706</span> <span class="p">,</span> <span class="mf">3.74195328</span><span class="p">,</span> <span class="mf">3.69439839</span><span class="p">])</span>
-
-<span class="n">phi2</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span> <span class="mf">1.13946468</span><span class="p">,</span>  <span class="mf">0.35714157</span><span class="p">,</span>  <span class="mf">0.23806508</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.21215264</span><span class="p">,</span>  <span class="mf">0.72285022</span><span class="p">,</span>
-        <span class="mf">0.41619297</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.16780135</span><span class="p">,</span>  <span class="mf">1.52720912</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.34344049</span><span class="p">,</span>  <span class="mf">1.14525228</span><span class="p">,</span>
-        <span class="mf">0.55063908</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.82943836</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.32130114</span><span class="p">,</span>  <span class="mf">0.77698784</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.83380299</span><span class="p">,</span>
-        <span class="mf">1.16394447</span><span class="p">,</span>  <span class="mf">0.99958967</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.87066821</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.14964862</span><span class="p">,</span>  <span class="mf">1.26602771</span><span class="p">,</span>
-        <span class="mf">1.33951506</span><span class="p">,</span>  <span class="mf">0.9704844</span> <span class="p">,</span>  <span class="mf">0.34148536</span><span class="p">,</span>  <span class="mf">0.66682759</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.28135914</span><span class="p">,</span>
-        <span class="mf">0.66810759</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.99583719</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.45605069</span><span class="p">,</span>  <span class="mf">0.89024599</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.52477016</span><span class="p">,</span>
-        <span class="mf">0.21280065</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.29352483</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.44936886</span><span class="p">,</span>  <span class="mf">0.43276606</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.66223885</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">0.67484294</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.29812526</span><span class="p">,</span>  <span class="mf">0.38303915</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.52804927</span><span class="p">,</span>  <span class="mf">1.5388444</span> <span class="p">,</span>
-       <span class="o">-</span><span class="mf">0.83153636</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.21046497</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.64869686</span><span class="p">,</span>  <span class="mf">0.35493758</span><span class="p">,</span>  <span class="mf">1.014076</span>  <span class="p">,</span>
-       <span class="o">-</span><span class="mf">1.31006894</span><span class="p">,</span>  <span class="mf">1.4877279</span> <span class="p">,</span>  <span class="mf">0.31825102</span><span class="p">,</span>  <span class="mf">0.73555324</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.77181482</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">0.76682144</span><span class="p">,</span>  <span class="mf">0.90090749</span><span class="p">,</span>  <span class="mf">1.52964576</span><span class="p">,</span>  <span class="mf">0.47896563</span><span class="p">,</span>  <span class="mf">1.12170436</span><span class="p">,</span>
-       <span class="o">-</span><span class="mf">0.60216525</span><span class="p">,</span>  <span class="mf">0.83360621</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.16277322</span><span class="p">,</span>  <span class="mf">0.45357978</span><span class="p">,</span>  <span class="mf">1.25668113</span><span class="p">,</span>
-        <span class="mf">0.9661083</span> <span class="p">,</span>  <span class="mf">1.4764082</span> <span class="p">,</span>  <span class="mf">1.48656465</span><span class="p">,</span>  <span class="mf">1.4598611</span> <span class="p">,</span> <span class="o">-</span><span class="mf">1.00158781</span><span class="p">])</span>
+<span class="ne">AssertionError</span>: Use ax.errorbar for both rovers
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="too-many-points-challenge">
+<h2>3. Too many points (Challenge)<a class="headerlink" href="#too-many-points-challenge" title="Permalink to this headline">#</a></h2>
+<p>An orbiter measures <span class="math notranslate nohighlight">\(g\)</span> at 20,000 random latitudes, with an error of 0.01 m/s², much bigger than in the rover surveys. On an ordinary scatter plot the pattern is buried. Plot the measurements of <span class="math notranslate nohighlight">\(g\)</span> against latitude in three ways: small see-through points, <code class="docutils literal notranslate"><span class="pre">ax.hist2d</span></code> and <code class="docutils literal notranslate"><span class="pre">ax.hexbin</span></code> (both count the points in 2D bins, and show the counts as colours). Which shows the trend best? Can you see it in all three?</p>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Run me: the orbiter&#39;s measurements</span>
+<span class="n">lat_orbit</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arcsin</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">20000</span><span class="p">))</span>   <span class="c1"># Random points spread evenly over the sphere</span>
+<span class="n">g_orbit</span> <span class="o">=</span> <span class="n">g_model</span><span class="p">(</span><span class="n">lat_orbit</span><span class="p">)</span> <span class="o">+</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.01</span><span class="p">,</span> <span class="mi">20000</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1836,13 +1817,13 @@ This acts as a proxy for the density of datapoints, as the more overlapping poin
         <i class="fas fa-angle-left"></i>
         <div class="prev-next-info">
             <p class="prev-next-subtitle">previous</p>
-            <p class="prev-next-title">SOLUTIONS - Plotting: Review</p>
+            <p class="prev-next-title">SOLUTIONS: Plotting: review</p>
         </div>
     </a>
     <a class='right-next' id="next-link" href="CompPhys_Lect06a_02_Scatter_SOLUTIONS.html" title="next page">
     <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">SOLUTIONS - Advanced Plotting: Scatter plots</p>
+        <p class="prev-next-title">SOLUTIONS: Advanced plotting: scatter plots</p>
     </div>
     <i class="fas fa-angle-right"></i>
     </a>
