@@ -1285,7 +1285,7 @@ title="Toggle navigation"
   <div class="menu-dropdown__content">
     <ul>
       <li>
-        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/main?urlpath=lab/tree/08b/CompPhys_Lect08b_03_OptimizationExample.ipynb"
+        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/2027_rework?urlpath=lab/tree/08b/CompPhys_Lect08b_03_OptimizationExample.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1303,7 +1303,7 @@ title="Launch on Binder"
       </li>
       
       <li>
-        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/main/08b/CompPhys_Lect08b_03_OptimizationExample.ipynb"
+        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/2027_rework/08b/CompPhys_Lect08b_03_OptimizationExample.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1669,17 +1669,18 @@ Requirement already satisfied: psutil in /opt/homebrew/Caskroom/miniconda/base/e
 <p>Our first step in understanding the code is to time it. This can be done in the following way:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> main_function()
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> -n 1 -r 1 main_function()
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.11 s ± 23.4 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.18 s ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
 </pre></div>
 </div>
 </div>
 </div>
-<p>Timeit will run the code a number of times and take an average. How many times it runs the code depends on how long the code takes (though you can override these values). Here we can see that our code took about a second to run. If running this only once then this is of course trivial.</p>
+<p><code class="docutils literal notranslate"><span class="pre">%timeit</span></code> runs the code several times and takes an average. Left to itself, it chooses how many times: it keeps going until each measurement takes at least 0.2 seconds, then repeats the whole thing 7 times. For slow code that adds up quickly, so you can tell it what to do instead: <code class="docutils literal notranslate"><span class="pre">-n</span></code> sets the number of loops in each measurement, and <code class="docutils literal notranslate"><span class="pre">-r</span></code> the number of repeats. <code class="docutils literal notranslate"><span class="pre">%timeit</span> <span class="pre">-n</span> <span class="pre">1</span> <span class="pre">-r</span> <span class="pre">1</span></code> runs the code just once, which is plenty for code that takes a second; for fast code, something like <code class="docutils literal notranslate"><span class="pre">-n</span> <span class="pre">100</span> <span class="pre">-r</span> <span class="pre">3</span></code> gives a more reliable average. (On Colab, everything runs a few times slower than on a laptop, so it’s worth setting these.)</p>
+<p>Here we can see that our code took about a second to run. If running this only once then this is of course trivial.</p>
 <p><strong>Important rule of optimising: Don’t waste time optimising a block of code, unless it is slowing down your work … If others are using your code, you must think about how they might use your code though, might it be a problem in the future? There are certainly some things in the code above that are unnecessarily slow, which can be made faster just by writing the code better in the first place</strong></p>
 <p>Let’s assume though that we might need to run this code thousands of times (or hundreds of thousands of times). In that case let’s see what we can do to make it faster.</p>
 </section>
@@ -1698,22 +1699,22 @@ Requirement already satisfied: psutil in /opt/homebrew/Caskroom/miniconda/base/e
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> 
 *** Profile printout saved to text file &#39;prun0&#39;.
-         2999721 function calls in 1.203 seconds
+         2999721 function calls in 1.210 seconds
 
    Ordered by: internal time
    List reduced from 14 to 10 due to restriction &lt;10&gt;
 
    ncalls  tottime  percall  cumtime  percall filename:lineno(function)
-        1    0.327    0.327    0.327    0.327 937512555.py:29(compute_seriesproduct)
-        1    0.323    0.323    0.410    0.410 937512555.py:11(compute_cosx)
-        1    0.299    0.299    0.301    0.301 937512555.py:20(compute_invx)
-        1    0.162    0.162    0.162    0.162 937512555.py:41(compute_seriessum)
+        1    0.329    0.329    0.330    0.330 937512555.py:29(compute_seriesproduct)
+        1    0.326    0.326    0.414    0.414 937512555.py:11(compute_cosx)
+        1    0.299    0.299    0.300    0.300 937512555.py:20(compute_invx)
+        1    0.163    0.163    0.163    0.163 937512555.py:41(compute_seriessum)
   2999700    0.087    0.000    0.087    0.000 {built-in method math.cos}
         3    0.002    0.001    0.002    0.001 {built-in method numpy.zeros}
         1    0.001    0.001    0.003    0.003 937512555.py:60(__init__)
         1    0.001    0.001    0.001    0.001 {built-in method numpy.arange}
-        1    0.001    0.001    1.202    1.202 937512555.py:73(main_function)
-        1    0.000    0.000    1.203    1.203 &lt;string&gt;:1(&lt;module&gt;)
+        1    0.001    0.001    1.209    1.209 937512555.py:73(main_function)
+        1    0.000    0.000    1.210    1.210 &lt;string&gt;:1(&lt;module&gt;)
 </pre></div>
 </div>
 </div>
@@ -1732,15 +1733,15 @@ Requirement already satisfied: psutil in /opt/homebrew/Caskroom/miniconda/base/e
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>*** Profile printout saved to text file &#39;lprof0&#39;. 
 Timer unit: 1e-09 s
 
-Total time: 1.73888 s
-File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_33452/937512555.py
+Total time: 1.70494 s
+File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_60660/937512555.py
 Function: main_function at line 73
 
 Line #      Hits         Time  Per Hit   % Time  Line Contents
 ==============================================================
     73                                           def main_function(class_type=Integrator):
-    74         1    3280000.0 3280000.0      0.2      intgr = class_type(1, 10000, 1./300.)
-    75         1 1735603000.0 1735603000.0     99.8      return intgr.generate_integral()
+    74         1    4023000.0 4023000.0      0.2      intgr = class_type(1, 10000, 1./300.)
+    75         1 1700914000.0 1700914000.0     99.8      return intgr.generate_integral()
 </pre></div>
 </div>
 </div>
@@ -1759,8 +1760,8 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>*** Profile printout saved to text file &#39;lprof0&#39;. 
 Timer unit: 1e-09 s
 
-Total time: 0.716354 s
-File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_33452/937512555.py
+Total time: 0.691592 s
+File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_60660/937512555.py
 Function: compute_cosx at line 11
 
 Line #      Hits         Time  Per Hit   % Time  Line Contents
@@ -1769,10 +1770,10 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
     12                                                   &quot;&quot;&quot;
     13                                                   Computes cos(t) for all values in tseries
     14                                                   &quot;&quot;&quot;
-    15         1     903000.0 903000.0      0.1          cosx = numpy.zeros(len(tseries))
-    16   2999700  243944000.0     81.3     34.1          for idx, tval in enumerate(tseries):
-    17   2999700  471507000.0    157.2     65.8              cosx[idx] = math.cos(tseries[idx])
-    18         1          0.0      0.0      0.0          return cosx
+    15         1    1042000.0 1042000.0      0.2          cosx = numpy.zeros(len(tseries))
+    16   2999700  236864000.0     79.0     34.2          for idx, tval in enumerate(tseries):
+    17   2999700  453685000.0    151.2     65.6              cosx[idx] = math.cos(tseries[idx])
+    18         1       1000.0   1000.0      0.0          return cosx
 </pre></div>
 </div>
 </div>
@@ -1849,22 +1850,22 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> 
 *** Profile printout saved to text file &#39;prun0&#39;.
-         19 function calls in 0.791 seconds
+         19 function calls in 0.792 seconds
 
    Ordered by: internal time
    List reduced from 13 to 10 due to restriction &lt;10&gt;
 
    ncalls  tottime  percall  cumtime  percall filename:lineno(function)
-        1    0.333    0.333    0.333    0.333 937512555.py:29(compute_seriesproduct)
-        1    0.293    0.293    0.293    0.293 937512555.py:20(compute_invx)
+        1    0.332    0.332    0.332    0.332 937512555.py:29(compute_seriesproduct)
+        1    0.295    0.295    0.295    0.295 937512555.py:20(compute_invx)
         1    0.154    0.154    0.154    0.154 937512555.py:41(compute_seriessum)
         1    0.007    0.007    0.007    0.007 2339633129.py:3(compute_cosx)
         1    0.002    0.002    0.003    0.003 937512555.py:60(__init__)
         1    0.001    0.001    0.001    0.001 {built-in method numpy.arange}
-        1    0.001    0.001    0.790    0.790 937512555.py:73(main_function)
-        1    0.000    0.000    0.791    0.791 &lt;string&gt;:1(&lt;module&gt;)
+        1    0.001    0.001    0.792    0.792 937512555.py:73(main_function)
+        1    0.000    0.000    0.792    0.792 &lt;string&gt;:1(&lt;module&gt;)
         2    0.000    0.000    0.000    0.000 {built-in method numpy.zeros}
-        1    0.000    0.000    0.786    0.786 937512555.py:50(generate_integral)
+        1    0.000    0.000    0.792    0.792 {built-in method builtins.exec}
 </pre></div>
 </div>
 </div>
@@ -1905,22 +1906,22 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span> 
 *** Profile printout saved to text file &#39;prun0&#39;.
-         16 function calls in 0.014 seconds
+         16 function calls in 0.015 seconds
 
    Ordered by: internal time
    List reduced from 15 to 10 due to restriction &lt;10&gt;
 
    ncalls  tottime  percall  cumtime  percall filename:lineno(function)
-        1    0.007    0.007    0.007    0.007 2339633129.py:3(compute_cosx)
-        1    0.002    0.002    0.003    0.003 937512555.py:60(__init__)
-        1    0.001    0.001    0.001    0.001 2631616634.py:4(compute_invx)
-        1    0.001    0.001    0.001    0.001 {built-in method numpy.arange}
+        1    0.008    0.008    0.008    0.008 2339633129.py:3(compute_cosx)
+        1    0.002    0.002    0.004    0.004 937512555.py:60(__init__)
+        1    0.002    0.002    0.002    0.002 {built-in method numpy.arange}
+        1    0.002    0.002    0.002    0.002 2631616634.py:4(compute_invx)
         1    0.001    0.001    0.001    0.001 2631616634.py:10(compute_seriesproduct)
-        1    0.000    0.000    0.013    0.013 937512555.py:73(main_function)
+        1    0.000    0.000    0.015    0.015 937512555.py:73(main_function)
         1    0.000    0.000    0.000    0.000 {method &#39;reduce&#39; of &#39;numpy.ufunc&#39; objects}
-        1    0.000    0.000    0.014    0.014 &lt;string&gt;:1(&lt;module&gt;)
-        1    0.000    0.000    0.014    0.014 {built-in method builtins.exec}
-        1    0.000    0.000    0.000    0.000 {method &#39;sum&#39; of &#39;numpy.ndarray&#39; objects}
+        1    0.000    0.000    0.015    0.015 &lt;string&gt;:1(&lt;module&gt;)
+        1    0.000    0.000    0.015    0.015 {built-in method builtins.exec}
+        1    0.000    0.000    0.010    0.010 937512555.py:50(generate_integral)
 </pre></div>
 </div>
 </div>
@@ -1933,11 +1934,11 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <span class="c1"># Expect my macbook to be faster, and to perhaps have different performance gains!!</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;With original code&quot;</span><span class="p">)</span>
-<span class="o">%</span><span class="k">timeit</span> main_function(class_type=Integrator)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 1 main_function(class_type=Integrator)
 <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;With vectorized cosine function&quot;</span><span class="p">)</span>
-<span class="o">%</span><span class="k">timeit</span> main_function(class_type=IntegratorMk2)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 1 main_function(class_type=IntegratorMk2)
 <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;With vectorized product, inverse and sum functions&quot;</span><span class="p">)</span>
-<span class="o">%</span><span class="k">timeit</span> main_function(class_type=IntegratorMk3)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 main_function(class_type=IntegratorMk3)
 </pre></div>
 </div>
 </div>
@@ -1945,15 +1946,13 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>With original code
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.11 s ± 12.8 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.14 s ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
 With vectorized cosine function
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>793 ms ± 7.19 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>803 ms ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
 With vectorized product, inverse and sum functions
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>12.9 ms ± 101 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+13.9 ms ± 402 µs per loop (mean ± std. dev. of 3 runs, 1 loop each)
 </pre></div>
 </div>
 </div>
@@ -2035,7 +2034,7 @@ All three versions agree with the exact answer.
         requestKernel: true,
         binderOptions: {
             repo: "icg-gravwaves/U24568_Computational_Physics",
-            ref: "main",
+            ref: "2027_rework",
         },
         codeMirrorConfig: {
             theme: "abcdef",

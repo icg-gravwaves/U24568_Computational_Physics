@@ -1285,7 +1285,7 @@ title="Toggle navigation"
   <div class="menu-dropdown__content">
     <ul>
       <li>
-        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/main?urlpath=lab/tree/08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.ipynb"
+        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/2027_rework?urlpath=lab/tree/08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1303,7 +1303,7 @@ title="Launch on Binder"
       </li>
       
       <li>
-        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/main/08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.ipynb"
+        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/2027_rework/08a/CompPhys_Lect08a_01_NaiveHighPassFilter_SOLUTION.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1751,19 +1751,17 @@ title="Print to PDF"
 <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Same answer?&quot;</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">my_dft</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">fft</span><span class="o">.</span><span class="n">fft</span><span class="p">(</span><span class="n">x</span><span class="p">)))</span>
 
 <span class="n">x_long</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">normal</span><span class="p">(</span><span class="n">size</span><span class="o">=</span><span class="mi">1024</span><span class="p">)</span>
-<span class="o">%</span><span class="k">timeit</span> my_dft(x_long)
-<span class="o">%</span><span class="k">timeit</span> np.fft.fft(x_long)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 my_dft(x_long)
+<span class="o">%</span><span class="k">timeit</span> -n 10000 -r 3 np.fft.fft(x_long)
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Same answer? True
+14.1 ms ± 83.7 µs per loop (mean ± std. dev. of 3 runs, 1 loop each)
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>14.2 ms ± 99.8 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>4.18 µs ± 135 ns per loop (mean ± std. dev. of 7 runs, 100,000 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>4.02 µs ± 10.4 ns per loop (mean ± std. dev. of 3 runs, 10,000 loops each)
 </pre></div>
 </div>
 </div>
@@ -1801,7 +1799,7 @@ title="Print to PDF"
         requestKernel: true,
         binderOptions: {
             repo: "icg-gravwaves/U24568_Computational_Physics",
-            ref: "main",
+            ref: "2027_rework",
         },
         codeMirrorConfig: {
             theme: "abcdef",

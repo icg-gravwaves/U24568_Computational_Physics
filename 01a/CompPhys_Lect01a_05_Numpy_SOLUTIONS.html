@@ -1285,7 +1285,7 @@ title="Toggle navigation"
   <div class="menu-dropdown__content">
     <ul>
       <li>
-        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/main?urlpath=lab/tree/01a/CompPhys_Lect01a_05_Numpy_SOLUTIONS.ipynb"
+        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/2027_rework?urlpath=lab/tree/01a/CompPhys_Lect01a_05_Numpy_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1303,7 +1303,7 @@ title="Launch on Binder"
       </li>
       
       <li>
-        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/main/01a/CompPhys_Lect01a_05_Numpy_SOLUTIONS.ipynb"
+        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/2027_rework/01a/CompPhys_Lect01a_05_Numpy_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -2000,8 +2000,8 @@ Error: &#39;tuple&#39; object has no attribute &#39;append&#39;
         <span class="n">total</span> <span class="o">=</span> <span class="n">total</span> <span class="o">+</span> <span class="n">value</span><span class="o">**</span><span class="mi">2</span>
     <span class="k">return</span> <span class="n">total</span>
 
-<span class="o">%</span><span class="k">timeit</span> loop_sum_of_squares(x)
-<span class="o">%</span><span class="k">timeit</span> np.sum(x**2)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 loop_sum_of_squares(x)
+<span class="o">%</span><span class="k">timeit</span> -n 100 -r 3 np.sum(x**2)
 <span class="c1"># Typically about 100 times faster.</span>
 </pre></div>
 </div>
@@ -2011,10 +2011,13 @@ Error: &#39;tuple&#39; object has no attribute &#39;append&#39;
 True
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>60 ms ± 524 µs per loop (mean ± std. dev. of 7 runs, 10 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>61 ms ± 434 µs per loop (mean ± std. dev. of 3 runs, 1 loop each)
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>552 µs ± 7.94 µs per loop (mean ± std. dev. of 7 runs, 1,000 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>
+</pre></div>
+</div>
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>540 µs ± 10.2 µs per loop (mean ± std. dev. of 3 runs, 100 loops each)
 </pre></div>
 </div>
 </div>
@@ -2037,7 +2040,7 @@ True
         requestKernel: true,
         binderOptions: {
             repo: "icg-gravwaves/U24568_Computational_Physics",
-            ref: "main",
+            ref: "2027_rework",
         },
         codeMirrorConfig: {
             theme: "abcdef",

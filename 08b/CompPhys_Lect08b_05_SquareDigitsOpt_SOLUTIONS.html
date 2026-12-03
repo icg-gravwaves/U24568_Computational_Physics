@@ -1283,7 +1283,7 @@ title="Toggle navigation"
   <div class="menu-dropdown__content">
     <ul>
       <li>
-        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/main?urlpath=lab/tree/08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.ipynb"
+        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/2027_rework?urlpath=lab/tree/08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1301,7 +1301,7 @@ title="Launch on Binder"
       </li>
       
       <li>
-        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/main/08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.ipynb"
+        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/2027_rework/08b/CompPhys_Lect08b_05_SquareDigitsOpt_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1642,7 +1642,7 @@ square_digits(612) gives: 16   Should be 16
 <p><strong>Exercise 1.1.</strong> Use <code class="docutils literal notranslate"><span class="pre">%timeit</span></code> to find how long <code class="docutils literal notranslate"><span class="pre">square_digits(very_long_integer)</span></code> takes. <strong>Predict first</strong> which line will take the most time, then use <code class="docutils literal notranslate"><span class="pre">%lprun</span></code> to find out (as in 8b_03). Were you right?</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> square_digits(very_long_integer)
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> -n 10000 -r 3 square_digits(very_long_integer)
 
 <span class="o">%</span><span class="k">lprun</span> -T lprof0 -f square_digits square_digits(very_long_integer)
 <span class="nb">print</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s1">&#39;lprof0&#39;</span><span class="p">,</span> <span class="s1">&#39;r&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
@@ -1651,13 +1651,13 @@ square_digits(612) gives: 16   Should be 16
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6.95 µs ± 31.9 ns per loop (mean ± std. dev. of 7 runs, 100,000 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>7.54 µs ± 388 ns per loop (mean ± std. dev. of 3 runs, 10,000 loops each)
 
 *** Profile printout saved to text file &#39;lprof0&#39;. 
 Timer unit: 1e-09 s
 
-Total time: 2e-05 s
-File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_35514/1613724339.py
+Total time: 1.9e-05 s
+File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_61110/1613724339.py
 Function: square_digits at line 2
 
 Line #      Hits         Time  Per Hit   % Time  Line Contents
@@ -1665,7 +1665,7 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
      2                                           def square_digits(input_number):
      3                                           
      4                                               # Initialize by setting the list of outputs equal to the input
-     5         1       1000.0   1000.0      5.0      output_list = [input_number]
+     5         1          0.0      0.0      0.0      output_list = [input_number]
      6                                               # And setting the last_number variable to the input
      7         1          0.0      0.0      0.0      last_number = input_number
      8                                           
@@ -1673,24 +1673,24 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
     10                                               while True:
     11                                                   # Step one: We must identify the digits of last_number
     12                                                   # Cast to a string
-    13        12       2000.0    166.7     10.0          last_number = str(last_number)
+    13        12       3000.0    250.0     15.8          last_number = str(last_number)
     14                                                   # And then convert to a list of integers. We do this using a list comprehension, which is powerful, but not fast
-    15        12       8000.0    666.7     40.0          digits = [int(digit) for digit in last_number]
+    15        12       8000.0    666.7     42.1          digits = [int(digit) for digit in last_number]
     16                                                   # So if last_number is 49120 then digits = [4,9,1,2,0]
     17                                           
     18                                                   # We can then sum the digits squared using another list comprehension
     19                                                   # digits = [4,9,1,2,0] -&gt; 16 + 81 + 1 + 4 = 102
-    20        12       5000.0    416.7     25.0          digit_squared_sum = sum([digit*digit for digit in digits])
+    20        12       5000.0    416.7     26.3          digit_squared_sum = sum([digit*digit for digit in digits])
     21                                           
     22                                                   # Is this value already in the list?
-    23        11       2000.0    181.8     10.0          if digit_squared_sum in output_list:
+    23        11       2000.0    181.8     10.5          if digit_squared_sum in output_list:
     24                                                       # Add this value and then exit
     25         1          0.0      0.0      0.0              output_list.append(digit_squared_sum)
     26         1          0.0      0.0      0.0              break
     27                                                   else:
     28                                                       # Else add the value and then continue
-    29        11       2000.0    181.8     10.0              output_list.append(digit_squared_sum)
-    30        11          0.0      0.0      0.0              last_number = digit_squared_sum
+    29        11          0.0      0.0      0.0              output_list.append(digit_squared_sum)
+    30        11       1000.0     90.9      5.3              last_number = digit_squared_sum
     31                                           
     32         1          0.0      0.0      0.0      return len(output_list)
 </pre></div>
@@ -1722,7 +1722,7 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> square_digits_withoutstr(very_long_integer)
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> -n 10000 -r 3 square_digits_withoutstr(very_long_integer)
 
 <span class="o">%</span><span class="k">lprun</span> -T lprof0 -f square_digits_withoutstr square_digits_withoutstr(very_long_integer)
 <span class="nb">print</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s1">&#39;lprof0&#39;</span><span class="p">,</span> <span class="s1">&#39;r&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
@@ -1732,31 +1732,31 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>4.24 µs ± 36.2 ns per loop (mean ± std. dev. of 7 runs, 100,000 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>3.99 µs ± 40.1 ns per loop (mean ± std. dev. of 3 runs, 10,000 loops each)
 
 *** Profile printout saved to text file &#39;lprof0&#39;. 
 Timer unit: 1e-09 s
 
-Total time: 2e-05 s
-File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_35514/901232160.py
+Total time: 2.2e-05 s
+File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_61110/901232160.py
 Function: square_digits_withoutstr at line 3
 
 Line #      Hits         Time  Per Hit   % Time  Line Contents
 ==============================================================
      3                                           def square_digits_withoutstr(input_number):
      4                                           
-     5         1          0.0      0.0      0.0      cur = input_number
-     6         1          0.0      0.0      0.0      was = set()
+     5         1       1000.0   1000.0      4.5      cur = input_number
+     6         1       1000.0   1000.0      4.5      was = set()
      7                                           
      8        12          0.0      0.0      0.0      while not (cur in was):
-     9        12       1000.0     83.3      5.0          was.add(cur)
-    10        12       2000.0    166.7     10.0          nxt = 0
-    11        55       7000.0    127.3     35.0          while cur &gt; 0:
-    12        55       6000.0    109.1     30.0              nxt += (cur % 10) * (cur % 10)
-    13        55       3000.0     54.5     15.0              cur //= 10
-    14        12       1000.0     83.3      5.0          cur = nxt
+     9        12       1000.0     83.3      4.5          was.add(cur)
+    10        12       2000.0    166.7      9.1          nxt = 0
+    11        55       9000.0    163.6     40.9          while cur &gt; 0:
+    12        55       5000.0     90.9     22.7              nxt += (cur % 10) * (cur % 10)
+    13        55       1000.0     18.2      4.5              cur //= 10
+    14        12       1000.0     83.3      4.5          cur = nxt
     15                                           
-    16         1          0.0      0.0      0.0      return len(was) + 1
+    16         1       1000.0   1000.0      4.5      return len(was) + 1
 </pre></div>
 </div>
 </div>
@@ -1786,8 +1786,8 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">very_long_integer</span> <span class="o">=</span> <span class="mi">2</span><span class="o">**</span><span class="mi">100000</span>
 
-<span class="o">%</span><span class="k">timeit</span> square_digits(very_long_integer)
-<span class="o">%</span><span class="k">timeit</span> square_digits_withoutstr(very_long_integer)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 square_digits(very_long_integer)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 1 square_digits_withoutstr(very_long_integer)
 <span class="c1"># Now the string version is about 50 times faster! For the arithmetic version, each cur % 10 and</span>
 <span class="c1"># cur //= 10 on a 30000-digit number has to work through the whole number, and it does that 30000 times.</span>
 <span class="c1"># Python&#39;s conversion to a string is much better optimised than that.</span>
@@ -1795,10 +1795,10 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>11 ms ± 39.6 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>10.7 ms ± 93.6 µs per loop (mean ± std. dev. of 3 runs, 1 loop each)
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>533 ms ± 4.72 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>535 ms ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
 </pre></div>
 </div>
 </div>
@@ -1830,8 +1830,8 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>*** Profile printout saved to text file &#39;lprof0&#39;. 
 Timer unit: 1e-09 s
 
-Total time: 0.012022 s
-File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_35514/1613724339.py
+Total time: 0.012066 s
+File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_61110/1613724339.py
 Function: square_digits at line 2
 
 Line #      Hits         Time  Per Hit   % Time  Line Contents
@@ -1847,14 +1847,14 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
     10                                               while True:
     11                                                   # Step one: We must identify the digits of last_number
     12                                                   # Cast to a string
-    13        18    8950000.0 497222.2     74.4          last_number = str(last_number)
+    13        18    8907000.0 494833.3     73.8          last_number = str(last_number)
     14                                                   # And then convert to a list of integers. We do this using a list comprehension, which is powerful, but not fast
-    15        18    1895000.0 105277.8     15.8          digits = [int(digit) for digit in last_number]
+    15        18    1927000.0 107055.6     16.0          digits = [int(digit) for digit in last_number]
     16                                                   # So if last_number is 49120 then digits = [4,9,1,2,0]
     17                                           
     18                                                   # We can then sum the digits squared using another list comprehension
     19                                                   # digits = [4,9,1,2,0] -&gt; 16 + 81 + 1 + 4 = 102
-    20        18    1171000.0  65055.6      9.7          digit_squared_sum = sum([digit*digit for digit in digits])
+    20        18    1227000.0  68166.7     10.2          digit_squared_sum = sum([digit*digit for digit in digits])
     21                                           
     22                                                   # Is this value already in the list?
     23        17       3000.0    176.5      0.0          if digit_squared_sum in output_list:
@@ -1863,7 +1863,7 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
     26         1          0.0      0.0      0.0              break
     27                                                   else:
     28                                                       # Else add the value and then continue
-    29        17       3000.0    176.5      0.0              output_list.append(digit_squared_sum)
+    29        17       2000.0    117.6      0.0              output_list.append(digit_squared_sum)
     30        17          0.0      0.0      0.0              last_number = digit_squared_sum
     31                                           
     32         1          0.0      0.0      0.0      return len(output_list)
@@ -1872,8 +1872,8 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>*** Profile printout saved to text file &#39;lprof0&#39;. 
 Timer unit: 1e-09 s
 
-Total time: 0.538813 s
-File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_35514/901232160.py
+Total time: 0.558323 s
+File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_61110/901232160.py
 Function: square_digits_withoutstr at line 3
 
 Line #      Hits         Time  Per Hit   % Time  Line Contents
@@ -1883,13 +1883,13 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
      5         1          0.0      0.0      0.0      cur = input_number
      6         1          0.0      0.0      0.0      was = set()
      7                                           
-     8        18       6000.0    333.3      0.0      while not (cur in was):
-     9        18      12000.0    666.7      0.0          was.add(cur)
-    10        18          0.0      0.0      0.0          nxt = 0
-    11     30142    1695000.0     56.2      0.3          while cur &gt; 0:
-    12     30142  357813000.0  11870.9     66.4              nxt += (cur % 10) * (cur % 10)
-    13     30142  179285000.0   5948.0     33.3              cur //= 10
-    14        18          0.0      0.0      0.0          cur = nxt
+     8        18       4000.0    222.2      0.0      while not (cur in was):
+     9        18       7000.0    388.9      0.0          was.add(cur)
+    10        18       1000.0     55.6      0.0          nxt = 0
+    11     30142    1639000.0     54.4      0.3          while cur &gt; 0:
+    12     30142  371115000.0  12312.2     66.5              nxt += (cur % 10) * (cur % 10)
+    13     30142  185553000.0   6156.0     33.2              cur //= 10
+    14        18       2000.0    111.1      0.0          cur = nxt
     15                                           
     16         1       2000.0   2000.0      0.0      return len(was) + 1
 Digits in the starting number: 30103
@@ -1915,7 +1915,7 @@ The number after the first step: 854128
         requestKernel: true,
         binderOptions: {
             repo: "icg-gravwaves/U24568_Computational_Physics",
-            ref: "main",
+            ref: "2027_rework",
         },
         codeMirrorConfig: {
             theme: "abcdef",

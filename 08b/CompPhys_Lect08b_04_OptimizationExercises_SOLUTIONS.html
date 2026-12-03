@@ -1285,7 +1285,7 @@ title="Toggle navigation"
   <div class="menu-dropdown__content">
     <ul>
       <li>
-        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/main?urlpath=lab/tree/08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.ipynb"
+        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/2027_rework?urlpath=lab/tree/08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1303,7 +1303,7 @@ title="Launch on Binder"
       </li>
       
       <li>
-        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/main/08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.ipynb"
+        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/2027_rework/08b/CompPhys_Lect08b_04_OptimizationExercises_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1589,8 +1589,8 @@ title="Print to PDF"
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> compute_sin_tseries()
-<span class="o">%</span><span class="k">timeit</span> compute_sin_tseries2()
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> -n 1 -r 1 compute_sin_tseries()
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 compute_sin_tseries2()
 <span class="c1"># math.sin is about 3 times faster in a loop. Every call to a numpy function has a fixed overhead</span>
 <span class="c1"># (checking what its input is, making an output, ...). That&#39;s tiny compared with the work for a big</span>
 <span class="c1"># array, but big compared with the work for one number. math.sin only works on single numbers, so it</span>
@@ -1600,19 +1600,17 @@ title="Print to PDF"
     <span class="n">tseries</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">10000</span><span class="p">,</span> <span class="mf">1.</span><span class="o">/</span><span class="mf">100.</span><span class="p">)</span>
     <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">tseries</span><span class="p">)</span>
 
-<span class="o">%</span><span class="k">timeit</span> compute_sin_tseries_fast()
+<span class="o">%</span><span class="k">timeit</span> -n 10 -r 3 compute_sin_tseries_fast()
 <span class="c1"># Tens of times faster than even the math.sin loop: the loop now runs in compiled code inside numpy.</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>290 ms ± 4.1 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>308 ms ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>95.4 ms ± 1.01 ms per loop (mean ± std. dev. of 7 runs, 10 loops each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2.83 ms ± 32.2 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>91.9 ms ± 2.08 ms per loop (mean ± std. dev. of 3 runs, 1 loop each)
+2.9 ms ± 56.6 µs per loop (mean ± std. dev. of 3 runs, 10 loops each)
 </pre></div>
 </div>
 </div>
@@ -1627,7 +1625,7 @@ title="Print to PDF"
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good! Your version is 35 times faster than the math.sin loop.
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good! Your version is 32 times faster than the math.sin loop.
 </pre></div>
 </div>
 </div>
@@ -1650,24 +1648,22 @@ title="Print to PDF"
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> compute_decay()
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 compute_decay()
 
 <span class="k">def</span> <span class="nf">compute_decay_fast</span><span class="p">():</span>
     <span class="n">tau</span> <span class="o">=</span> <span class="mf">1000.</span>
     <span class="n">tseries</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">10000</span><span class="p">,</span> <span class="mf">1.</span><span class="o">/</span><span class="mf">100.</span><span class="p">)</span>
     <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">exp</span><span class="p">(</span><span class="o">-</span><span class="n">tseries</span> <span class="o">/</span> <span class="n">tau</span><span class="p">)</span>
 
-<span class="o">%</span><span class="k">timeit</span> compute_decay_fast()
+<span class="o">%</span><span class="k">timeit</span> -n 10 -r 3 compute_decay_fast()
 <span class="c1"># About 40 times faster. (math.e ** (-tseries / tau) also works on the whole array, but np.exp is a</span>
 <span class="c1"># little faster, and clearer.)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>132 ms ± 699 µs per loop (mean ± std. dev. of 7 runs, 10 loops each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>3.37 ms ± 58.3 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>129 ms ± 1.09 ms per loop (mean ± std. dev. of 3 runs, 1 loop each)
+3.54 ms ± 5.76 µs per loop (mean ± std. dev. of 3 runs, 10 loops each)
 </pre></div>
 </div>
 </div>
@@ -1681,7 +1677,7 @@ title="Print to PDF"
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good! Your version is 40 times faster.
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Looks good! Your version is 39 times faster.
 </pre></div>
 </div>
 </div>
@@ -1736,7 +1732,7 @@ title="Print to PDF"
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> sum_2d_array_to_1d(input_data)
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> -n 1 -r 1 sum_2d_array_to_1d(input_data)
 
 <span class="c1"># Step 1: remove the inner loop</span>
 <span class="k">def</span> <span class="nf">sum_2d_array_to_1d_one_loop</span><span class="p">(</span><span class="n">input_data</span><span class="p">):</span>
@@ -1749,20 +1745,18 @@ title="Print to PDF"
 <span class="k">def</span> <span class="nf">sum_2d_array_to_1d_fast</span><span class="p">(</span><span class="n">input_data</span><span class="p">):</span>
     <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">input_data</span><span class="p">,</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 
-<span class="o">%</span><span class="k">timeit</span> sum_2d_array_to_1d_one_loop(input_data)
-<span class="o">%</span><span class="k">timeit</span> sum_2d_array_to_1d_fast(input_data)
+<span class="o">%</span><span class="k">timeit</span> -n 10 -r 3 sum_2d_array_to_1d_one_loop(input_data)
+<span class="o">%</span><span class="k">timeit</span> -n 100 -r 3 sum_2d_array_to_1d_fast(input_data)
 <span class="c1"># Removing the inner loop makes it over 100 times faster; removing both, several hundred times faster.</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>377 ms ± 2.55 ms per loop (mean ± std. dev. of 7 runs, 1 loop each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>393 ms ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
+2.83 ms ± 29.4 µs per loop (mean ± std. dev. of 3 runs, 10 loops each)
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2.8 ms ± 21 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>487 µs ± 3.28 µs per loop (mean ± std. dev. of 7 runs, 1,000 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>488 µs ± 834 ns per loop (mean ± std. dev. of 3 runs, 100 loops each)
 </pre></div>
 </div>
 </div>
@@ -1822,20 +1816,18 @@ title="Print to PDF"
 <span class="k">def</span> <span class="nf">compute_cross_correlation_fast</span><span class="p">(</span><span class="n">signal</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">correlate</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">signal</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;valid&quot;</span><span class="p">)</span>
 
-<span class="o">%</span><span class="k">timeit</span> compute_cross_correlation_one_loop(signal, data)
-<span class="o">%</span><span class="k">timeit</span> compute_cross_correlation_fast(signal, data)
+<span class="o">%</span><span class="k">timeit</span> -n 10 -r 3 compute_cross_correlation_one_loop(signal, data)
+<span class="o">%</span><span class="k">timeit</span> -n 10 -r 3 compute_cross_correlation_fast(signal, data)
 <span class="c1"># About 150 times faster with one loop, and several hundred times faster with np.correlate.</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.07 s ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.05 s ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6.97 ms ± 43.5 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2.45 ms ± 23.5 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>6.98 ms ± 22.7 µs per loop (mean ± std. dev. of 3 runs, 10 loops each)
+2.39 ms ± 17.4 µs per loop (mean ± std. dev. of 3 runs, 10 loops each)
 </pre></div>
 </div>
 </div>
@@ -1876,10 +1868,10 @@ title="Print to PDF"
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">x_array</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">random</span><span class="p">(</span><span class="mi">1_000_000</span><span class="p">)</span>
 <span class="n">x_list</span> <span class="o">=</span> <span class="n">x_array</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
 
-<span class="o">%</span><span class="k">timeit</span> sum(x_list)
-<span class="o">%</span><span class="k">timeit</span> sum(x_array)
-<span class="o">%</span><span class="k">timeit</span> np.sum(x_array)
-<span class="o">%</span><span class="k">timeit</span> np.sum(x_list)
+<span class="o">%</span><span class="k">timeit</span> -n 10 -r 3 sum(x_list)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 sum(x_array)
+<span class="o">%</span><span class="k">timeit</span> -n 100 -r 3 np.sum(x_array)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 np.sum(x_list)
 <span class="c1"># np.sum on an array is by far the fastest: one call, and the loop runs in compiled code.</span>
 <span class="c1"># sum on a list is next: a Python loop, but over simple Python floats.</span>
 <span class="c1"># np.sum on a list must first convert the whole list into an array, which costs more than the sum.</span>
@@ -1890,16 +1882,14 @@ title="Print to PDF"
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.94 ms ± 15.6 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.9 ms ± 8.85 µs per loop (mean ± std. dev. of 3 runs, 10 loops each)
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>30.7 ms ± 371 µs per loop (mean ± std. dev. of 7 runs, 10 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>30 ms ± 516 µs per loop (mean ± std. dev. of 3 runs, 1 loop each)
+119 µs ± 851 ns per loop (mean ± std. dev. of 3 runs, 100 loops each)
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>120 µs ± 1.37 µs per loop (mean ± std. dev. of 7 runs, 10,000 loops each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>16.2 ms ± 179 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>16.9 ms ± 734 µs per loop (mean ± std. dev. of 3 runs, 1 loop each)
 </pre></div>
 </div>
 </div>
@@ -1930,11 +1920,11 @@ title="Print to PDF"
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Signal length 1024: agree? True
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  np.correlate:          0.2694 s
-  scipy.signal.correlate: 0.0181 s
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>  np.correlate:          0.2657 s
+  scipy.signal.correlate: 0.0182 s
 Signal length 64: agree? True
-  np.correlate:          0.0104 s
-  scipy.signal.correlate: 0.0176 s
+  np.correlate:          0.0106 s
+  scipy.signal.correlate: 0.0185 s
 </pre></div>
 </div>
 </div>
@@ -1947,7 +1937,7 @@ Signal length 64: agree? True
         requestKernel: true,
         binderOptions: {
             repo: "icg-gravwaves/U24568_Computational_Physics",
-            ref: "main",
+            ref: "2027_rework",
         },
         codeMirrorConfig: {
             theme: "abcdef",

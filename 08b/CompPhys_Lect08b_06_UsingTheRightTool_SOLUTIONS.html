@@ -1285,7 +1285,7 @@ title="Toggle navigation"
   <div class="menu-dropdown__content">
     <ul>
       <li>
-        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/main?urlpath=lab/tree/08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.ipynb"
+        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/2027_rework?urlpath=lab/tree/08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1303,7 +1303,7 @@ title="Launch on Binder"
       </li>
       
       <li>
-        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/main/08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.ipynb"
+        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/2027_rework/08b/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1650,26 +1650,24 @@ Requirement already satisfied: psutil in /opt/homebrew/Caskroom/miniconda/base/e
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> -n 1 -r 1 compute_sum_nested(x, y)
-<span class="o">%</span><span class="k">timeit</span> compute_sum_reordered(x, y)
+<span class="o">%</span><span class="k">timeit</span> -n 100 -r 3 compute_sum_reordered(x, y)
 <span class="c1"># N x M = 4 million operations against N + M = 4000: we&#39;d expect about 1000 times faster, and it&#39;s</span>
 <span class="c1"># roughly that (each operation isn&#39;t exactly the same cost).</span>
 
 <span class="k">def</span> <span class="nf">compute_sum_numpy</span><span class="p">(</span><span class="n">arrx</span><span class="p">,</span> <span class="n">arry</span><span class="p">):</span>
     <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="n">arry</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">arrx</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span> <span class="o">+</span> <span class="nb">len</span><span class="p">(</span><span class="n">arrx</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">arry</span><span class="o">**</span><span class="mi">2</span><span class="p">)</span>
 
-<span class="o">%</span><span class="k">timeit</span> compute_sum_numpy(x, y)
+<span class="o">%</span><span class="k">timeit</span> -n 10000 -r 3 compute_sum_numpy(x, y)
 <span class="c1"># Another ~100 times faster: the same number of operations, but in numpy&#39;s compiled code.</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>675 ms ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>652 ms ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
+414 µs ± 4.77 µs per loop (mean ± std. dev. of 3 runs, 100 loops each)
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>421 µs ± 12.6 µs per loop (mean ± std. dev. of 7 runs, 1,000 loops each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>3.71 µs ± 68.8 ns per loop (mean ± std. dev. of 7 runs, 100,000 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>3.61 µs ± 38.1 ns per loop (mean ± std. dev. of 3 runs, 10,000 loops each)
 </pre></div>
 </div>
 </div>
@@ -1728,14 +1726,14 @@ Requirement already satisfied: psutil in /opt/homebrew/Caskroom/miniconda/base/e
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.09 s ± 1.85 ms per loop (mean ± std. dev. of 3 runs, 1 loop each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.09 s ± 1.91 ms per loop (mean ± std. dev. of 3 runs, 1 loop each)
 </pre></div>
 </div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>*** Profile printout saved to text file &#39;lprof0&#39;. 
 Timer unit: 1e-09 s
 
-Total time: 1.10824 s
-File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_36029/6401118.py
+Total time: 1.10135 s
+File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_61295/6401118.py
 Function: identify_common_elements at line 5
 
 Line #      Hits         Time  Per Hit   % Time  Line Contents
@@ -1743,10 +1741,10 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
      5                                           def identify_common_elements(list_1, list_2):
      6         1          0.0      0.0      0.0      common_elements = []
      7                                               # Let&#39;s just write a for loop, and for every element check if it&#39;s in list_2
-     8    100000   10688000.0    106.9      1.0      for elem in list_1:
-     9     98962 1097318000.0  11088.3     99.0          if elem in list_2:
-    10      1038     232000.0    223.5      0.0              common_elements.append(elem)
-    11         1       1000.0   1000.0      0.0      return common_elements
+     8    100000   11735000.0    117.3      1.1      for elem in list_1:
+     9     98962 1089449000.0  11008.8     98.9          if elem in list_2:
+    10      1038     166000.0    159.9      0.0              common_elements.append(elem)
+    11         1          0.0      0.0      0.0      return common_elements
 </pre></div>
 </div>
 </div>
@@ -1774,7 +1772,7 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <p><strong>Exercise 2.2.</strong> Again use <code class="docutils literal notranslate"><span class="pre">%timeit</span></code> and <code class="docutils literal notranslate"><span class="pre">%lprun</span></code> to profile this code. Then run the check, to make sure both versions find the same elements.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> identify_common_elements_with_a_set(list_a, list_b)
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> -n 10 -r 3 identify_common_elements_with_a_set(list_a, list_b)
 
 <span class="o">%</span><span class="k">lprun</span> -T lprof0 -f identify_common_elements_with_a_set identify_common_elements_with_a_set(list_a, list_b)
 <span class="nb">print</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s1">&#39;lprof0&#39;</span><span class="p">,</span> <span class="s1">&#39;r&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">())</span>
@@ -1783,25 +1781,25 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>8.78 ms ± 186 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>8.51 ms ± 135 µs per loop (mean ± std. dev. of 3 runs, 10 loops each)
 
 *** Profile printout saved to text file &#39;lprof0&#39;. 
 Timer unit: 1e-09 s
 
-Total time: 0.016499 s
-File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_36029/1453513718.py
+Total time: 0.017004 s
+File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_61295/1453513718.py
 Function: identify_common_elements_with_a_set at line 2
 
 Line #      Hits         Time  Per Hit   % Time  Line Contents
 ==============================================================
      2                                           def identify_common_elements_with_a_set(list_1, list_2):
      3                                               # ALL I DO IS ADD THE FOLLOWING 1 LINE
-     4         1    3796000.0 3796000.0     23.0      list_2 = set(list_2)
+     4         1    3807000.0 3807000.0     22.4      list_2 = set(list_2)
      5         1          0.0      0.0      0.0      common_elements = []
      6                                               # Let&#39;s just write a for loop, and for every element check if it&#39;s in list_2
-     7    100000    6199000.0     62.0     37.6      for elem in list_1:
-     8     98962    6377000.0     64.4     38.7          if elem in list_2:
-     9      1038     127000.0    122.4      0.8              common_elements.append(elem)
+     7    100000    6555000.0     65.5     38.5      for elem in list_1:
+     8     98962    6521000.0     65.9     38.3          if elem in list_2:
+     9      1038     121000.0    116.6      0.7              common_elements.append(elem)
     10         1          0.0      0.0      0.0      return common_elements
 </pre></div>
 </div>
@@ -1833,15 +1831,15 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">identify_common_elements_with_two_sets</span><span class="p">(</span><span class="n">list_1</span><span class="p">,</span> <span class="n">list_2</span><span class="p">):</span>
     <span class="k">return</span> <span class="nb">list</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">list_1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="nb">set</span><span class="p">(</span><span class="n">list_2</span><span class="p">))</span>
 
-<span class="o">%</span><span class="k">timeit</span> identify_common_elements_with_two_sets(list_a, list_b)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 identify_common_elements_with_two_sets(list_a, list_b)
 
 <span class="n">set_a</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">list_a</span><span class="p">)</span>
 <span class="n">set_b</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">list_b</span><span class="p">)</span>
-<span class="o">%</span><span class="k">timeit</span> set_a &amp; set_b
+<span class="o">%</span><span class="k">timeit</span> -n 10 -r 3 set_a &amp; set_b
 <span class="c1"># Much fewer lines, but the overall cost is about the same: most of the time is spent *converting* the</span>
 <span class="c1"># arrays into sets. If your input is already a set, and your output can be a set, then &amp; is very fast.</span>
 
-<span class="o">%</span><span class="k">timeit</span> np.intersect1d(list_a, list_b)
+<span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 np.intersect1d(list_a, list_b)
 
 <span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">identify_common_elements_with_a_set</span><span class="p">(</span><span class="n">list_a</span><span class="p">,</span> <span class="n">list_b</span><span class="p">)),</span>
       <span class="nb">len</span><span class="p">(</span><span class="n">identify_common_elements_with_two_sets</span><span class="p">(</span><span class="n">list_a</span><span class="p">,</span> <span class="n">list_b</span><span class="p">)),</span>
@@ -1852,13 +1850,9 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>11.4 ms ± 169 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1.14 ms ± 30 µs per loop (mean ± std. dev. of 7 runs, 1,000 loops each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>11.2 ms ± 169 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>11.4 ms ± 234 µs per loop (mean ± std. dev. of 3 runs, 1 loop each)
+1.15 ms ± 13.6 µs per loop (mean ± std. dev. of 3 runs, 10 loops each)
+11.1 ms ± 118 µs per loop (mean ± std. dev. of 3 runs, 1 loop each)
 1038 1030 1030
 </pre></div>
 </div>
@@ -1911,7 +1905,7 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 <p>Then measure how the time of <code class="docutils literal notranslate"><span class="pre">identify_common_elements</span></code> and <code class="docutils literal notranslate"><span class="pre">identify_common_elements_with_a_set</span></code> grows with <span class="math notranslate nohighlight">\(N\)</span>: time them for the first <span class="math notranslate nohighlight">\(N\)</span> = 1000, 3000, 10000, 30000 and 100000 elements of each list, and plot time against <span class="math notranslate nohighlight">\(N\)</span> on log-log axes. A time growing like <span class="math notranslate nohighlight">\(N^p\)</span> is a straight line with slope <span class="math notranslate nohighlight">\(p\)</span> on a log-log plot. What are the slopes, and do they match what we said about <span class="math notranslate nohighlight">\(N^2\)</span> and <span class="math notranslate nohighlight">\(N\)</span>?</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> identify_common_elements_with_a_walk(list_a, list_b)
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="k">timeit</span> -n 1 -r 3 identify_common_elements_with_a_walk(list_a, list_b)
 <span class="c1"># Slower than the set method. Sorting needs about N log N operations, more than the set&#39;s N, and the</span>
 <span class="c1"># walk is a Python while loop, where the set method&#39;s work happens mostly inside Python&#39;s compiled code.</span>
 
@@ -1935,7 +1929,7 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>44.3 ms ± 350 µs per loop (mean ± std. dev. of 7 runs, 10 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>43.9 ms ± 299 µs per loop (mean ± std. dev. of 3 runs, 1 loop each)
 </pre></div>
 </div>
 <img alt="../_images/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS_26_1.png" src="../_images/CompPhys_Lect08b_06_UsingTheRightTool_SOLUTIONS_26_1.png" />
@@ -1949,7 +1943,7 @@ Line #      Hits         Time  Per Hit   % Time  Line Contents
         requestKernel: true,
         binderOptions: {
             repo: "icg-gravwaves/U24568_Computational_Physics",
-            ref: "main",
+            ref: "2027_rework",
         },
         codeMirrorConfig: {
             theme: "abcdef",

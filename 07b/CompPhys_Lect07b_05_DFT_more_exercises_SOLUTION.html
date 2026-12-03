@@ -1285,7 +1285,7 @@ title="Toggle navigation"
   <div class="menu-dropdown__content">
     <ul>
       <li>
-        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/main?urlpath=lab/tree/07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.ipynb"
+        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/2027_rework?urlpath=lab/tree/07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1303,7 +1303,7 @@ title="Launch on Binder"
       </li>
       
       <li>
-        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/main/07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.ipynb"
+        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/2027_rework/07b/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1791,21 +1791,19 @@ title="Print to PDF"
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>64 samples: 0.0019 s
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>64 samples: 0.002 s
 128 samples: 0.008 s
-192 samples: 0.0177 s
-256 samples: 0.0318 s
-320 samples: 0.0491 s
-384 samples: 0.0742 s
+192 samples: 0.0179 s
+256 samples: 0.0313 s
+320 samples: 0.0493 s
+384 samples: 0.0711 s
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>448 samples: 0.0936 s
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>448 samples: 0.0956 s
+512 samples: 0.1245 s
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>512 samples: 0.1216 s
-</pre></div>
-</div>
-<img alt="../_images/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION_13_3.png" src="../_images/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION_13_3.png" />
+<img alt="../_images/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION_13_2.png" src="../_images/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION_13_2.png" />
 </div>
 </div>
 <p><strong>Exercise 2.1.</strong> If the time taken is <span class="math notranslate nohighlight">\(t = A N^p\)</span>, then <span class="math notranslate nohighlight">\(\log t = \log A + p \log N\)</span>: a straight line on a log-log plot, with slope <span class="math notranslate nohighlight">\(p\)</span>. Use <code class="docutils literal notranslate"><span class="pre">np.polyfit</span></code> to fit a straight line to <code class="docutils literal notranslate"><span class="pre">np.log(my_times)</span></code> against <code class="docutils literal notranslate"><span class="pre">np.log(lengths)</span></code>, and store the slope in <code class="docutils literal notranslate"><span class="pre">exponent</span></code>. Plot the times on a log-log plot (<code class="docutils literal notranslate"><span class="pre">plt.loglog</span></code>) with your fit. Does the exponent match your prediction?</p>
@@ -1829,7 +1827,7 @@ title="Print to PDF"
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Time is proportional to N to the power 2.0
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Time is proportional to N to the power 1.98
 </pre></div>
 </div>
 <img alt="../_images/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION_15_1.png" src="../_images/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION_15_1.png" />
@@ -1946,8 +1944,8 @@ title="Print to PDF"
 </div>
 <div class="cell_output docutils container">
 <img alt="../_images/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION_22_0.png" src="../_images/CompPhys_Lect07b_05_DFT_more_exercises_SOLUTION_22_0.png" />
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>At N = 512 the FFT is about 49788 times faster
-My DFT on 10 minutes of LIGO data: about 4.5e+07 s = 1.4 years
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>At N = 512 the FFT is about 48713 times faster
+My DFT on 10 minutes of LIGO data: about 4.6e+07 s = 1.5 years
 numpy&#39;s FFT on 10 minutes of LIGO data: 0.1 s
 </pre></div>
 </div>
@@ -2017,7 +2015,7 @@ numpy&#39;s FFT on 10 minutes of LIGO data: 0.1 s
         requestKernel: true,
         binderOptions: {
             repo: "icg-gravwaves/U24568_Computational_Physics",
-            ref: "main",
+            ref: "2027_rework",
         },
         codeMirrorConfig: {
             theme: "abcdef",

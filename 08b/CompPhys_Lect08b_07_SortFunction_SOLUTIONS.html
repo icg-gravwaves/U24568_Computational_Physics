@@ -1285,7 +1285,7 @@ title="Toggle navigation"
   <div class="menu-dropdown__content">
     <ul>
       <li>
-        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/main?urlpath=lab/tree/08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.ipynb"
+        <a href="https://mybinder.org/v2/gh/icg-gravwaves/U24568_Computational_Physics/2027_rework?urlpath=lab/tree/08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1303,7 +1303,7 @@ title="Launch on Binder"
       </li>
       
       <li>
-        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/main/08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.ipynb"
+        <a href="https://colab.research.google.com/github/icg-gravwaves/U24568_Computational_Physics/blob/2027_rework/08b/CompPhys_Lect08b_07_SortFunction_SOLUTIONS.ipynb"
    class="headerbtn"
    data-toggle="tooltip"
 data-placement="left"
@@ -1653,38 +1653,38 @@ title="Print to PDF"
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>*** Profile printout saved to text file &#39;lprof0&#39;. 
 Timer unit: 1e-09 s
 
-Total time: 0.331176 s
-File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_37044/3151796640.py
+Total time: 0.322858 s
+File: /var/folders/1q/fnnzxxtd1wl4p1pzvyvl_wpm0000gq/T/ipykernel_61519/3151796640.py
 Function: sort_array at line 1
 
 Line #      Hits         Time  Per Hit   % Time  Line Contents
 ==============================================================
      1                                           def sort_array(unsorted_array):
      2                                               # Copy the array, so that the input is unchanged. After this you can do what you want to sorted_array.
-     3         1      15000.0  15000.0      0.0      sorted_array = copy.deepcopy(unsorted_array)
+     3         1      26000.0  26000.0      0.0      sorted_array = copy.deepcopy(unsorted_array)
      4                                           
      5                                               # Bubble sort: keep passing through the array, swapping neighbours that are in the wrong order,
      6                                               # until a pass doesn&#39;t need any swaps
-     7       985      59000.0     59.9      0.0      for j in range(len(sorted_array) - 1):
-     8       985      62000.0     62.9      0.0          swapped_this_round = False
-     9    984015   54215000.0     55.1     16.4          for i in range(len(sorted_array) - 1):
-    10    984015   81180000.0     82.5     24.5              a = sorted_array[i]
-    11    984015   93892000.0     95.4     28.4              b = sorted_array[i + 1]
-    12    739584   44320000.0     59.9     13.4              if a &gt; b:
-    13    244431   21470000.0     87.8      6.5                  sorted_array[i] = b
-    14    244431   22448000.0     91.8      6.8                  sorted_array[i + 1] = a
-    15    244431   13460000.0     55.1      4.1                  swapped_this_round = True
+     7       985      52000.0     52.8      0.0      for j in range(len(sorted_array) - 1):
+     8       985      63000.0     64.0      0.0          swapped_this_round = False
+     9    984015   52482000.0     53.3     16.3          for i in range(len(sorted_array) - 1):
+    10    984015   77937000.0     79.2     24.1              a = sorted_array[i]
+    11    984015   91635000.0     93.1     28.4              b = sorted_array[i + 1]
+    12    739584   44239000.0     59.8     13.7              if a &gt; b:
+    13    244431   21235000.0     86.9      6.6                  sorted_array[i] = b
+    14    244431   22388000.0     91.6      6.9                  sorted_array[i + 1] = a
+    15    244431   12762000.0     52.2      4.0                  swapped_this_round = True
     16                                                   # Stop if no elements needed swapping: the array is sorted
-    17       984      55000.0     55.9      0.0          if not swapped_this_round:
+    17       984      39000.0     39.6      0.0          if not swapped_this_round:
     18         1          0.0      0.0      0.0              break
     19                                           
     20         1          0.0      0.0      0.0      return sorted_array
 N =  250: 0.006 s
-N =  500: 0.024 s, 3.8 times longer than for N/2
-N = 1000: 0.097 s, 4.1 times longer than for N/2
+N =  500: 0.024 s, 3.9 times longer than for N/2
+N = 1000: 0.096 s, 4.0 times longer than for N/2
 </pre></div>
 </div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>N = 2000: 0.366 s, 3.8 times longer than for N/2
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>N = 2000: 0.367 s, 3.8 times longer than for N/2
 </pre></div>
 </div>
 </div>
@@ -1726,16 +1726,14 @@ N = 1000: 0.097 s, 4.1 times longer than for N/2
 <span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="n">big_array</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">random</span><span class="p">(</span><span class="mi">2000</span><span class="p">)</span>
 <span class="o">%</span><span class="k">timeit</span> -n 1 -r 1 sort_array(big_array)
-<span class="o">%</span><span class="k">timeit</span> merge_sort_array(big_array)
+<span class="o">%</span><span class="k">timeit</span> -n 10 -r 3 merge_sort_array(big_array)
 <span class="c1"># Merge sort needs about N log N operations rather than N^2, so it&#39;s around 100 times faster for N = 2000.</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>380 ms ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>3.03 ms ± 29.7 µs per loop (mean ± std. dev. of 7 runs, 100 loops each)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>383 ms ± 0 ns per loop (mean ± std. dev. of 1 run, 1 loop each)
+3.06 ms ± 22.7 µs per loop (mean ± std. dev. of 3 runs, 10 loops each)
 </pre></div>
 </div>
 </div>
@@ -1769,7 +1767,7 @@ N = 1000: 0.097 s, 4.1 times longer than for N/2
         requestKernel: true,
         binderOptions: {
             repo: "icg-gravwaves/U24568_Computational_Physics",
-            ref: "main",
+            ref: "2027_rework",
         },
         codeMirrorConfig: {
             theme: "abcdef",
